@@ -8,19 +8,23 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-11-27 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-11-28 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`midjourney`](#tag-midjourney) | 9 |
+| [`midjourney`](#tag-midjourney) | 6 |
 | [`gpt-image`](#tag-gpt-image) | 2 |
-| [`nano-banana`](#tag-nano-banana) | 1 |
-| [`grok-imagine`](#tag-grok-imagine) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [Midjourney 5 风格混合：Elle Fanning 白色 bodycon](https://x.com/michaelrabone/status/2126254852795752745) — @michaelrabone · 368 likes · 19 reposts · 219 bookmarks
+- [Midjourney：火焰与闪电武术角色及对战场景](https://x.com/Aygramm_/status/2126282364879864121) — @Aygramm_ · 4 likes · 1 reposts · 0 bookmarks
+- [纸城女英雄四连：用长尾夹挡住折叠纸浪](https://x.com/tisch_eins/status/2126420813305774456) — @tisch_eins · 7 likes · 0 reposts · 0 bookmarks
+- [Midjourney：瓷器画室里未完成的鸢尾花瓶](https://x.com/deebeeeff/status/2126165681922306449) — @deebeeeff · 1 likes · 1 reposts · 0 bookmarks
+- [Midjourney sref blend：雪中红玫瑰与拐杖糖](https://x.com/heathergreen/status/2126451008490570108) — @heathergreen · 0 likes · 0 reposts · 0 bookmarks
+- [Midjourney 极简提示：November + sref](https://x.com/airina_xyz/status/2126375772650868996) — @airina_xyz · 0 likes · 0 reposts · 0 bookmarks
 - [Midjourney 笔触风格 sref：Harley Quinn 示例](https://x.com/michaelrabone/status/2125892332910248002) — @michaelrabone · 68 likes · 3 reposts · 43 bookmarks
 - [Midjourney V8.2 蓝底 editorial 人像](https://x.com/VIBEQUIRKLABS/status/2126126441901523079) — @VIBEQUIRKLABS · 19 likes · 2 reposts · 6 bookmarks
 - [Midjourney V8.2 四连：把太阳从袜子抽屉里请出来](https://x.com/tisch_eins/status/2126209432346394825) — @tisch_eins · 5 likes · 0 reposts · 1 bookmarks
@@ -33,6 +37,8 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
+- [GPT Image 2.6：金色黄昏机车时尚肖像](https://x.com/WanderingC76/status/2126137630211645881) — @WanderingC76 · 0 likes · 0 reposts · 0 bookmarks
+- [GPT Image：火焰武术角色三视图设定](https://x.com/Aygramm_/status/2126282381355045212) — @Aygramm_ · 0 likes · 0 reposts · 0 bookmarks
 - [GPT Image 2.0 冬季时尚人像](https://x.com/OliviaRose10un/status/2126073884562575713) — @OliviaRose10un · 17 likes · 5 reposts · 0 bookmarks
 - [GPT Image 2.0 冬日优雅时尚肖像](https://x.com/Bourbonpookie/status/2126122335019385131) — @Bourbonpookie · 3 likes · 0 reposts · 0 bookmarks
 
@@ -44,223 +50,158 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 - [Nano Banana lite 2 vs Grok Imagine：印度街头的 Cybercap](https://x.com/Chansoo/status/2126062178755043617) — @Chansoo · 5 likes · 0 reposts · 0 bookmarks
 
+### 未标注模型
+
+- [一行 27 字：冬日海边栈桥回头笑](https://x.com/lgwny0120/status/2126140784177041552) — @lgwny0120 · 2 likes · 0 reposts · 1 bookmarks
+
 ## 最新收集 / Latest collection
 
+- **[2026-11-28](archive/2026-11-28.md)** — 9 条
 - **[2026-11-27](archive/2026-11-27.md)** — 12 条
 
-### 2026-11-27 精选
+### 2026-11-28 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-11-27.md](archive/2026-11-27.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-11-28.md](archive/2026-11-28.md)。下方长提示词只展示节选。
 
-### Midjourney 笔触风格 sref：Harley Quinn 示例
+### Midjourney 5 风格混合：Elle Fanning 白色 bodycon
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/michaelrabone/status/2125892332910248002](https://x.com/michaelrabone/status/2125892332910248002)
+- **来源：** [https://x.com/michaelrabone/status/2126254852795752745](https://x.com/michaelrabone/status/2126254852795752745)
 - **作者：** [@michaelrabone](https://x.com/michaelrabone)
-- **热度：** 68 likes · 3 reposts · 43 bookmarks
-- **发布时间：** 2026-11-26 18:00 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
+- **热度：** 368 likes · 19 reposts · 219 bookmarks
+- **发布时间：** 2026-11-27 18:00 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> Broad Textured Paint Brush Style
->
-> 1. 20 image examples to inspire you
-> 2. Midjourney --sref 575391831
-> 3. Prompt sample below to try
->
-> Harley Quinn --ar 4:5 --sref 575391831
-> --sw 100 --stylize 250 --v 6.1 https://t.co/h4vUf91BTq https://t.co/wPQn8C7E8N
+> Elle Fanning wearing a glamorous white bodycon dress --ar 4:5 --sref 1817778782::4 3349256275::3 2782365120::2 2645245632::2 2594221865 --sw 100 --stylize 250 --hd --v 8.2
 
-### Midjourney V8.2 蓝底 editorial 人像
+### Midjourney：火焰与闪电武术角色及对战场景
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/VIBEQUIRKLABS/status/2126126441901523079](https://x.com/VIBEQUIRKLABS/status/2126126441901523079)
-- **作者：** [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS)
-- **热度：** 19 likes · 2 reposts · 6 bookmarks
-- **发布时间：** 2026-11-27 09:30 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
+- **来源：** [https://x.com/Aygramm_/status/2126282364879864121](https://x.com/Aygramm_/status/2126282364879864121)
+- **作者：** [@Aygramm_](https://x.com/Aygramm_)
+- 所属讨论串：https://x.com/Aygramm_/status/2126282168783532442
+- **热度：** 4 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-11-27 19:49 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> GM🌤️
-> Midjourney V8.2 :
-> Photorealistic editorial portrait. Seamless saturated pure blue full bleed background, horizonless blue void. Tight headshot, face dominant, chin in frame, minimal headroom, shoulders/collarbones at lower edge. Direct front view, frontal upper body, eye level. A 20 year old stunning adult Korean idol woman, refined small face, clear bright eyes, softly lowered eyelids, relaxed brows, softly closed lips, calm absorbed expression. Rose cocoa brown hair in long soft waves with see through bangs, lightly wind swept with gentle directional flow and a few loose strands. Slightly sun kissed skin, subtle warm flush, healthy outdoor glow. Soft diffused beauty lighting with creamy light quality, gentle shadows, and hard side light casting crisp facial plane shadows. --chaos 20 --ar 1:2 --sref 7921711 --profile dfe7kdu --v 8.2
+> Midjourney Prompt:
+>
+> 1. Fire Character
+>
+> stylized 2.5D game character design, full body front view, standing in a relaxed neutral A-pose, arms slightly away from body, feet shoulder width apart, lean athletic young martial artist, confident cocky half smile, messy jet-black undercut swept back with ember-orange tips, scar through left eyebrow, amber eyes, sleeveless burnt-orange cropped training jacket with high collar and asymmetric charcoal wrap closure, long tattered charcoal sash, loose slate-
+>
+> …（全文见 [archive/2026-11-28.md](archive/2026-11-28.md)）
 
-### GPT Image 2.0 冬季时尚人像
+### 纸城女英雄四连：用长尾夹挡住折叠纸浪
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/tisch_eins/status/2126420813305774456](https://x.com/tisch_eins/status/2126420813305774456)
+- **作者：** [@tisch_eins](https://x.com/tisch_eins)
+- **热度：** 7 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-28 05:00 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Prompt: 1/4
+> an original adult heroine aged 31, strong ordinary athletic build, short windswept black curls, orange rain cape over a plain navy utility jumpsuit and sturdy grey boots, carrying two oversized copper binder clips, in a miniature city built entirely from folded cream paper, a huge rolling paper wave approaching its rooftops, the heroine stands on a folded-paper rooftop looking toward a giant cream sheet curling into a wave beyond the miniature streets, both copper binder clips visibl
+>
+> …（全文见 [archive/2026-11-28.md](archive/2026-11-28.md)）
+
+### GPT Image 2.6：金色黄昏机车时尚肖像
 
 - **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/OliviaRose10un/status/2126073884562575713](https://x.com/OliviaRose10un/status/2126073884562575713)
-- **作者：** [@OliviaRose10un](https://x.com/OliviaRose10un)
-- **热度：** 17 likes · 5 reposts · 0 bookmarks
-- **发布时间：** 2026-11-27 06:01 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
+- **来源：** [https://x.com/WanderingC76/status/2126137630211645881](https://x.com/WanderingC76/status/2126137630211645881)
+- **作者：** [@WanderingC76](https://x.com/WanderingC76)
+- 所属讨论串：https://x.com/WanderingC76/status/2126137562742112615
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-27 10:14 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> Created with Gpt image 2.0
+> Prompt: 
+> Ultra realistic cinematic golden-hour motorcycle fashion editorial portrait of a beautiful young woman with long, naturally flowing dark chestnut-brown hair swept dramatically by the warm evening breeze, expressive hazel-brown eyes, beautifully defined natural eyebrows, subtle bronze eye makeup, delicate eyeliner, soft peachy lips, a radiant relaxed smile, and luminous natural skin with realistic pores and fine facial texture
 >
-> Prompt :
->
-> Elegance meets beauty in every detail. A timeless winter fashion look, soft natural charm, graceful style, and stunning aesthetic captured perfectly. https://t.co/xKlwISyesc
+> …（全文见 [archive/2026-11-28.md](archive/2026-11-28.md)）
 
-### Midjourney V8.2 四连：把太阳从袜子抽屉里请出来
+### GPT Image：火焰武术角色三视图设定
 
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/tisch_eins/status/2126209432346394825](https://x.com/tisch_eins/status/2126209432346394825)
-- **作者：** [@tisch_eins](https://x.com/tisch_eins)
-- **热度：** 5 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-27 15:00 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
+- **模型 tags：** `gpt-image`
+- **来源：** [https://x.com/Aygramm_/status/2126282381355045212](https://x.com/Aygramm_/status/2126282381355045212)
+- **作者：** [@Aygramm_](https://x.com/Aygramm_)
+- 所属讨论串：https://x.com/Aygramm_/status/2126282168783532442
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-27 19:49 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> Good morning. The sun is still in the sock drawer.
+> Character Sheet (GPT 2.6)
 >
-> Getting the day started becomes a small, fairly practical job in this sleepy domestic cartoon. Find the sun, carry it outside, give it a place on the washing line.
+> 1. Fire character 
 >
->  Prompt: 1/4
-> an adult woman aged 29 with round wire glasses, a loose silver-grey braid and natural freckles, rust-red dressing gown over indigo cotton pyjamas, bare feet, a little apartment with a sock drawer and a balcony washing line, one small golden sun shaped like a warm round disc with a simple expressive face, she stands beside a chest of drawers in cool early dawn, pulling open the bottom sock drawer with a puzzled expression, a thin golden glow spilling between two rolled indigo socks, balcony doors and the empty washing line visible behind her, wide domestic establishing scene, loose ink and transparent watercolour cartoon, uneven lines and softly bleeding pigment,
+> Using the attached image as the exact character reference, create a character model sheet of this same teenage martial artist. Show three full-body views side by side in one row: front view, side profile facing right, and back view. Use the identical neutral A-pose in all three, with the same height and scale and feet aligned on one baseline.
 >
-> …（全文见 [archive/2026-11-27.md](archive/2026-11-27.md)）
+> …（全文见 [archive/2026-11-28.md](archive/2026-11-28.md)）
 
-### Midjourney sref blend：睡着的红狐与金色蝴蝶
+### Midjourney：瓷器画室里未完成的鸢尾花瓶
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/heathergreen/status/2125967822572388476](https://x.com/heathergreen/status/2125967822572388476)
+- **来源：** [https://x.com/deebeeeff/status/2126165681922306449](https://x.com/deebeeeff/status/2126165681922306449)
+- **作者：** [@deebeeeff](https://x.com/deebeeeff)
+- **热度：** 1 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-11-27 12:06 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> A beautiful old porcelain painting studio filled with exquisite hand-painted plates, delicate bowls, and elegant vases, each decorated with intricate botanical patterns and vibrant flowers. In the foreground, an unfinished porcelain vase rests on a wooden worktable, adorned with magnificent cobalt blue irises, coral-red poppies, and delicate golden leaves. Small ceramic dishes filled with colorful pigments surround fine paintbrushes and scattered sketches of flowers
+>
+> …（全文见 [archive/2026-11-28.md](archive/2026-11-28.md)）
+
+### Midjourney sref blend：雪中红玫瑰与拐杖糖
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/heathergreen/status/2126451008490570108](https://x.com/heathergreen/status/2126451008490570108)
 - **作者：** [@heathergreen](https://x.com/heathergreen)
-- **热度：** 6 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-26 23:00 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-28 07:00 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> #promptshare and Midjourney sref blend
-> PROMPT: A digital illustration of a red fox curled up and sleeping peacefully on a patch of mossy ground. The fox has soft, textured fur and its tail is tucked around its body. Surrounding the fox are several glowing, ethereal golden butterflies with translucent wings, leaving faint light trails behind them. The background is a deep, dark blue night sky filled with tiny, sparkling fireflies or stars. The ground is dotted with small, colorful wildflowers, and the overall atmosphere is magical, serene, and whimsical, rendered in a vibrant, painterly art style. --ar 3:2 --raw --sref 413138955 1043017202 1768117525 --stylize 300 --hd
+> PROMPT: A glittering fantasy winter-wonderland illustration: a vivid red rose rises from sparkling, untouched snow as oversized candy canes emerge nearby, while warm twinkle lights shimmer softly in the background. Enchanting festive atmosphere, delicate crystalline details, luminous magical glow, rich red-and-white accents, dreamy depth, polished storybook artistry. --ar 5:4 --raw --sref 4027611203 742513026 --stylize 300 --hd
 
-### Nano Banana lite 2 vs Grok Imagine：印度街头的 Cybercap
+### 一行 27 字：冬日海边栈桥回头笑
 
-- **模型 tags：** `nano-banana` `grok-imagine`
-- **来源：** [https://x.com/Chansoo/status/2126062178755043617](https://x.com/Chansoo/status/2126062178755043617)
-- **作者：** [@Chansoo](https://x.com/Chansoo)
-- **热度：** 5 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-27 05:14 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Prompt: Tesla Cybercap in India taken with a smartphone from a bystander in a hurry
->
-> Google Nano Banana lite 2 vs Grok Imagine Agent 
->
-> @aelluswamy https://t.co/hDuTuxWuWc
-
-### GPT Image 2.0 冬日优雅时尚肖像
-
-- **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/Bourbonpookie/status/2126122335019385131](https://x.com/Bourbonpookie/status/2126122335019385131)
-- **作者：** [@Bourbonpookie](https://x.com/Bourbonpookie)
-- **热度：** 3 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-27 09:14 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/lgwny0120/status/2126140784177041552](https://x.com/lgwny0120/status/2126140784177041552)
+- **作者：** [@lgwny0120](https://x.com/lgwny0120)
+- **热度：** 2 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-11-27 10:27 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> ❄️ A little winter magic, a lot of elegance! 🤍
->
-> Created with GPT Image 2.0 ✨
->
-> Try this prompt:
->
-> “Create a stunning winter fashion portrait with graceful styling, soft natural beauty, dreamy winter tones, elegant details, and a timeless aesthetic.”
->
-> Copy, create, and share!! https://t.co/QZpw46USG1
-
-### Midjourney V8.2 四连：借错影子的狐狸
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/tisch_eins/status/2126058428267102467](https://x.com/tisch_eins/status/2126058428267102467)
-- **作者：** [@tisch_eins](https://x.com/tisch_eins)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-27 05:00 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
-
-**提示词正文：**
-
-> The fox has borrowed the wrong shadow.
->
-> The antlers look inconvenient at first. By the third image, they have found the one door in town that needs them.
->
->  Prompt: 1/4
-> one lean burnt-orange fox with a white throat and a small copper key hanging from a blue cord around its neck, followed by a single enormous stag-shaped shadow with branching antlers, an old crooked stone town at the edge of a dark forest, a narrow teal door and one ancient oak, the fox pauses on a moonlit cobbled street and looks back at its own enormous stag-shaped shadow stretching across the stones, the copper key visible against its white throat, the shadow's antlers much larger than the fox, wide low-angle view with empty old houses, rough charcoal and thick gouache fantasy illustration, uneven toothy marks on heavy paper, flattened theatrical perspective, burnt-orange and dark teal against smoky violet night, warm k
->
-> …（全文见 [archive/2026-11-27.md](archive/2026-11-27.md)）
-
-### Midjourney V8.2：倒置海洋下的宇航员
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/92digitalartArt/status/2125942109689491506](https://x.com/92digitalartArt/status/2125942109689491506)
-- **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-26 21:17 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Midjourney Prompt Share: 
->
-> A solitary astronaut standing in an endless white desert beneath an inverted ocean suspended across the sky, colossal whales swimming overhead, refracted sunlight illuminating the sand, breathtaking sense of scale, contemporary large-format digital photography, pristine atmospheric depth, restrained turquoise and ivory palette, minimalist cinematic composition --chaos 8 --ar 4:5 --stylize 250 --hd --v 8.2            
->
-> Enjoy!        
->
-> #AIart #AIartcommunity #midjourney
-
-### Midjourney V8.2：电脑前发呆的卡皮巴拉
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/seungohjung/status/2125975204275138753](https://x.com/seungohjung/status/2125975204275138753)
-- **作者：** [@seungohjung](https://x.com/seungohjung)
-- **热度：** 0 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-11-26 23:29 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
-
-**提示词正文：**
-
-> ps1, capybara just chilling in front of computer doing nothing, staring at the computer --ar 4:3 --sref 3123081298 1054872862 --hd --v 8.2
->
-> midjourney still keeping that cool vibe https://t.co/CK9gU643i4 https://t.co/iaWAieLOsE
+> 冬日傍晚的海边栈桥，红围巾白针织短裙的她回头笑，逆光胶片感，2:3 竖图。
 
 ### Midjourney 极简提示：November + sref
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/airina_xyz/status/2126012126305382836](https://x.com/airina_xyz/status/2126012126305382836)
+- **来源：** [https://x.com/airina_xyz/status/2126375772650868996](https://x.com/airina_xyz/status/2126375772650868996)
 - **作者：** [@airina_xyz](https://x.com/airina_xyz)
-- **热度：** 3 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-27 01:56 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-28 02:01 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> Midjourney prompt:
->
-> November --ar 16:9 --sref 3257300942 117305684 3495085892 https://t.co/65jvmXTDYA
-
-### Midjourney sref：沙漠上空的巨型 UFO
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/michaelrabone/status/2125982919533715797](https://x.com/michaelrabone/status/2125982919533715797)
-- **作者：** [@michaelrabone](https://x.com/michaelrabone)
-- **热度：** 3 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-27 00:00 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Midjourney Style Reference
-> Unlock with --sref 2219508089
->
-> Girl reaching her hand up to huge UFO flying high over the desert --ar 16:9 --sref 2219508089 --sw 100 --stylize 300 --hd --v 8.2 https://t.co/10Fe7RzG4k
-
+> November --ar 16:9 --sref 1285654911 1787498637 1327136446 https://t.co/re9bQ1ka87
 ## 收录标准 / Criteria
 
 - 过去 24 小时内发布的公开 X 帖（含中英文）。
