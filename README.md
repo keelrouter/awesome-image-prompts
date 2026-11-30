@@ -8,18 +8,33 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-11-29 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-11-30 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`midjourney`](#tag-midjourney) | 7 |
-| [`gpt-image`](#tag-gpt-image) | 2 |
+| [`midjourney`](#tag-midjourney) | 10 |
+| [`gpt-image`](#tag-gpt-image) | 4 |
 | [`nano-banana`](#tag-nano-banana) | 2 |
+| [`flux`](#tag-flux) | 1 |
+| [`grok-imagine`](#tag-grok-imagine) | 1 |
+| [`kling`](#tag-kling) | 1 |
+| [`seedream`](#tag-seedream) | 1 |
+| [`wan`](#tag-wan) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [Midjourney V8.2：不对称编辑肖像](https://x.com/VIBEQUIRKLABS/status/2127000569802023211) — @VIBEQUIRKLABS · 29 likes · 2 reposts · 7 bookmarks
+- [同一改装两厢车提示词，六款模型对照](https://x.com/WolfRiccardo/status/2127102059178508491) — @WolfRiccardo · 11 likes · 1 reposts · 3 bookmarks
+- [Midjourney：连指手套出门的三帧冬日小品](https://x.com/tisch_eins/status/2126934197545672766) — @tisch_eins · 11 likes · 0 reposts · 2 bookmarks
+- [Midjourney：查莉兹·塞隆纽约街头 35mm 黑白](https://x.com/michaelrabone/status/2126951039958184127) — @michaelrabone · 7 likes · 0 reposts · 3 bookmarks
+- [Midjourney：东方面孔侧影的仲夏特写](https://x.com/yeshanghui/status/2126945103801716876) — @yeshanghui · 4 likes · 0 reposts · 0 bookmarks
+- [niji 8：超级赛亚人悟空蓄力龟派气功](https://x.com/92digitalartArt/status/2126873789724250473) — @92digitalartArt · 3 likes · 0 reposts · 0 bookmarks
+- [Midjourney：宝石盆栽的东方极简封面](https://x.com/refindai/status/2127130481502167193) — @refindai · 0 likes · 0 reposts · 0 bookmarks
+- [Midjourney：天瀑坠入灯火都市](https://x.com/refindai/status/2127175782401298519) — @refindai · 0 likes · 0 reposts · 0 bookmarks
+- [Midjourney：泡泡糖太空公主](https://x.com/refindai/status/2126858692872278450) — @refindai · 0 likes · 0 reposts · 0 bookmarks
+- [Midjourney niji 8：对称黑白天鹅线描](https://x.com/heathergreen/status/2127130483695759469) — @heathergreen · 1 likes · 0 reposts · 0 bookmarks
 - [纸上小故事：水壶蒸汽给罗勒浇水](https://x.com/tisch_eins/status/2126571812683178090) — @tisch_eins · 17 likes · 1 reposts · 5 bookmarks
 - [云鲸上的园丁五连：运水、播种、等待](https://x.com/tisch_eins/status/2126783204841357617) — @tisch_eins · 6 likes · 0 reposts · 1 bookmarks
 - [Midjourney niji 8：炼狱杏寿郎火焰呼吸](https://x.com/92digitalartArt/status/2126750860638040476) — @92digitalartArt · 5 likes · 1 reposts · 0 bookmarks
@@ -45,6 +60,10 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
+- [GPT Image 2.6：把品牌做成超现实视觉宇宙](https://x.com/aziz4ai/status/2127066869102219498) — @aziz4ai · 20 likes · 2 reposts · 20 bookmarks
+- [GPT Image 2.0：暖光花丛中的微笑肖像](https://x.com/OliviaRose10un/status/2126968976987295785) — @OliviaRose10un · 15 likes · 4 reposts · 1 bookmarks
+- [同一改装两厢车提示词，六款模型对照](https://x.com/WolfRiccardo/status/2127102059178508491) — @WolfRiccardo · 11 likes · 1 reposts · 3 bookmarks
+- [GPT Image / Nano Banana：餐厅抓拍青春感肖像](https://x.com/CandyTravelight/status/2127009687346585671) — @CandyTravelight · 3 likes · 0 reposts · 1 bookmarks
 - [GPT Image 2.6：按品牌身份生成广告大片](https://x.com/aziz4ai/status/2126754549742604419) — @aziz4ai · 2 likes · 0 reposts · 1 bookmarks
 - [GPT Image 2：把模型自己画成生物 Lumivare](https://x.com/tunapostasy/status/2126673459639951772) — @tunapostasy · 5 likes · 1 reposts · 0 bookmarks
 - [GPT Image 2.6：金色黄昏机车时尚肖像](https://x.com/WanderingC76/status/2126137630211645881) — @WanderingC76 · 0 likes · 0 reposts · 0 bookmarks
@@ -54,204 +73,319 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-nano-banana"></a>`nano-banana`
 
+- [同一改装两厢车提示词，六款模型对照](https://x.com/WolfRiccardo/status/2127102059178508491) — @WolfRiccardo · 11 likes · 1 reposts · 3 bookmarks
+- [GPT Image / Nano Banana：餐厅抓拍青春感肖像](https://x.com/CandyTravelight/status/2127009687346585671) — @CandyTravelight · 3 likes · 0 reposts · 1 bookmarks
 - [Nano Banana 2.1：用六首喜爱歌曲环绕的肖像](https://x.com/Diplomeme/status/2126720649997820147) — @Diplomeme · 2 likes · 0 reposts · 1 bookmarks
 - [Nano Banana Pro：清晨卧室中的樱桃红造型](https://x.com/alicehan_ai/status/2126686168490332466) — @alicehan_ai · 0 likes · 0 reposts · 0 bookmarks
 - [Nano Banana lite 2 vs Grok Imagine：印度街头的 Cybercap](https://x.com/Chansoo/status/2126062178755043617) — @Chansoo · 5 likes · 0 reposts · 0 bookmarks
 
+### <a id="tag-flux"></a>`flux`
+
+- [同一改装两厢车提示词，六款模型对照](https://x.com/WolfRiccardo/status/2127102059178508491) — @WolfRiccardo · 11 likes · 1 reposts · 3 bookmarks
+
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine：深海蓝与日辉金的神殿色板与场景](https://x.com/DavidLi36143625/status/2126933082565640324) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Nano Banana lite 2 vs Grok Imagine：印度街头的 Cybercap](https://x.com/Chansoo/status/2126062178755043617) — @Chansoo · 5 likes · 0 reposts · 0 bookmarks
+
+### <a id="tag-kling"></a>`kling`
+
+- [同一改装两厢车提示词，六款模型对照](https://x.com/WolfRiccardo/status/2127102059178508491) — @WolfRiccardo · 11 likes · 1 reposts · 3 bookmarks
+
+### <a id="tag-seedream"></a>`seedream`
+
+- [Seedream：1990 年代迪士尼复兴风格海盗少年/少女](https://x.com/Korgamiai/status/2126982881050251573) — @Korgamiai · 5 likes · 2 reposts · 3 bookmarks
+
+### <a id="tag-wan"></a>`wan`
+
+- [角色六视图定妆表（全身+超特写）](https://x.com/simonecanciello/status/2127077071276982544) — @simonecanciello · 221 likes · 10 reposts · 394 bookmarks
 
 ### 未标注模型
 
+- [雪原上伸向石子的毛绒小动物](https://x.com/SeeratFatima112/status/2126877769259012593) — @SeeratFatima112 · 1 likes · 0 reposts · 0 bookmarks
 - [一行 27 字：冬日海边栈桥回头笑](https://x.com/lgwny0120/status/2126140784177041552) — @lgwny0120 · 2 likes · 0 reposts · 1 bookmarks
 
 ## 最新收集 / Latest collection
 
+- **[2026-11-30](archive/2026-11-30.md)** — 17 条
 - **[2026-11-29](archive/2026-11-29.md)** — 11 条
 - **[2026-11-28](archive/2026-11-28.md)** — 9 条
 - **[2026-11-27](archive/2026-11-27.md)** — 12 条
 
-### 2026-11-29 精选
+### 2026-11-30 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-11-29.md](archive/2026-11-29.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-11-30.md](archive/2026-11-30.md)。下方长提示词只展示节选。
 
-### 纸上小故事：水壶蒸汽给罗勒浇水
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/tisch_eins/status/2126571812683178090](https://x.com/tisch_eins/status/2126571812683178090)
-- **作者：** [@tisch_eins](https://x.com/tisch_eins)
-- **热度：** 17 likes · 1 reposts · 5 bookmarks
-- **发布时间：** 2026-11-28 15:00 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> Prompt: 1/4
-> one small red enamel kettle with a dark navy handle and cream spout, one terracotta pot of basil on a pale stone garden table, a little blue saucer and a single soft white steam cloud, entirely object-based scene without people, faces or body parts, the red kettle rests firmly on the blue saucer on the stone garden table, one thin curl of fresh steam rising from its cream spout, the basil pot standing to the right with slightly drooping leaves, low three-quarter composition that esta
->
-> …（全文见 [archive/2026-11-29.md](archive/2026-11-29.md)）
-
-### GPT Image 2.6：按品牌身份生成广告大片
+### GPT Image 2.6：把品牌做成超现实视觉宇宙
 
 - **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/aziz4ai/status/2126754549742604419](https://x.com/aziz4ai/status/2126754549742604419)
+- **来源：** [https://x.com/aziz4ai/status/2127066869102219498](https://x.com/aziz4ai/status/2127066869102219498)
 - **作者：** [@aziz4ai](https://x.com/aziz4ai)
-- 所属讨论串：https://x.com/aziz4ai/status/2126754544050634785
-- **热度：** 2 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-29 03:06 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
+- 同组回复：https://x.com/aziz4ai/status/2127066874542522596
+- **热度：** 20 likes · 2 reposts · 20 bookmarks
+- **发布时间：** 2026-11-29 23:47 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> Act as a world-class creative director and luxury advertising artist. Create a breathtaking, highly original product advertising campaign using ONLY:
+> Transform INPUT: [PRODUCT/BRAND] into an iconic conceptual advertising masterpiece. Decode its identity, values and signature aesthetics, then express its essence through an unexpected surreal physical phenomenon. Create one impossible yet believable scene, with monumental visual simplicity, precise product integration, dramatic scale contrast and extraordinary material realism. Feature the authentic official brand logo, accurately reproduced and elegantly integrated into the composition
 >
-> Brand name: [ENTER BRAND NAME]
-> Uploaded product image(s).
->
-> Automatically interpret the brand’s identity, positioning, personality, visual language, signature colors, and aesthetic. If the brand is recognizable, reflect its authentic identity; otherwise, invent a sophisticated visual identity that feels uniquely tailored to it.
->
-> …（全文见 [archive/2026-11-29.md](archive/2026-11-29.md)）
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
 
-### Nano Banana 2.1：用六首喜爱歌曲环绕的肖像
-
-- **模型 tags：** `nano-banana`
-- **来源：** [https://x.com/Diplomeme/status/2126720649997820147](https://x.com/Diplomeme/status/2126720649997820147)
-- **作者：** [@Diplomeme](https://x.com/Diplomeme)
-- 所属讨论串：https://x.com/Diplomeme/status/2126720645165961626
-- **热度：** 2 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-29 00:51 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> Using the uploaded photo as the identity reference, create a realistic portrait photograph of the same person surrounded by floating music-player cards featuring six of their favourite songs.
->
-> Preserve the person’s exact facial identity, facial structure, skin tone, hairstyle, facial hair and natural appearance. The person should look like they were photographed in a real portrait session, not generated or digitally sculpted.
->
-> …（全文见 [archive/2026-11-29.md](archive/2026-11-29.md)）
-
-### Nano Banana Pro：清晨卧室中的樱桃红造型
-
-- **模型 tags：** `nano-banana`
-- **来源：** [https://x.com/alicehan_ai/status/2126686168490332466](https://x.com/alicehan_ai/status/2126686168490332466)
-- **作者：** [@alicehan_ai](https://x.com/alicehan_ai)
-- 所属讨论串：https://x.com/alicehan_ai/status/2126686163582992804
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-28 22:34 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> {
->   "subject": {
->     "identity": "an exceptionally beautiful 21-year-old adult Korean cherry-pop stage idol, 160 cm tall, with a youthful softly heart-shaped face, bright cat-shaped eyes, softly rounded cheeks, balanced delicate features, full well-defined lips, a playful grin, solid cherry-red layered waves, and a short, very dramatic curvy hourglass figure with a generous rounded bust, a sharply defined waist, and full shapely hips (measurements: 95-56-97 cm)",
->
-> …（全文见 [archive/2026-11-29.md](archive/2026-11-29.md)）
-
-### 云鲸上的园丁五连：运水、播种、等待
+### Midjourney V8.2：不对称编辑肖像
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/tisch_eins/status/2126783204841357617](https://x.com/tisch_eins/status/2126783204841357617)
-- **作者：** [@tisch_eins](https://x.com/tisch_eins)
-- **热度：** 6 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-29 05:00 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
+- **来源：** [https://x.com/VIBEQUIRKLABS/status/2127000569802023211](https://x.com/VIBEQUIRKLABS/status/2127000569802023211)
+- **作者：** [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS)
+- **热度：** 29 likes · 2 reposts · 7 bookmarks
+- **发布时间：** 2026-11-29 19:23 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> Prompt: 1/5
-> an adult gardener aged 32 with short untidy brown curls and a thoughtful lined face, patched vermilion coat over cream work clothes and dark boots, carrying a blue watering can and one golden seed, a huge ivory cloud whale with blue fins and a small meadow growing on its broad back above a layered city, the gardener stands on a high city rooftop looking up at the low-flying ivory whale, a visible brown bare patch interrupting the little meadow on its back, blue watering can beside th
+> Photorealistic editorial portrait. Asymmetrical composition, subject near right frame edge, full face visible, broad negative space left, neck and upper torso shown, slight frame tilt, eye level front view. Woman, 20s, small oval Korean face, clear almond eyes, straight brows, slender nose, soft lips, natural smile. Rose cocoa brown medium hair, lightly wind swept. Slender waist, graceful figure. Lace bra top, rimless glasses
 >
-> …（全文见 [archive/2026-11-29.md](archive/2026-11-29.md)）
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
 
-### Midjourney niji 8：炼狱杏寿郎火焰呼吸
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/92digitalartArt/status/2126750860638040476](https://x.com/92digitalartArt/status/2126750860638040476)
-- **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
-- **热度：** 5 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-11-29 02:51 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> Midjourney Prompt Share niji 8 
->
-> An epic cinematic anime screenshot, 2020s premium sakuga anime style, [Kyojuro Rengoku performing his ultimate Flame Breathing technique as a magnificent dragon of fire spirals around his sword], refined digital cel animation, razor-sharp expressive linework, sophisticated character anatomy, intricate costume detailing, layered cinematic shading, vibrant jewel-tone color grading, radiant volumetric lighting, richly painted environments, spectacular hand-drawn par
->
-> …（全文见 [archive/2026-11-29.md](archive/2026-11-29.md)）
-
-### Midjourney：体素阳光城市
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/refindai/status/2126649634349269151](https://x.com/refindai/status/2126649634349269151)
-- **作者：** [@refindai](https://x.com/refindai)
-- **热度：** 5 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-28 20:09 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> 3D MASTERPIECE pixel art design --chaos 30 --ar 1:2 --exp 15 --stylize 600 --hd --v 8.2 --sref 7444725341
-
-### GPT Image 2：把模型自己画成生物 Lumivare
+### GPT Image 2.0：暖光花丛中的微笑肖像
 
 - **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/tunapostasy/status/2126673459639951772](https://x.com/tunapostasy/status/2126673459639951772)
-- **作者：** [@tunapostasy](https://x.com/tunapostasy)
-- **热度：** 5 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-11-28 21:43 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
+- **来源：** [https://x.com/OliviaRose10un/status/2126968976987295785](https://x.com/OliviaRose10un/status/2126968976987295785)
+- **作者：** [@OliviaRose10un](https://x.com/OliviaRose10un)
+- **热度：** 15 likes · 4 reposts · 1 bookmarks
+- **发布时间：** 2026-11-29 17:18 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> I'd love to see a self-portrait of you as a living creature.
-> Not what people expect an AI to look like, but a form you would invent for yourself.
-> Imagine you could have a body with its own anatomy, senses, textures, and ways of moving through the world.
-> What kind of creature would you become?
-> If this were your body, how would you sense the world around you? Show me.
+> A charming young woman smiles softly, gently touching her flowing hair, wearing a blue sweater, surrounded by flowers, greenery, warm light, cozy aesthetic, elegant portrait.
 
-### Midjourney 极简提示：November + sref
+### 同一改装两厢车提示词，六款模型对照
+
+- **模型 tags：** `midjourney` `flux` `nano-banana` `gpt-image` `kling`
+- **来源：** [https://x.com/WolfRiccardo/status/2127102059178508491](https://x.com/WolfRiccardo/status/2127102059178508491)
+- **作者：** [@WolfRiccardo](https://x.com/WolfRiccardo)
+- **热度：** 11 likes · 1 reposts · 3 bookmarks
+- **发布时间：** 2026-11-30 02:07 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> A heavily modified hatchback parked inside an empty private airplane hangar at midday. Rear three-quarter view, eye level, the whole car in frame. Swan-neck carbon fiber rear wing with plain carbon endplates, aggressive rear bumper with a huge diffuser and center exhaust, flared fenders, wide side skirts. Clean solid gloss orange paint on every panel. Gold mesh wheels with solid centers, slammed stance. Thin low-profile tires with plain matte black rubber sidewalls
+>
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+
+### Seedream：1990 年代迪士尼复兴风格海盗少年/少女
+
+- **模型 tags：** `seedream`
+- **来源：** [https://x.com/Korgamiai/status/2126982881050251573](https://x.com/Korgamiai/status/2126982881050251573)
+- **作者：** [@Korgamiai](https://x.com/Korgamiai)
+- **热度：** 5 likes · 2 reposts · 3 bookmarks
+- **发布时间：** 2026-11-29 18:13 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> 1990s Disney Renaissance-inspired Pirate Boy/Girl.
+>
+> Pose and Proportions
+>
+> Graceful hero pose with a clear weight shift and sweeping gesture arcs.
+> Stylized storybook proportions, elegant elongated limbs, generous rounded shapes, confident and appealing.
+> Build the pose from smooth continuous curves, like a clean key-animation drawing from a master animator's pencil test.
+> Maximize appeal through gesture, rhythm, and flow.
+>
+> Camera and Composition
+>
+> 9:16 vertical frame / 16:9 landscape frame
+>
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+
+### Midjourney：连指手套出门的三帧冬日小品
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/airina_xyz/status/2126737911043559889](https://x.com/airina_xyz/status/2126737911043559889)
-- **作者：** [@airina_xyz](https://x.com/airina_xyz)
+- **来源：** [https://x.com/tisch_eins/status/2126934197545672766](https://x.com/tisch_eins/status/2126934197545672766)
+- **作者：** [@tisch_eins](https://x.com/tisch_eins)
+- **热度：** 11 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-11-29 15:00 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Prompt: 1/3
+> one pair of teal knitted mittens with tiny orange stitched stars, joined by a long orange wool cord, a pale blue windowsill above a small snowy balcony, a red wooden chair and a folded cream scarf, whimsical object-only scene with empty mittens and no people, limbs or faces, both empty teal mittens rest side by side on the indoor blue windowsill, orange cord neatly coiled between them and tiny stitched stars visible, through the open window the red chair waits on the snowy balcony wi
+>
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+
+### Midjourney：查莉兹·塞隆纽约街头 35mm 黑白
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/michaelrabone/status/2126951039958184127](https://x.com/michaelrabone/status/2126951039958184127)
+- **作者：** [@michaelrabone](https://x.com/michaelrabone)
+- **热度：** 7 likes · 0 reposts · 3 bookmarks
+- **发布时间：** 2026-11-29 16:06 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Charlize Theron wearing oversized white fur coat, New York streets, Kodak 35mm black and white, golden hour, bokeh, artistic light leak, heavy film grain and dust, cinematic --no glasses --ar 16:9 --exp 25 --raw --stylize 150 --hd --v 8.2
+
+### GPT Image / Nano Banana：餐厅抓拍青春感肖像
+
+- **模型 tags：** `gpt-image` `nano-banana`
+- **来源：** [https://x.com/CandyTravelight/status/2127009687346585671](https://x.com/CandyTravelight/status/2127009687346585671)
+- **作者：** [@CandyTravelight](https://x.com/CandyTravelight)
+- **热度：** 3 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-11-29 20:00 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> 【主体设定】20 岁成年东方女生，一眼就是大二学生的青春感，脸颊饱满有胶原蛋白，皮肤紧致有光泽，脸部线条圆润柔和；脸型柔和略带苹果肌，眼睛清澈明亮，笑起来弯弯的，眉形自然平直，唇色水润淡粉，淡妆；个子 175cm，沙漏体型，上身线条优美，腰臀落差明显，一双长腿笔直纤细；黑发低丸子头，耳边垂几缕碎发；樱桃红 V 领修身长袖针织上衣，露出锁骨和肩颈线，不穿外套；黑色百褶短裙到大腿中部，肤色薄款哑光丝袜，亮橙色漆皮玛丽珍厚底鞋；手部放松垂落，五指齐全、比例自然。
+> 【场景动作】高级餐厅的暖光卡座，她一手拿着一杯气泡水，另一手自然垂在桌边，被对面的人逗笑的瞬间，目光落在镜头旁。
+> 【视觉风格】iPhone 随手直出的抓拍质感。
+> 【构图镜头】竖构图 2:3，中景到半身，平视，35mm，f/1.8，轻微胶片颗粒。
+> 【光影色彩】餐厅暖黄吊灯从侧前方打来，发丝有浅亮边，暗部保留黑位；主色樱桃红与黑，跳色亮橙，整体色温 3200K 左右。
+> 【材质细节】皮肤保留毛孔与细小绒毛，颊边浅浅泛红，两侧脸不完全对称，瞳孔里映着灯光，唇面带细纹，针织罗纹肌理分明，杯壁挂水珠，桌面映出倒影。
+>
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+
+### Midjourney：东方面孔侧影的仲夏特写
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/yeshanghui/status/2126945103801716876](https://x.com/yeshanghui/status/2126945103801716876)
+- **作者：** [@yeshanghui](https://x.com/yeshanghui)
+- **热度：** 4 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-29 15:43 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Intimate cinematic extreme close up side profile portrait of a beautiful 24 year old East Asian woman, delicate oval face, luminous porcelain skin, soft peach makeup, slightly parted coral pink lips, eyes gently closed, head tilted upward, peaceful smile, long voluminous chestnut brown wavy hair sweeping across her face in a warm summer breeze, realistic individual hair fibers, elegant neckline, ivory spaghetti straps and cream crochet fabric, tight vertical composition from head to shoulders, s
+>
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+
+### niji 8：超级赛亚人悟空蓄力龟派气功
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/92digitalartArt/status/2126873789724250473](https://x.com/92digitalartArt/status/2126873789724250473)
+- **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
 - **热度：** 3 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-29 02:00 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
+- **发布时间：** 2026-11-29 11:00 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> November --ar 16:9 --sref 2971561243 3977149408 2475613833
+> An epic cinematic anime screenshot, 1990s legendary shonen anime style, [Son Goku in Super Saiyan form hovering above cracked ground while charging a massive Kamehameha], traditional hand-painted cel animation, bold expressive outlines, iconic 1990s anime styling, dramatic two-tone cel shading, saturated energy colors, painted mountainous background, analog film grain, explosive aura effects, vertical composition designed for smartphone wallpaper, powerful centered full-body pose, head to toe vi
+>
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
 
-### Midjourney niji 8 sref：雨巷里走来的猫
+### Grok Imagine：深海蓝与日辉金的神殿色板与场景
+
+- **模型 tags：** `grok-imagine`
+- **来源：** [https://x.com/DavidLi36143625/status/2126933082565640324](https://x.com/DavidLi36143625/status/2126933082565640324)
+- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
+- **热度：** 1 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-11-29 14:55 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> IMAGE PROMPT (Theme)
+> A 1:1 square overhead editorial studio photograph of three tactile, beveled mineral pigment and architectural plaster monolith blocks arranged cleanly side by side on a matte charcoal slate surface with soft directional lighting. The left block is a rich deep indigo-blue hue with the exact text Abyssal Sapphire cleanly printed in crisp legible white serif lettering across its face
+>
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+
+### 角色六视图定妆表（全身+超特写）
+
+- **模型 tags：** `wan`
+- **来源：** [https://x.com/simonecanciello/status/2127077071276982544](https://x.com/simonecanciello/status/2127077071276982544)
+- **作者：** [@simonecanciello](https://x.com/simonecanciello)
+- **热度：** 221 likes · 10 reposts · 394 bookmarks
+- **发布时间：** 2026-11-30 00:27 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Character turnaround sheet of the person from the reference photo, six views: full body front, side and back + super close-up front, side and back. Strictly keep 100% of face, hair, body, clothing and all details from the reference.
+> Clean gray background, consistent and natural lighting.
+
+### Midjourney：宝石盆栽的东方极简封面
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/heathergreen/status/2126692605291569486](https://x.com/heathergreen/status/2126692605291569486)
+- **来源：** [https://x.com/refindai/status/2127130481502167193](https://x.com/refindai/status/2127130481502167193)
+- **作者：** [@refindai](https://x.com/refindai)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-30 04:00 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> A bonsai grown from gemstones 💎🌿
+> Eastern minimalism, Zen mountains, light through mist.
+> fashion magazine cover, A high-end commercial photography featuring a magnificent and elegant bonsai tree made of sparkling gemstones. The tree is simple and refined, embodying the aesthetics of Eastern beauty and minimalism, with a strong emphasis on the bonsai as the main focus
+>
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+
+### Midjourney：天瀑坠入灯火都市
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/refindai/status/2127175782401298519](https://x.com/refindai/status/2127175782401298519)
+- **作者：** [@refindai](https://x.com/refindai)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-30 07:00 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> A city where the waterfall falls from the sky 🌌🏯
+> Ring portal above, palace below, lantern-lit villages along the river.
+> a vertical, wide angle composition of an illuminated futuristic fantasy city. at the top, a clear night sky shows the milky way above a giant, glowing ring portal that shoots a beam of light upward. a traditional palace sits at the base of the portal. in the center, water pours over a massive semicircular cliff, forming a waterfall surrounded by a curved, lit aqueduct
+>
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+
+### Midjourney：泡泡糖太空公主
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/refindai/status/2126858692872278450](https://x.com/refindai/status/2126858692872278450)
+- **作者：** [@refindai](https://x.com/refindai)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-29 10:00 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> A princess, a rocket popsicle, and a whole candy galaxy 🍬🚀
+> Bubblegum space, rainbow trails, pet planets in orbit.
+> Intergalactic Bubblegum Space Princess::2 , cute oversized helmet head with starry eyes and nebula cheeks::1.8 , chibi body in iridescent spacesuit made of shapeshifting candy::1.5 , riding a kawaii rocket pop popsicle shooting rainbow trails::1.2 , surrounded by orbiting pet planets and asteroid candies::0.8 , explore a cosmic playground, background: cartoon galaxy swirls meet Lisa
+>
+> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+
+### Midjourney niji 8：对称黑白天鹅线描
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/heathergreen/status/2127130483695759469](https://x.com/heathergreen/status/2127130483695759469)
 - **作者：** [@heathergreen](https://x.com/heathergreen)
 - **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-28 23:00 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
+- **发布时间：** 2026-11-30 04:00 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> A dramatic low-angle illustration of a cat walking directly toward the viewer through a narrow, shadowy alley at night. Its eyes catch the glow of distant neon signs, while rain-slick cobblestones reflect soft pools of light; deep shadows, subtle mist, rich indigo tones, and crisp fur details create a moody, cinematic atmosphere. --ar 4:5 --sref 391469202 3880119173 4146087061 --hd --niji 8
+> Elegant black line-art illustration of a swan facing directly toward the viewer, wings fully spread in a balanced, symmetrical pose. Refined, flowing contours and finely detailed layered feathers, crisp clean ink strokes, graceful posture, centered composition, pure white background, monochrome, no shading or color. --ar 4:5 --sref 471220031 --hd --niji 8
 
-### Midjourney：金时窗边的身份参考人像
+### 雪原上伸向石子的毛绒小动物
 
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/lrsoy_/status/2126534765390282956](https://x.com/lrsoy_/status/2126534765390282956)
-- **作者：** [@lrsoy_](https://x.com/lrsoy_)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-28 12:32 CST (UTC+8)
-- **收集时间：** 2026-11-29 09:40 CST (UTC+8)
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/SeeratFatima112/status/2126877769259012593](https://x.com/SeeratFatima112/status/2126877769259012593)
+- **作者：** [@SeeratFatima112](https://x.com/SeeratFatima112)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-29 11:15 CST (UTC+8)
+- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> FACE IDENTITY REFERENCE ONLY. Use the uploaded facial reference of a 25-year-old adult Chinese woman solely to preserve her recognizable facial identity, including her facial proportions, face shape, eyebrows, eyes, nose, and lips. Do not copy the reference image's hairstyle, glasses, outfit, body, pose, expression, lighting, or background. All non-facial details must follow the scene below
->
-> …（全文见 [archive/2026-11-29.md](archive/2026-11-29.md)）
+> A small, adorable, fluffy brown animal sitting alone on a vast frozen snowy landscape, gently reaching one paw toward a smooth grey stone lying on the snow. Bright clear blue sky, distant white snowy horizon, peaceful Arctic environment, realistic fur details, natural daylight, soft shadows, cinematic wildlife photography, realistic textures, wide-angle camera shot, highly detailed, photorealistic, 4K quality, no text, no watermark, no logo.
 
 ## 收录标准 / Criteria
 
