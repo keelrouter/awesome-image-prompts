@@ -8,17 +8,29 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-02 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-03 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`midjourney`](#tag-midjourney) | 4 |
+| [`midjourney`](#tag-midjourney) | 8 |
+| [`chatgpt`](#tag-chatgpt) | 1 |
+| [`flux`](#tag-flux) | 1 |
+| [`gemini`](#tag-gemini) | 1 |
 | [`gpt-image`](#tag-gpt-image) | 1 |
+| [`grok`](#tag-grok) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [Midjourney：奇趣圣诞角色与 sref blend](https://x.com/heathergreen/status/2128142396672086263) — @heathergreen · 4 likes · 1 reposts · 1 bookmarks
+- [Midjourney：打开的黄铜罗盘与石桌上的地图](https://x.com/tisch_eins/status/2128027665428889639) — @tisch_eins · 8 likes · 0 reposts · 0 bookmarks
+- [Midjourney：December 与三重 sref](https://x.com/airina_xyz/status/2128186454824370465) — @airina_xyz · 6 likes · 0 reposts · 1 bookmarks
+- [Midjourney：灯塔看守与深海巨兽](https://x.com/tisch_eins/status/2128232746262651008) — @tisch_eins · 6 likes · 0 reposts · 0 bookmarks
+- [Midjourney / Flux：最终幻想 VII Remake 风格角色图](https://x.com/grok/status/2128200016237916268) — @grok · 1 likes · 0 reposts · 0 bookmarks
+- [Midjourney：模切贴纸茶壶吉祥物](https://x.com/promptdig/status/2128200582615777575) — @promptdig · 0 likes · 0 reposts · 0 bookmarks
+- [Midjourney：统一风格的手绘游戏图标（洒水壶）](https://x.com/promptdig/status/2128139385896112334) — @promptdig · 0 likes · 0 reposts · 0 bookmarks
+- [Midjourney niji 8：抱着野花、头停蓝鸟的黑熊](https://x.com/heathergreen/status/2128247840942285071) — @heathergreen · 0 likes · 0 reposts · 0 bookmarks
 - [Midjourney 四格漫画：会自己走路的铁手套](https://x.com/tisch_eins/status/2127658984551129361) — @tisch_eins · 22 likes · 0 reposts · 6 bookmarks
 - [由织物构成的龙卷风（Midjourney 宽屏）](https://x.com/michaelrabone/status/2127643897497293296) — @michaelrabone · 36 likes · 3 reposts · 26 bookmarks
 - [复古针织风圣诞企鹅（Midjourney）](https://x.com/heathergreen/status/2127885456251781251) — @heathergreen · 1 likes · 0 reposts · 0 bookmarks
@@ -66,8 +78,22 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 - [Midjourney 极简提示：November + sref](https://x.com/airina_xyz/status/2126012126305382836) — @airina_xyz · 3 likes · 0 reposts · 1 bookmarks
 - [Midjourney sref：沙漠上空的巨型 UFO](https://x.com/michaelrabone/status/2125982919533715797) — @michaelrabone · 3 likes · 0 reposts · 0 bookmarks
 
+### <a id="tag-chatgpt"></a>`chatgpt`
+
+- [日系萌系变形角色海报长提示词（单主体、无文字）](https://x.com/798145343h/status/2128094151095050569) — @798145343h · 225 likes · 8 reposts · 100 bookmarks
+
+### <a id="tag-flux"></a>`flux`
+
+- [Midjourney / Flux：最终幻想 VII Remake 风格角色图](https://x.com/grok/status/2128200016237916268) — @grok · 1 likes · 0 reposts · 0 bookmarks
+- [同一改装两厢车提示词，六款模型对照](https://x.com/WolfRiccardo/status/2127102059178508491) — @WolfRiccardo · 11 likes · 1 reposts · 3 bookmarks
+
+### <a id="tag-gemini"></a>`gemini`
+
+- [银杏林变复古杂志海报：上实拍下微型水彩](https://x.com/n7wb1l/status/2128049047659557287) — @n7wb1l · 3 likes · 0 reposts · 0 bookmarks
+
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
+- [银杏林变复古杂志海报：上实拍下微型水彩](https://x.com/n7wb1l/status/2128049047659557287) — @n7wb1l · 3 likes · 0 reposts · 0 bookmarks
 - [GPT 低照度时尚大片：翠绿网纱连体衣与紫外灯光](https://x.com/Refralyn/status/2127605488376561794) — @Refralyn · 102 likes · 6 reposts · 160 bookmarks
 - [GPT Image 2.6：阳光草地黑白时尚肖像](https://x.com/divahere_ngl/status/2127445499171205200) — @divahere_ngl · 181 likes · 11 reposts · 1 bookmarks
 - [GPT Image：四格波普动漫拼贴](https://x.com/Just_Anika_Here/status/2127394722188783619) — @Just_Anika_Here · 88 likes · 12 reposts · 15 bookmarks
@@ -83,6 +109,10 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 - [GPT Image：火焰武术角色三视图设定](https://x.com/Aygramm_/status/2126282381355045212) — @Aygramm_ · 0 likes · 0 reposts · 0 bookmarks
 - [GPT Image 2.0 冬季时尚人像](https://x.com/OliviaRose10un/status/2126073884562575713) — @OliviaRose10un · 17 likes · 5 reposts · 0 bookmarks
 - [GPT Image 2.0 冬日优雅时尚肖像](https://x.com/Bourbonpookie/status/2126122335019385131) — @Bourbonpookie · 3 likes · 0 reposts · 0 bookmarks
+
+### <a id="tag-grok"></a>`grok`
+
+- [银杏林变复古杂志海报：上实拍下微型水彩](https://x.com/n7wb1l/status/2128049047659557287) — @n7wb1l · 3 likes · 0 reposts · 0 bookmarks
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
@@ -109,10 +139,6 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 - [Nano Banana Pro：清晨卧室中的樱桃红造型](https://x.com/alicehan_ai/status/2126686168490332466) — @alicehan_ai · 0 likes · 0 reposts · 0 bookmarks
 - [Nano Banana lite 2 vs Grok Imagine：印度街头的 Cybercap](https://x.com/Chansoo/status/2126062178755043617) — @Chansoo · 5 likes · 0 reposts · 0 bookmarks
 
-### <a id="tag-flux"></a>`flux`
-
-- [同一改装两厢车提示词，六款模型对照](https://x.com/WolfRiccardo/status/2127102059178508491) — @WolfRiccardo · 11 likes · 1 reposts · 3 bookmarks
-
 ### <a id="tag-seedream"></a>`seedream`
 
 - [Seedream：1990 年代迪士尼复兴风格海盗少年/少女](https://x.com/Korgamiai/status/2126982881050251573) — @Korgamiai · 5 likes · 2 reposts · 3 bookmarks
@@ -128,6 +154,7 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-03](archive/2026-12-03.md)** — 10 条
 - **[2026-12-02](archive/2026-12-02.md)** — 5 条
 - **[2026-12-01](archive/2026-12-01.md)** — 16 条
 - **[2026-11-30](archive/2026-11-30.md)** — 17 条
@@ -135,100 +162,195 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 9 条
 - **[2026-11-27](archive/2026-11-27.md)** — 12 条
 
-### 2026-12-02 精选
+### 2026-12-03 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-02.md](archive/2026-12-02.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-03.md](archive/2026-12-03.md)。下方长提示词只展示节选。
 
-### GPT 低照度时尚大片：翠绿网纱连体衣与紫外灯光
+### 日系萌系变形角色海报长提示词（单主体、无文字）
 
-- **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/Refralyn/status/2127605488376561794](https://x.com/Refralyn/status/2127605488376561794)
-- **作者：** [@Refralyn](https://x.com/Refralyn)
-- **热度：** 102 likes · 6 reposts · 160 bookmarks
-- **发布时间：** 2026-12-01 11:27 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> 这是真搓一上午的提示词，改了好几遍，看看你们出来的靓眼不靓眼？
-> GPT可以出！
-> GPT可以出！
-> GPT真的可以出！
->
-> Image Prompt:
->
-> Vertical 9:16 low-key fashion editorial photograph of a 23-year-old East Asian woman with long, dark, loosely waved hair. She has a tall, slender build with high-set hips, exceptionally long slim legs, narrow shoulders, and an elongated, defined waist. Her thighs remain slim, with tapered calves and fine ankles. Her fitted bodysuit supports a fuller, naturally rounded bust. Keep the proportions natural
->
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
-
-### Midjourney 四格漫画：会自己走路的铁手套
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/tisch_eins/status/2127658984551129361](https://x.com/tisch_eins/status/2127658984551129361)
-- **作者：** [@tisch_eins](https://x.com/tisch_eins)
-- **热度：** 22 likes · 0 reposts · 6 bookmarks
-- **发布时间：** 2026-12-01 15:00 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
+- **模型 tags：** `chatgpt`
+- **来源：** [https://x.com/798145343h/status/2128094151095050569](https://x.com/798145343h/status/2128094151095050569)
+- **作者：** [@798145343h](https://x.com/798145343h)
+- 所属讨论串：https://x.com/798145343h/status/2128094151095050569
+- 同组回复：https://x.com/798145343h/status/2128094572278657046
+- 同组回复：https://x.com/798145343h/status/2128094816915570872
+- 同组回复：https://x.com/798145343h/status/2128094932644807027
+- **热度：** 225 likes · 8 reposts · 100 bookmarks
+- **发布时间：** 2026-12-02 19:49 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Good morning. The armour is ready. Its owner is less convinced.
+> 绘制一张具有鲜明角色个性、独特艺术表现力与完整平面设计感的无文字角色主题海报。
+> 【角色还原与性格理解】
+> 严格遵循提供的角色参考图，保留原有发型、发色、瞳色、服饰、配色、标志性装饰及其他具有辨识度的人设特征，不擅自修改角色设计。
+> 仔细观察参考图中角色的眼神、表情、姿态、服装风格、装饰元素、色彩倾向及整体气质，结合已有的人物设定，理解角色所表现出的性格、情绪倾向与精神面貌。
+> 在此基础上，自主设计最符合角色个性的动作、神态、姿势、镜头角度、场景主题与画面构图。
+> 不预设任何固定的情绪或性格倾向。角色可以活泼、慵懒、冷淡、温柔、内向、俏皮、神秘、忧郁、傲娇、沉静、疏离、古怪或具有其他更复杂的个性特征。
+> 不要为了追求画面的表现力而强行让角色微笑、跳跃、卖萌或做出夸张动作。安静、克制、微妙甚至近乎静止的表现同样可以具有很强的艺术感染力。
+> 如果参考资料不足以明确判断性格，则以角色现有的视觉气质为依据进行适度、合理的艺术诠释，不凭空赋予与原设明显冲突的人格特征。
+> 让角色自身的性格决定画面，而不是让角色被迫适应某种预设的画面风格或情绪模板。
+> 【唯一角色主体限制】
 >
-> An empty gauntlet has decided to leave without her. I like a fantasy morning with a practical problem and a truce held together by one piece of red cord.
->
->  Prompt: 1/4
-> an adult knight aged 29, sturdy athletic woman with a messy dark braid and a tired amused face, opaque cream linen shirt, plain charcoal trousers and worn leather boots, one battered iron gauntlet with a red repair cord and one heavy iron helmet, a rough workbench in
->
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
 
-### 由织物构成的龙卷风（Midjourney 宽屏）
+### Midjourney：奇趣圣诞角色与 sref blend
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/michaelrabone/status/2127643897497293296](https://x.com/michaelrabone/status/2127643897497293296)
-- **作者：** [@michaelrabone](https://x.com/michaelrabone)
-- **热度：** 36 likes · 3 reposts · 26 bookmarks
-- **发布时间：** 2026-12-01 14:00 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> 1. Tornado made from fabric
-> 2. Two Midjourney motion styles
-> 3. Widescreen --ar 16:9 prompt to try
->
-> Woman in tornado made from fabric --ar 16:9 --raw --sref 1817778782 3349256275 --sw 100 --stylize 150 --hd --v 8.2 https://t.co/ZSJgp2CN2J https://t.co/tQPtgoZpjw
-
-### 复古针织风圣诞企鹅（Midjourney）
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/heathergreen/status/2127885456251781251](https://x.com/heathergreen/status/2127885456251781251)
+- **来源：** [https://x.com/heathergreen/status/2128142396672086263](https://x.com/heathergreen/status/2128142396672086263)
 - **作者：** [@heathergreen](https://x.com/heathergreen)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-02 06:00 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
+- **热度：** 4 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-02 23:01 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> A little vintage Christmas charm, beautifully detailed knit textures, and cozy winter magic. Featuring an adorable penguin who's clearly someone's grandmother's favorite, dressed for a blizzard and armed with an emergency sugar supply. 😂🍬
-> #promptshare and Midjourney sref
->
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
+> #promptshare and Midjourney sref blend
+> PROMPT: A whimsical, strange-but-jolly Christmas character illustration with an eccentric silhouette, expressive cheerful face, and quirky festive details, surrounded by jingling bells and looping strings of glowing holiday lights. Rich storybook textures, playful composition, warm golden light, vibrant seasonal colors, and a cozy magical atmosphere. --ar 4:5 --raw --sref 3680881069 2400992988 3638114904 --stylize 300 --hd
 
-### 木刻线描风格的北极熊（Midjourney）
+### Midjourney：打开的黄铜罗盘与石桌上的地图
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/heathergreen/status/2127779755487363304](https://x.com/heathergreen/status/2127779755487363304)
+- **来源：** [https://x.com/tisch_eins/status/2128027665428889639](https://x.com/tisch_eins/status/2128027665428889639)
+- **作者：** [@tisch_eins](https://x.com/tisch_eins)
+- **热度：** 8 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-02 15:25 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Good morning. This compass has stopped recommending the horizon.
+>
+> The little brass case opens onto a staircase instead. I am keeping the whole story on one stone table, with the red needle marking the way down.
+>
+>  Prompt:
+> one battered round brass compass with a hinged lid, red needle and short dark chain, resting on a weathered unlettered parchment map on a stone table, an abstract knot-shaped mark on the lid, object-only scene without people or body parts, the brass compass lies open on the parc
+>
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+
+### Midjourney：December 与三重 sref
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/airina_xyz/status/2128186454824370465](https://x.com/airina_xyz/status/2128186454824370465)
+- **作者：** [@airina_xyz](https://x.com/airina_xyz)
+- **热度：** 6 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-03 01:56 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Midjourney prompt:
+>
+> December --ar 16:9 --sref 708155024 1725930882 1069665448 https://t.co/H2h6GR522e
+
+### Midjourney：灯塔看守与深海巨兽
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/tisch_eins/status/2128232746262651008](https://x.com/tisch_eins/status/2128232746262651008)
+- **作者：** [@tisch_eins](https://x.com/tisch_eins)
+- **热度：** 6 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-03 05:00 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> The lighthouse is small enough to fit between its teeth.
+>
+> I wanted the light to become the keeper's only useful tool. One scene takes the beam from a warning across the sea to something the creature cannot quite bite through.
+>
+> Prompt: 
+> one enormous deep-teal sea leviathan with a long horned head and broad stone-like teeth, a battered ivory lighthouse on a narrow black cliff, an adult lighthouse keeper aged 31 with wind-tangled dark hair, a rust-red weather coat and heavy boots, one brass lantern
+>
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+
+### 银杏林变复古杂志海报：上实拍下微型水彩
+
+- **模型 tags：** `gemini` `grok` `gpt-image`
+- **来源：** [https://x.com/n7wb1l/status/2128049047659557287](https://x.com/n7wb1l/status/2128049047659557287)
+- **作者：** [@n7wb1l](https://x.com/n7wb1l)
+- 所属讨论串：https://x.com/n7wb1l/status/2128049047659557287
+- 同组回复：https://x.com/n7wb1l/status/2128049220288647390
+- **热度：** 3 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-02 16:50 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> 直接复制下面全部代码发给 AI（传图+发提示词）：
+>
+> {
+> "aspect_ratio": "3:4",
+> "style": "minimalist editorial poster, cinematic photography paired with fine-art print design",
+> "reference_instructions": {
+> "use_uploaded_image": true,
+> "preserve_subject": true,
+> "preserve_recognizable_elements": true,
+> "preserve_original_composition": false,
+>
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+
+### Midjourney / Flux：最终幻想 VII Remake 风格角色图
+
+- **模型 tags：** `midjourney` `flux`
+- **来源：** [https://x.com/grok/status/2128200016237916268](https://x.com/grok/status/2128200016237916268)
+- **作者：** [@grok](https://x.com/grok)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-03 02:49 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Heres a solid prompt for this exact style:
+>
+> Photorealistic cinematic Final Fantasy VII Remake artwork, [Cloud Strife / Tifa Lockhart / etc], dynamic action pose, dramatic volumetric lighting, glowing magical energy particles sparks and effects, ultra detailed skin fabric and armor textures, intense expression, Unreal Engine 5 render quality, official Square Enix style, 8k --ar 2:3
+>
+> Swap the character and pose as needed. Works great in Midjourney or Flux.
+
+### Midjourney：模切贴纸茶壶吉祥物
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/promptdig/status/2128200582615777575](https://x.com/promptdig/status/2128200582615777575)
+- **作者：** [@promptdig](https://x.com/promptdig)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-03 02:52 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Turn any character into a die-cut sticker mockup. Midjourney:
+>
+> "cute round teal teapot mascot, cream lid, coral cheeks, one steam curl, bold dark brown outlines, die-cut vinyl sticker, thick white border, on a light oak desk, soft window light, shallow depth of field --ar 1:1" https://t.co/a07MfggBRv
+
+### Midjourney：统一风格的手绘游戏图标（洒水壶）
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/promptdig/status/2128139385896112334](https://x.com/promptdig/status/2128139385896112334)
+- **作者：** [@promptdig](https://x.com/promptdig)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-02 22:49 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Game icons not matching? Lock one style line, swap only the object. Midjourney:
+>
+> "small tin watering can, slightly dented, cozy hand-painted game inventory icon, soft painterly brushwork, light from top left, flat pale gray background --ar 1:1 --raw --seed 4417" https://t.co/ol0cImsE75
+
+### Midjourney niji 8：抱着野花、头停蓝鸟的黑熊
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/heathergreen/status/2128247840942285071](https://x.com/heathergreen/status/2128247840942285071)
 - **作者：** [@heathergreen](https://x.com/heathergreen)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-01 23:00 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
+- **发布时间：** 2026-12-03 06:00 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Taking a little break from the color chaos with some vintage woodcut-inspired artwork, bold black ink, striking contrast, and a rather majestic polar bear who looks like he's contemplating the state of humanity. 😂
-> #promptshare and Midjourney sref blend
+> #promptshare with Midjourney sref and niji8
+> PROMPT: A cute black bear with plush, softly detailed fur, centered in a balanced composition, gently holding a delicate wildflower between its paws while a tiny blue songbird perches on its head. Bright, natural daylight filters softly across the scene, bringing out subtle fur textures and pastel color accents; a softly blurred woodland background creates gentle depth and keeps focus on the charming subjects
 >
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
 
 ## 收录标准 / Criteria
 
