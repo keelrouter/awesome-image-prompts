@@ -8,23 +8,22 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-06 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-07 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`gpt-image`](#tag-gpt-image) | 7 |
-| [`midjourney`](#tag-midjourney) | 5 |
+| [`gpt-image`](#tag-gpt-image) | 2 |
+| [`midjourney`](#tag-midjourney) | 2 |
 | [`nano-banana`](#tag-nano-banana) | 2 |
-| [`seedream`](#tag-seedream) | 2 |
-| [`chatgpt`](#tag-chatgpt) | 1 |
-| [`flux`](#tag-flux) | 1 |
-| [`kling`](#tag-kling) | 1 |
+| [`minimax`](#tag-minimax) | 1 |
 
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [Midjourney v8.2：森林里为食人魔修犄角的四格连环画](https://x.com/tisch_eins/status/2129470919072485701) — @tisch_eins · 13 likes · 0 reposts · 3 bookmarks
+- [Midjourney 极简提示：December + sref](https://x.com/airina_xyz/status/2129637262132691372) — @airina_xyz · 4 likes · 1 reposts · 3 bookmarks
 - [Midjourney：Elle Fanning 与五组电影光影 sref 混合](https://x.com/michaelrabone/status/2129199112218382848) — @michaelrabone · 43 likes · 1 reposts · 15 bookmarks
 - [Seedream / Midjourney / Flux / Nano Banana 对照：车站窗口里的老年夫妇](https://x.com/ai_artworkgen/status/2129336972258705622) — @ai_artworkgen · 9 likes · 0 reposts · 10 bookmarks
 - [Midjourney niji8：池边蟾蜍与金丝雀](https://x.com/heathergreen/status/2129335007919665571) — @heathergreen · 2 likes · 0 reposts · 0 bookmarks
@@ -103,6 +102,8 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
+- [GPT Image 2.6 / Nano Banana Pro：旅行地标双联摄影](https://x.com/Naiknelofar788/status/2129555270863147074) — @Naiknelofar788 · 36 likes · 3 reposts · 7 bookmarks
+- [MiniMax H3 / GPT Image / Nano Banana Pro 同题：夜市街边肖像](https://x.com/Goodmanprotocol/status/2129456786734288965) — @Goodmanprotocol · 27 likes · 0 reposts · 7 bookmarks
 - [GPT Image：足球运动员时尚广告](https://x.com/AIwithkhan/status/2129227747688128616) — @AIwithkhan · 68 likes · 1 reposts · 23 bookmarks
 - [GPT Image 2.6：参考图水彩插画](https://x.com/mehvishs25/status/2129234535674191932) — @mehvishs25 · 57 likes · 1 reposts · 21 bookmarks
 - [GPT Image：动漫哥特角色模板](https://x.com/icreatelife/status/2129266137397616749) — @icreatelife · 56 likes · 4 reposts · 11 bookmarks
@@ -138,6 +139,8 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-nano-banana"></a>`nano-banana`
 
+- [GPT Image 2.6 / Nano Banana Pro：旅行地标双联摄影](https://x.com/Naiknelofar788/status/2129555270863147074) — @Naiknelofar788 · 36 likes · 3 reposts · 7 bookmarks
+- [MiniMax H3 / GPT Image / Nano Banana Pro 同题：夜市街边肖像](https://x.com/Goodmanprotocol/status/2129456786734288965) — @Goodmanprotocol · 27 likes · 0 reposts · 7 bookmarks
 - [Seedream / Midjourney / Flux / Nano Banana 对照：车站窗口里的老年夫妇](https://x.com/ai_artworkgen/status/2129336972258705622) — @ai_artworkgen · 9 likes · 0 reposts · 10 bookmarks
 - [机械数字键盘爆炸图（四模型同题）](https://x.com/buildwithmuj/status/2129185351587795267) — @buildwithmuj · 4 likes · 0 reposts · 1 bookmarks
 - [Nano Banana 与 GPT Image：霜叶晚秋森林对照提示词](https://x.com/churvikv/status/2128864228786262375) — @churvikv · 19 likes · 1 reposts · 0 bookmarks
@@ -206,6 +209,7 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-minimax"></a>`minimax`
 
+- [MiniMax H3 / GPT Image / Nano Banana Pro 同题：夜市街边肖像](https://x.com/Goodmanprotocol/status/2129456786734288965) — @Goodmanprotocol · 27 likes · 0 reposts · 7 bookmarks
 - [Kling Image 4 / MiniMax H3：低角度耳机时尚封面](https://x.com/saniaspeaks_/status/2127392678610677845) — @saniaspeaks_ · 84 likes · 6 reposts · 34 bookmarks
 
 ### <a id="tag-wan"></a>`wan`
@@ -222,6 +226,7 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-07](archive/2026-12-07.md)** — 4 条
 - **[2026-12-06](archive/2026-12-06.md)** — 15 条
 - **[2026-12-05](archive/2026-12-05.md)** — 11 条
 - **[2026-12-04](archive/2026-12-04.md)** — 17 条
@@ -233,284 +238,86 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 9 条
 - **[2026-11-27](archive/2026-11-27.md)** — 12 条
 
-### 2026-12-06 精选
+### 2026-12-07 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-06.md](archive/2026-12-06.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-07.md](archive/2026-12-07.md)。下方长提示词只展示节选。
 
-当日可复制的图像提示词较多，已按互动与完整度收录 15 条（上限 20）。
+当日大量高互动生图帖把提示词放在 Telegram、图片或外链中，无法抽出可复制正文，已排除；最终按完整度与互动收录 4 条。
 
-### GPT Image：足球运动员时尚广告
+### GPT Image 2.6 / Nano Banana Pro：旅行地标双联摄影
 
-- **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/AIwithkhan/status/2129227747688128616](https://x.com/AIwithkhan/status/2129227747688128616)
-- **作者：** [@AIwithkhan](https://x.com/AIwithkhan)
-- **热度：** 68 likes · 1 reposts · 23 bookmarks
-- **发布时间：** 2026-12-05 22:53 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Create a premium, ultra-realistic sports fashion advertisement featuring a confident female football athlete with long dark braided hair, wearing a stylish red-and-white football jersey (number 10), matching shorts, white football socks with red stripes, and professional football cleats.
->
-> Position a gigantic black-and-white football as a monumental sculptural element. The female athlete is seated casually on top of the oversized football, one knee raised and the other leg extended naturally, creating a powerful, confident editorial pose.
->
->
-> …（全文见 [archive/2026-12-06.md](archive/2026-12-06.md)）
-
-### GPT Image 2.6：参考图水彩插画
-
-- **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/mehvishs25/status/2129234535674191932](https://x.com/mehvishs25/status/2129234535674191932)
-- **作者：** [@mehvishs25](https://x.com/mehvishs25)
-- **热度：** 57 likes · 1 reposts · 21 bookmarks
-- **发布时间：** 2026-12-05 23:20 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
+- **模型 tags：** `gpt-image` `nano-banana`
+- **来源：** [https://x.com/Naiknelofar788/status/2129555270863147074](https://x.com/Naiknelofar788/status/2129555270863147074)
+- **作者：** [@Naiknelofar788](https://x.com/Naiknelofar788)
+- **热度：** 36 likes · 3 reposts · 7 bookmarks
+- **发布时间：** 2026-12-06 20:35 CST (UTC+8)
+- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
 
 **提示词正文：**
 
-> Create a delicate, elegant, hand-painted watercolor illustration inspired by the provided reference image.
+> Create a stunning minimalist travel photography diptych celebrating [CITY / COUNTRY / LANDMARK NAME], presented as two large, vertically oriented photographs placed side by side in a clean horizontal composition.
 >
-> Use the reference image as the primary visual guide for the subject's appearance, facial features, hairstyle, clothing, accessories, colors, and overall aesthetic. Recreate the subject naturally in a beautiful new watercolor artwork rather than simply applying a watercolor filter to the original photograph. Preserve the recognizable identity and defining characteristics of the subject while interpreting the scene through an artistic illustration style.
+> FRAME 1 – THE ARCHITECTURAL WONDER (LEFT)
+>
+> Capture the most iconic architectural landmark of [DESTINATION] from a dramatic low-angle perspective, looking upwards towards its magnificent structure.
+>
+> Highlight its authentic architectural details, intricate carvings, columns, textures, symmetry and distinctive design. Let the monument dominate the frame against a beautiful, clear blue sky.
+>
+> FRAME 2 – THE OPEN SKY (RIGHT)
 >
 >
-> …（全文见 [archive/2026-12-06.md](archive/2026-12-06.md)）
+> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
 
-### GPT Image：动漫哥特角色模板
+### MiniMax H3 / GPT Image / Nano Banana Pro 同题：夜市街边肖像
 
-- **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/icreatelife/status/2129266137397616749](https://x.com/icreatelife/status/2129266137397616749)
-- **作者：** [@icreatelife](https://x.com/icreatelife)
-- 所属讨论串：完整提示词见作者自回 https://x.com/icreatelife/status/2129266217890557961
-- 同组回复：https://x.com/icreatelife/status/2129266217890557961
-- **热度：** 56 likes · 4 reposts · 11 bookmarks
-- **发布时间：** 2026-12-06 01:26 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
+- **模型 tags：** `minimax` `gpt-image` `nano-banana`
+- **来源：** [https://x.com/Goodmanprotocol/status/2129456786734288965](https://x.com/Goodmanprotocol/status/2129456786734288965)
+- **作者：** [@Goodmanprotocol](https://x.com/Goodmanprotocol)
+- **热度：** 27 likes · 0 reposts · 7 bookmarks
+- **发布时间：** 2026-12-06 14:03 CST (UTC+8)
+- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
 
 **提示词正文：**
 
-> a anime character, blending manga aesthetics with gothic influences, featuring [Character Description], simple background, a dark gray color scheme, a flat illustration style, minimalist lines, high contrast, mysterious and horror atmosphere, ense of eerie beauty
+> Create an ultra-realistic, cinematic candid portrait photograph of a beautiful young East Asian woman standing beside a traditional street-food stall in a lively nighttime Asian market.
+>
+> Main Subject & Appearance:
+> A young woman with natural, delicate facial features, fair skin, expressive dark eyes, and shoulder-length dark brown hair with soft wispy bangs. She wears a simple dark navy oversized coat. Capture her in a natural three-quarter side profile, looking thoughtfully toward something outside the frame, with a subtle, relaxed expression.
+>
+> Environment & Atmosphere:
+>
+>
+> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
 
-### Midjourney：Elle Fanning 与五组电影光影 sref 混合
+### Midjourney v8.2：森林里为食人魔修犄角的四格连环画
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/michaelrabone/status/2129199112218382848](https://x.com/michaelrabone/status/2129199112218382848)
-- **作者：** [@michaelrabone](https://x.com/michaelrabone)
-- **热度：** 43 likes · 1 reposts · 15 bookmarks
-- **发布时间：** 2026-12-05 21:00 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
+- **来源：** [https://x.com/tisch_eins/status/2129470919072485701](https://x.com/tisch_eins/status/2129470919072485701)
+- **作者：** [@tisch_eins](https://x.com/tisch_eins)
+- **热度：** 13 likes · 0 reposts · 3 bookmarks
+- **发布时间：** 2026-12-06 15:00 CST (UTC+8)
+- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
 
 **提示词正文：**
 
-> Street photo of Elle Fanning wearing a glamorous white bodycon dress --ar 3:2 --sref 1817778782::4 3349256275::3 2782365120::2 2645245632::2 2594221865 --sw 100 --stylize 250 --hd --v 8.2
-
-### GPT Image：冬日绘本城市奇境（地点可替换）
-
-- **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/icreatelife/status/2129323835140747314](https://x.com/icreatelife/status/2129323835140747314)
-- **作者：** [@icreatelife](https://x.com/icreatelife)
-- 所属讨论串：完整提示词见作者自回 https://x.com/icreatelife/status/2129323840459129037
-- 同组回复：https://x.com/icreatelife/status/2129323840459129037
-- **热度：** 42 likes · 4 reposts · 8 bookmarks
-- **发布时间：** 2026-12-06 05:15 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> UNIVERSAL PROMPT — A MAGICAL WINTER WONDERLAND | WHIMSICAL ILLUSTRATED STORYBOOK CITYSCAPE
->
-> Create a breathtaking, highly detailed, whimsical winter storybook illustration depicting [NEW YORK] transformed into a magical snowy wonderland. The artwork should resemble a premium hand-painted Christmas picture book, combining vintage European illustration, folk art, and charming miniature architectural details.
->
-> 1. CITYSCAPE & LANDMARKS
->
-> Showcase an enchanting panoramic view of [NEW YORK], featuring:
->
-> - Its most iconic landmarks, monuments and recognizable architecture.
-> - Famous bridges, towers, domes, historic buildings and distinctive skyline elements.
+> Prompt: 1/4
+> an adult fantasy repair pair, a woman aged 29 with a messy dark braid and a man aged 31 with untidy brown curls, weathered mature faces, practical patched blue and brown travel clothes and worn boots, a huge patient moss-grey ogre with broad ivory horns, one small tool roll, a length of bronze binding wire and a wooden ladder in a quiet forest clearing, the pair stand beside their open tool roll while the enormous ogre sits patiently in the clearing with one ivory horn missing its upper stone-like tip, the detached tip resting intact on a flat rock rather than a wound, wooden ladder and bronze wire ready beside the two small full adult figures, adult character-driven folklore com
 >
 >
-> …（全文见 [archive/2026-12-06.md](archive/2026-12-06.md)）
-
-### 90s 卧室 editorial 时尚肖像
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/antrospike/status/2129138710226821231](https://x.com/antrospike/status/2129138710226821231)
-- **作者：** [@antrospike](https://x.com/antrospike)
-- 所属讨论串：完整提示词见作者自回 https://x.com/antrospike/status/2129138711099244676
-- 同组回复：https://x.com/antrospike/status/2129138711099244676
-- **热度：** 29 likes · 5 reposts · 8 bookmarks
-- **发布时间：** 2026-12-05 17:00 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Style: Vintage 90s bedroom editorial, moody fashion photography, candid luxury aesthetic.
->
-> Shot: Medium-wide portrait, 35mm lens, slightly high angle, vertical composition.
->
-> Hair/outfit: Young woman in her mid-20s, long voluminous dark brunette hair with natural loose curls and a slightly messy side part. Black satin slip dress with delicate thin shoulder straps, minimal silver rings and delicate bracelets.
->
->
-> …（全文见 [archive/2026-12-06.md](archive/2026-12-06.md)）
-
-### ChatGPT：给头像加上圣诞帽
-
-- **模型 tags：** `chatgpt`
-- **来源：** [https://x.com/kenkenlewu/status/2129322337606775002](https://x.com/kenkenlewu/status/2129322337606775002)
-- **作者：** [@kenkenlewu](https://x.com/kenkenlewu)
-- **热度：** 13 likes · 9 reposts · 3 bookmarks
-- **发布时间：** 2026-12-06 05:09 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Edit my uploaded profile picture by adding a realistic, beautiful red Father Christmas (Santa Claus) hat to my head.
->
-> The hat should have a fluffy white fur trim around the base and a white pom-pom at the tip. Position it naturally on my head, making sure it fits my hairstyle and head shape perfectly.
->
-> Keep my original face, facial features, skin tone, hairstyle, outfit, pose, background and image quality exactly the same. Do not alter my appearance or change any other part of the picture.
->
-> Make the Santa hat look natural, well-fitted and seamlessly blended into the original picture.
->
-> The final image should be high-quality, sharp and suitable for use as a social media profile picture...
-
-### EmberShard 善意铠甲双图设定程序
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/ANGUS4277/status/2129075081964056642](https://x.com/ANGUS4277/status/2129075081964056642)
-- **作者：** [@ANGUS4277](https://x.com/ANGUS4277)
-- 所属讨论串：完整提示词见作者自回 https://x.com/ANGUS4277/status/2129075124410225004
-- 同组回复：https://x.com/ANGUS4277/status/2129075124410225004
-- **热度：** 17 likes · 7 reposts · 1 bookmarks
-- **发布时间：** 2026-12-05 12:47 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> # EMBERSHARD — THE ARMOR OF KINDNESS
-> ## Universal OC EmberShard Kindness Armor Development Program — V1.0
->
-> **THEME:** Character Identity × EmberShard Technology × Compassion × Protective Armor × Technomancy × Hope
->
-> **HOPE IS OUR WEAPON. COMPASSION IS OUR SHIELD. KINDNESS IS OUR POWER.**
->
-> **AUTHORIZED BY ANGUS THE EMBERWARDEN**
->
-> ━━━━━━━━━━━━━━━━━━━━━━
-> ## 01 | MASTER CONFIGURATION
-> ━━━━━━━━━━━━━━━━━━━━━━
->
-> **INPUT:** @Image1 — One or more original character reference sheets, illustrations, photographs, or detailed character descriptions representing the same character.
->
-> **OUTPUT:** Exactly TWO separate, exceptionally detailed images.
->
->
-> …（全文见 [archive/2026-12-06.md](archive/2026-12-06.md)）
-
-### Seedream / Midjourney / Flux / Nano Banana 对照：车站窗口里的老年夫妇
-
-- **模型 tags：** `seedream` `midjourney` `flux` `nano-banana`
-- **来源：** [https://x.com/ai_artworkgen/status/2129336972258705622](https://x.com/ai_artworkgen/status/2129336972258705622)
-- **作者：** [@ai_artworkgen](https://x.com/ai_artworkgen)
-- **热度：** 9 likes · 0 reposts · 10 bookmarks
-- **发布时间：** 2026-12-06 06:07 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> A Voyeuristic Shot framed through the ticket window grille of a ghost-town train station, Kodak Portra 800, Nikon F3, Nikkor 50mm f/1.4, an old couple in their seventies of Native American heritage in their best clothes, he in a black felt hat and turquoise bolo, she in a velvet skirt and silver jewellery, sitting on a bench on the empty platform sharing a sandwich, the tracks overgrown, warm late light, iron grille bars across the frame, zone focus on her silver cuff
-
-### GPT Image：灯塔看守角色设定与八格分镜
-
-- **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/bhushanpawar_ai/status/2129205528002019811](https://x.com/bhushanpawar_ai/status/2129205528002019811)
-- **作者：** [@bhushanpawar_ai](https://x.com/bhushanpawar_ai)
-- 所属讨论串：完整提示词见作者自回 https://x.com/bhushanpawar_ai/status/2129205534050091118
-- 同组回复：https://x.com/bhushanpawar_ai/status/2129205534050091118
-- **说明：** 原帖还说明了用 Seedance 2.5 做 30 秒短片的步骤，但运动提示词本身未出现在可复制正文中，故只收录完整的角色设定与分镜提示词，不标注 seedance。
-- **热度：** 9 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-05 21:25 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> 1/ Storyboard first. I made the keeper's character sheet, then fed it into GPT Image 2 as a reference for an 8-panel storyboard.
->
-> Character sheet prompt:
->
-> Cinematic character reference sheet of one original fictional man, an old lighthouse keeper, about 75 years old. Weathered sun-and-salt-worn skin with deep wrinkles, short white beard neatly trimmed, thin white hair under a dark navy wool knit cap, kind pale grey-blue eyes, slightly crooked nose. Wears a heavy dark navy wool pea coat over a cream cable-knit fisherman sweater, worn brown leather gloves tucked in a pocket, dark trousers, old black rubber boots. Three views side by side on a plain neutral grey studio background: full-body fro
->
->
-> …（全文见 [archive/2026-12-06.md](archive/2026-12-06.md)）
-
-### 机械数字键盘爆炸图（四模型同题）
-
-- **模型 tags：** `gpt-image` `nano-banana` `seedream` `kling`
-- **来源：** [https://x.com/buildwithmuj/status/2129185351587795267](https://x.com/buildwithmuj/status/2129185351587795267)
-- **作者：** [@buildwithmuj](https://x.com/buildwithmuj)
-- 所属讨论串：完整提示词见作者自回 https://x.com/buildwithmuj/status/2129185581846364322
-- 同组回复：https://x.com/buildwithmuj/status/2129185581846364322
-- **热度：** 4 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-05 20:05 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Minimal industrial design concept render of a compact mechanical numpad with a modular side control panel, shown as a precise exploded view: every component floats apart along one diagonal axis running down the tall frame, evenly spaced and perfectly aligned, as if the device were disassembled in mid-air. Layers from front to back: warm off-white and light grey keycaps with small dark grey legends (numbers 0-9, plus, minus, enter) and two burnt-orange accent keys; mechanical switches with clear housings and visible metal springs inside them; a bead-blasted aluminium switch plate; a dark green circuit board with tiny components and a USB-C port; a soft grey anodised aluminium case with small
->
->
-> …（全文见 [archive/2026-12-06.md](archive/2026-12-06.md)）
-
-### Midjourney niji8：池边蟾蜍与金丝雀
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/heathergreen/status/2129335007919665571](https://x.com/heathergreen/status/2129335007919665571)
-- **作者：** [@heathergreen](https://x.com/heathergreen)
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-06 06:00 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> a charming illustrated scene of a toad and a bright yellow canary sitting side by side on a moss-covered rock beside a quiet pond, delicate water reflections, lily pads and reeds, soft natural light, whimsical storybook style, rich yet gentle colors, finely textured details, balanced composition --ar 4:5 --sref 3392881415 706161720 --hd --niji 8
-
-### Midjourney niji8：圣诞球中的线描猫头鹰
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/heathergreen/status/2129229323232330194](https://x.com/heathergreen/status/2129229323232330194)
-- **作者：** [@heathergreen](https://x.com/heathergreen)
-- **热度：** 0 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-05 23:00 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Intricate black line art on a pure white background: a fantastical owl nestled inside a large spherical Christmas ornament, centered composition, ornate glass bauble with delicate engraved patterns and a small hanging cap, finely detailed layered feathers, expressive luminous eyes, subtle winter foliage and stars framing the owl, elegant storybook fantasy illustration, crisp clean contours, varied line weight, high contrast, no shading or color. --ar 4:5 --sref 3386482787 3714331908 360566303 --hd --niji 8
+> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
 
 ### Midjourney 极简提示：December + sref
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/airina_xyz/status/2129273617238368510](https://x.com/airina_xyz/status/2129273617238368510)
+- **来源：** [https://x.com/airina_xyz/status/2129637262132691372](https://x.com/airina_xyz/status/2129637262132691372)
 - **作者：** [@airina_xyz](https://x.com/airina_xyz)
-- **热度：** 0 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-06 01:56 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
+- **热度：** 4 likes · 1 reposts · 3 bookmarks
+- **发布时间：** 2026-12-07 02:01 CST (UTC+8)
+- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
 
 **提示词正文：**
 
-> December --ar 16:9 --sref 2936894770 3300705249 1587007062
-
-### GPT Image 2.6：STRENGTH 健身大片
-
-- **模型 tags：** `gpt-image`
-- **来源：** [https://x.com/ZDuo_MoreAi/status/2129122602777977153](https://x.com/ZDuo_MoreAi/status/2129122602777977153)
-- **作者：** [@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-05 15:56 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Cinematic fitness campaign, oversized dumbbell placed diagonally like a statement prop, female model in red performance wear and white shorts seated on one side of the dumbbell, one leg bent, one extended, minimal black studio, reflective floor, bold word “STRENGTH” behind in large typography, sharp lighting, ultra-clean composition, luxury sports aesthetic, 1:1.
+> December --ar 16:9 --sref 760450026 753726144 865001633
 
 ## 收录标准 / Criteria
 
