@@ -8,20 +8,24 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-07 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-08 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
+| [`midjourney`](#tag-midjourney) | 5 |
+| [`chatgpt`](#tag-chatgpt) | 2 |
 | [`gpt-image`](#tag-gpt-image) | 2 |
-| [`midjourney`](#tag-midjourney) | 2 |
-| [`nano-banana`](#tag-nano-banana) | 2 |
-| [`minimax`](#tag-minimax) | 1 |
-
+| [`elevenlabs`](#tag-elevenlabs) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [Midjourney 6.1 伦勃朗风格：海怪袭击帆船](https://x.com/michaelrabone/status/2129923906752372777) — @michaelrabone · 16 likes · 1 reposts · 7 bookmarks
+- [Midjourney v8.2 四连：影子偷走吐司的哥特早餐](https://x.com/tisch_eins/status/2129833308318019736) — @tisch_eins · 12 likes · 0 reposts · 2 bookmarks
+- [Midjourney 极简提示：December + 三重 sref](https://x.com/airina_xyz/status/2129998643126255638) — @airina_xyz · 3 likes · 0 reposts · 1 bookmarks
+- [Midjourney v8.2 两连：镜中倒影离开舞者](https://x.com/tisch_eins/status/2130014492792615081) — @tisch_eins · 2 likes · 0 reposts · 1 bookmarks
+- [Midjourney niji 8 sref 混合：老虎头顶的小鸟](https://x.com/heathergreen/status/2129954586458837138) — @heathergreen · 0 likes · 0 reposts · 1 bookmarks
 - [Midjourney v8.2：森林里为食人魔修犄角的四格连环画](https://x.com/tisch_eins/status/2129470919072485701) — @tisch_eins · 13 likes · 0 reposts · 3 bookmarks
 - [Midjourney 极简提示：December + sref](https://x.com/airina_xyz/status/2129637262132691372) — @airina_xyz · 4 likes · 1 reposts · 3 bookmarks
 - [Midjourney：Elle Fanning 与五组电影光影 sref 混合](https://x.com/michaelrabone/status/2129199112218382848) — @michaelrabone · 43 likes · 1 reposts · 15 bookmarks
@@ -102,6 +106,8 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
+- [GPT Image 2.6：日式街头俯拍街头风人像](https://x.com/claire44/status/2129944140720869596) — @claire44 · 26 likes · 12 reposts · 3 bookmarks
+- [ElevenLabs Image & Video（GPT Image 2.5）：放大单一身体部位的编辑风角色海报模板](https://x.com/VigoCreativeAI/status/2129931667984855173) — @VigoCreativeAI · 22 likes · 1 reposts · 11 bookmarks
 - [GPT Image 2.6 / Nano Banana Pro：旅行地标双联摄影](https://x.com/Naiknelofar788/status/2129555270863147074) — @Naiknelofar788 · 36 likes · 3 reposts · 7 bookmarks
 - [MiniMax H3 / GPT Image / Nano Banana Pro 同题：夜市街边肖像](https://x.com/Goodmanprotocol/status/2129456786734288965) — @Goodmanprotocol · 27 likes · 0 reposts · 7 bookmarks
 - [GPT Image：足球运动员时尚广告](https://x.com/AIwithkhan/status/2129227747688128616) — @AIwithkhan · 68 likes · 1 reposts · 23 bookmarks
@@ -196,6 +202,8 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-chatgpt"></a>`chatgpt`
 
+- [ChatGPT：奢华卧室柔光魅力人像](https://x.com/kanamilinda/status/2129863530790699230) — @kanamilinda · 54 likes · 5 reposts · 15 bookmarks
+- [ChatGPT：暗黑奇幻奢华紫角少女](https://x.com/antrospike/status/2129923858610463137) — @antrospike · 20 likes · 1 reposts · 7 bookmarks
 - [ChatGPT：给头像加上圣诞帽](https://x.com/kenkenlewu/status/2129322337606775002) — @kenkenlewu · 13 likes · 9 reposts · 3 bookmarks
 - [日系萌系变形角色海报长提示词（单主体、无文字）](https://x.com/798145343h/status/2128094151095050569) — @798145343h · 225 likes · 8 reposts · 100 bookmarks
 
@@ -216,8 +224,17 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 - [角色六视图定妆表（全身+超特写）](https://x.com/simonecanciello/status/2127077071276982544) — @simonecanciello · 221 likes · 10 reposts · 394 bookmarks
 
+### <a id="tag-elevenlabs"></a>`elevenlabs`
+
+- [ElevenLabs Image & Video（GPT Image 2.5）：放大单一身体部位的编辑风角色海报模板](https://x.com/VigoCreativeAI/status/2129931667984855173) — @VigoCreativeAI · 22 likes · 1 reposts · 11 bookmarks
+
 ### 未标注模型
 
+- [霓虹听音室：声波光带环绕的时尚人像](https://x.com/runaroseee/status/2129818192986136818) — @runaroseee · 45 likes · 10 reposts · 2 bookmarks
+- [Scarlett 特别行动队员：战术装备与直升机撤离区](https://x.com/Novasynthetica/status/2129795789937660026) — @Novasynthetica · 42 likes · 8 reposts · 4 bookmarks
+- [胜利光环：未来热带海湾玻璃栈桥上的时尚人像](https://x.com/runaroseee/status/2129773085637411136) — @runaroseee · 51 likes · 3 reposts · 2 bookmarks
+- [SOULBOUND — THE OTHER HALF：为 OC 生成灵魂伴侣的三图提示词](https://x.com/ANGUS4277/status/2129875694301655544) — @ANGUS4277 · 8 likes · 1 reposts · 1 bookmarks
+- [A Kiss of Rain：大西洋城木栈道夏雨人像](https://x.com/CopperPhoenixX/status/2130024393644413058) — @CopperPhoenixX · 5 likes · 1 reposts · 0 bookmarks
 - [90s 卧室 editorial 时尚肖像](https://x.com/antrospike/status/2129138710226821231) — @antrospike · 29 likes · 5 reposts · 8 bookmarks
 - [EmberShard 善意铠甲双图设定程序](https://x.com/ANGUS4277/status/2129075081964056642) — @ANGUS4277 · 17 likes · 7 reposts · 1 bookmarks
 - [写实奇幻：黄龙女寨温泉边洗脚的女头目](https://x.com/lilibubbleworld/status/2128480187826274425) — @lilibubbleworld · 6 likes · 0 reposts · 1 bookmarks
@@ -226,6 +243,7 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-08](archive/2026-12-08.md)** — 14 条
 - **[2026-12-07](archive/2026-12-07.md)** — 4 条
 - **[2026-12-06](archive/2026-12-06.md)** — 15 条
 - **[2026-12-05](archive/2026-12-05.md)** — 11 条
@@ -238,86 +256,284 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 9 条
 - **[2026-11-27](archive/2026-11-27.md)** — 12 条
 
-### 2026-12-07 精选
+### 2026-12-08 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-07.md](archive/2026-12-07.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-08.md](archive/2026-12-08.md)。下方长提示词只展示节选。
 
-当日大量高互动生图帖把提示词放在 Telegram、图片或外链中，无法抽出可复制正文，已排除；最终按完整度与互动收录 4 条。
+当日大量高互动生图帖把提示词放在 Telegram、图片或外链中，无法抽出可复制正文，已排除；与前一日已收录的「旅行地标双联摄影」同题的帖子按内容重复排除。最终收录 14 条。
 
-### GPT Image 2.6 / Nano Banana Pro：旅行地标双联摄影
+### ChatGPT：奢华卧室柔光魅力人像
 
-- **模型 tags：** `gpt-image` `nano-banana`
-- **来源：** [https://x.com/Naiknelofar788/status/2129555270863147074](https://x.com/Naiknelofar788/status/2129555270863147074)
-- **作者：** [@Naiknelofar788](https://x.com/Naiknelofar788)
-- **热度：** 36 likes · 3 reposts · 7 bookmarks
-- **发布时间：** 2026-12-06 20:35 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
-
-**提示词正文：**
-
-> Create a stunning minimalist travel photography diptych celebrating [CITY / COUNTRY / LANDMARK NAME], presented as two large, vertically oriented photographs placed side by side in a clean horizontal composition.
->
-> FRAME 1 – THE ARCHITECTURAL WONDER (LEFT)
->
-> Capture the most iconic architectural landmark of [DESTINATION] from a dramatic low-angle perspective, looking upwards towards its magnificent structure.
->
-> Highlight its authentic architectural details, intricate carvings, columns, textures, symmetry and distinctive design. Let the monument dominate the frame against a beautiful, clear blue sky.
->
-> FRAME 2 – THE OPEN SKY (RIGHT)
->
->
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
-
-### MiniMax H3 / GPT Image / Nano Banana Pro 同题：夜市街边肖像
-
-- **模型 tags：** `minimax` `gpt-image` `nano-banana`
-- **来源：** [https://x.com/Goodmanprotocol/status/2129456786734288965](https://x.com/Goodmanprotocol/status/2129456786734288965)
-- **作者：** [@Goodmanprotocol](https://x.com/Goodmanprotocol)
-- **热度：** 27 likes · 0 reposts · 7 bookmarks
-- **发布时间：** 2026-12-06 14:03 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+- **模型 tags：** `chatgpt`
+- **来源：** [https://x.com/kanamilinda/status/2129863530790699230](https://x.com/kanamilinda/status/2129863530790699230)
+- **作者：** [@kanamilinda](https://x.com/kanamilinda)
+- **热度：** 54 likes · 5 reposts · 15 bookmarks
+- **发布时间：** 2026-12-07 17:00 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
 
 **提示词正文：**
 
-> Create an ultra-realistic, cinematic candid portrait photograph of a beautiful young East Asian woman standing beside a traditional street-food stall in a lively nighttime Asian market.
+> Prompt — Luxury Bedroom Soft Glam Portrait
 >
-> Main Subject & Appearance:
-> A young woman with natural, delicate facial features, fair skin, expressive dark eyes, and shoulder-length dark brown hair with soft wispy bangs. She wears a simple dark navy oversized coat. Capture her in a natural three-quarter side profile, looking thoughtfully toward something outside the frame, with a subtle, relaxed expression.
+> A highly detailed, photorealistic fashion editorial portrait, vertical 9:16 composition, featuring a beautiful adult East Asian woman with delicate facial features, fair porcelain skin, large expressive eyes, a refined nose bridge, soft rosy lips, and naturally elegant makeup.
 >
-> Environment & Atmosphere:
->
->
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
+> She has long, voluminous dark chocolate-brown wavy hair, with soft layered bangs framing her face and cascading curls flowing over her shoulders and down her back. Her face is slightly turned toward the camera, creating gentle eye contact with a subtle, alluring expression.
 
-### Midjourney v8.2：森林里为食人魔修犄角的四格连环画
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### 霓虹听音室：声波光带环绕的时尚人像
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/runaroseee/status/2129818192986136818](https://x.com/runaroseee/status/2129818192986136818)
+- **作者：** [@runaroseee](https://x.com/runaroseee)
+- **热度：** 45 likes · 10 reposts · 2 bookmarks
+- **发布时间：** 2026-12-07 14:00 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> A photorealistic cinematic fashion portrait of a beautiful young woman sitting in a dark mirrored listening room, translucent ribbons of colorful sound-wave light wrapping around her like a private year-in-review, long voluminous auburn hair catching magenta and cobalt highlights, glowing skin, chrome lilac eyeshadow and a glossy mauve lip, wearing a liquid-black mini dress with a sculpted silver neckpiece inspired by luxury headphones, one hand on a spinning vinyl record on a glass table, reflections of the light-ribbons multiplied in the mirrors, no brand logos, shot on 50mm at f/1.6, ultra-realistic, photorealistic, 8K
+
+### Scarlett 特别行动队员：战术装备与直升机撤离区
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/Novasynthetica/status/2129795789937660026](https://x.com/Novasynthetica/status/2129795789937660026)
+- **作者：** [@Novasynthetica](https://x.com/Novasynthetica)
+- **热度：** 42 likes · 8 reposts · 4 bookmarks
+- **发布时间：** 2026-12-07 12:31 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> STYLE & REALISM
+>
+> Create an exceptionally detailed, photorealistic cinematic portrait of the woman as an elite special operations agent in a modern military action movie. Translate the illustrated costume into believable, functional tactical equipment while preserving its distinctive golden-yellow and charcoal-gray color scheme.
+>
+> Absolutely no cartoon, anime, illustration or artificial CGI appearance.
+>
+> WARDROBE & EQUIPMENT
+> Form-fitting charcoal-gray tactical bodysuit constructed from reinforced military-grade fabric.
+> Golden-yellow armored torso panels with realistic protective stitching.
+> Golden-yellow tactical gauntlets featuring white star insignia.
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### GPT Image 2.6：日式街头俯拍街头风人像
+
+- **模型 tags：** `gpt-image`
+- **来源：** [https://x.com/claire44/status/2129944140720869596](https://x.com/claire44/status/2129944140720869596)
+- **作者：** [@claire44](https://x.com/claire44)
+- 所属讨论串：完整提示词见作者自回 https://x.com/claire44/status/2129944177303605733
+- 同组回复：https://x.com/claire44/status/2129944177303605733
+- **热度：** 26 likes · 12 reposts · 3 bookmarks
+- **发布时间：** 2026-12-07 22:20 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> Use my uploaded reference image as the exact identity reference. Preserve my original facial features, skin tone, face shape, body proportions and natural appearance. Do not change my identity.
+>
+> Create an ultra-realistic cinematic street-style portrait in a busy Japanese city street.
+>
+> Pose and camera angle: The woman stands still in the center of a grey tiled pedestrian walkway, looking directly up at the camera with a calm, slightly serious expression. Her hands are positioned behind her back. Photograph her from a high overhead angle, as if the camera is positioned above her looking straight down. Frame her from head to upper thighs.
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### 胜利光环：未来热带海湾玻璃栈桥上的时尚人像
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/runaroseee/status/2129773085637411136](https://x.com/runaroseee/status/2129773085637411136)
+- **作者：** [@runaroseee](https://x.com/runaroseee)
+- **热度：** 51 likes · 3 reposts · 2 bookmarks
+- **发布时间：** 2026-12-07 11:00 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> A photorealistic cinematic fashion portrait of a beautiful young woman standing on a glass pier over a futuristic tropical bay at dusk, a colossal ring of golden victory light expanding across the water behind her and lifting sprays of glowing droplets into the air, long sleek black hair sweeping to one side, luminous skin, sharp champagne-gold eyeliner and a glossy nude lip, wearing a sculpted iridescent sea-glass corset gown with a liquid hem that looks wet and a sheer cape catching the light like a wave, one hand slightly raised as if she just landed the win, warm gold and teal water reflections on her face, distant cliff villas and hovering lanterns, shot from a low three-quarter angle on a 35mm lens, epic cinematic photography, ultra-realistic, photorealistic, 8K
+
+### ElevenLabs Image & Video（GPT Image 2.5）：放大单一身体部位的编辑风角色海报模板
+
+- **模型 tags：** `elevenlabs` `gpt-image`
+- **来源：** [https://x.com/VigoCreativeAI/status/2129931667984855173](https://x.com/VigoCreativeAI/status/2129931667984855173)
+- **作者：** [@VigoCreativeAI](https://x.com/VigoCreativeAI)
+- 所属讨论串：完整提示词见作者自回 https://x.com/VigoCreativeAI/status/2129932019228459376
+- 同组回复：https://x.com/VigoCreativeAI/status/2129932019228459376
+- **热度：** 22 likes · 1 reposts · 11 bookmarks
+- **发布时间：** 2026-12-07 21:30 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> Create one finished [9:16 or 16:9] editorial character poster on edge-to-edge off-white paper #F3F1EB.
+>
+> STYLE: a monumental, asymmetric character silhouette built from few interlocking circles, capsules, wedges and tapered limbs; enlarge anatomy according to the gesture. Nearly black, radically reduced facial marks cut like paper shapes. Dominant hot pink #F553D2 with a warm red-coral gradient #F42726, plus cobalt #293EA1 and emerald #13785D. Mostly flat, crisp shapes, with soft dark airbrushed shading only at overlaps.
+>
+> SUBJECT: [WHO, WITH ONE HUGE BODY PART, AND ONE TINY OBJECT]
+> ACTION: [THE ONE GESTURE, for example a giant ear tilting toward two tiny people whispering]
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### ChatGPT：暗黑奇幻奢华紫角少女
+
+- **模型 tags：** `chatgpt`
+- **来源：** [https://x.com/antrospike/status/2129923858610463137](https://x.com/antrospike/status/2129923858610463137)
+- **作者：** [@antrospike](https://x.com/antrospike)
+- **热度：** 20 likes · 1 reposts · 7 bookmarks
+- **发布时间：** 2026-12-07 20:59 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> Style: Photorealistic luxury fantasy fashion editorial, dark feminine aesthetic, cinematic studio photography, realistic human proportions with subtle gothic styling.
+>
+> Shot: Vertical 3:4, seated three-quarter full-body portrait, slightly low camera angle, 50mm lens perspective, elegant editorial composition.
+>
+> Identity: Use the saved face reference as the ONLY facial identity source. Preserve exact facial proportions, green-grey eyes, natural freckles, distinctive features and realistic skin texture.
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### Midjourney 6.1 伦勃朗风格：海怪袭击帆船
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/tisch_eins/status/2129470919072485701](https://x.com/tisch_eins/status/2129470919072485701)
+- **来源：** [https://x.com/michaelrabone/status/2129923906752372777](https://x.com/michaelrabone/status/2129923906752372777)
+- **作者：** [@michaelrabone](https://x.com/michaelrabone)
+- **热度：** 16 likes · 1 reposts · 7 bookmarks
+- **发布时间：** 2026-12-07 21:00 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> Cthulhu attacking sailing ship --ar 3:2 --raw --sref 1196370283 --sw 100 --stylize 600 --v 6.1
+
+### Midjourney v8.2 四连：影子偷走吐司的哥特早餐
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/tisch_eins/status/2129833308318019736](https://x.com/tisch_eins/status/2129833308318019736)
 - **作者：** [@tisch_eins](https://x.com/tisch_eins)
-- **热度：** 13 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-12-06 15:00 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+- **热度：** 12 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-07 15:00 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
 
 **提示词正文：**
 
 > Prompt: 1/4
-> an adult fantasy repair pair, a woman aged 29 with a messy dark braid and a man aged 31 with untidy brown curls, weathered mature faces, practical patched blue and brown travel clothes and worn boots, a huge patient moss-grey ogre with broad ivory horns, one small tool roll, a length of bronze binding wire and a wooden ladder in a quiet forest clearing, the pair stand beside their open tool roll while the enormous ogre sits patiently in the clearing with one ivory horn missing its upper stone-like tip, the detached tip resting intact on a flat rock rather than a wound, wooden ladder and bronze wire ready beside the two small full adult figures, adult character-driven folklore com
->
->
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
+> recurring adult woman aged 36 with a short black bob and a silver streak at the left temple, dark eyes and a small crescent tattoo on her left shoulder, an opaque black sleeveless linen wrap dress with a calf-length skirt, bare shoulders and arms, a narrow burgundy waist sash, a tarnished silver coffee pot and one cream cup, a tall-windowed Victorian kitchen with cracked charcoal tiles, Wide establishing view from a high kitchen corner, the woman is a small full figure at the right pouring coffee into the cup, long shadows extend from every chair except her, the pale tiles beside her feet remain conspicuously empty, show the room before the supernatural interruption, mature gothi
 
-### Midjourney 极简提示：December + sref
 
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/airina_xyz/status/2129637262132691372](https://x.com/airina_xyz/status/2129637262132691372)
-- **作者：** [@airina_xyz](https://x.com/airina_xyz)
-- **热度：** 4 likes · 1 reposts · 3 bookmarks
-- **发布时间：** 2026-12-07 02:01 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### SOULBOUND — THE OTHER HALF：为 OC 生成灵魂伴侣的三图提示词
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/ANGUS4277/status/2129875694301655544](https://x.com/ANGUS4277/status/2129875694301655544)
+- **作者：** [@ANGUS4277](https://x.com/ANGUS4277)
+- 所属讨论串：完整提示词见作者自回 https://x.com/ANGUS4277/status/2129875733010960757
+- 同组回复：https://x.com/ANGUS4277/status/2129875733010960757
+- **热度：** 8 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-07 17:48 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
 
 **提示词正文：**
 
-> December --ar 16:9 --sref 760450026 753726144 865001633
+> SOULBOUND — THE OTHER HALF
+> Universal OC Romantic Partner & Compatibility Generator — V1.0
+>
+> THEME: Character Identity × Romantic Compatibility × Emotional Connection × Complementary Personalities × Soulmates × Visual Storytelling
+>
+> ━━━━━━━━━━━━━━━━━━━━━━
+> 01 | MASTER CONFIGURATION
+> ━━━━━━━━━━━━━━━━━━━━━━
+> INPUT: @Image1 — One or more original character reference sheets, illustrations, portraits, or detailed character descriptions representing the same character.
+>
+> OUTPUT: Exactly THREE separate, exceptionally detailed images.
+>
+> Image 1: Cinematic full-body character reveal of the newly designed romantic partner.
+>
+> Image 2: Comprehensive romantic partner character reference and compatibility sheet.
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### A Kiss of Rain：大西洋城木栈道夏雨人像
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/CopperPhoenixX/status/2130024393644413058](https://x.com/CopperPhoenixX/status/2130024393644413058)
+- **作者：** [@CopperPhoenixX](https://x.com/CopperPhoenixX)
+- **热度：** 5 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-08 03:39 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> A Kiss of Rain — Atlantic City Boardwalk
+>
+> **SCENE DIRECTIVE**
+>
+> Create an exquisite, ultra-photorealistic cinematic outdoor fashion portrait featuring the uploaded person walking barefoot along the iconic rain-soaked Atlantic City Boardwalk in New Jersey, embracing a gentle summer rainfall against the timeless backdrop of the Jersey Shore.
+>
+> **PRODUCTION STANDARD**
+>
+> - 16K Hollywood VFX Master
+> - ARRI ALEXA 65 cinematic photography
+> - Cinematic Editorial Photorealism
+> - Rec.709 Kodak 2383 color science
+> - 85mm portrait lens
+> - Cinematic HDR with preserved shadow detail
+> - Vertical 3:4 aspect ratio
+> - Full-body, head-to-toe composition
+> - Physically accurate rainfall, materials and atmospheric effects
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### Midjourney 极简提示：December + 三重 sref
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/airina_xyz/status/2129998643126255638](https://x.com/airina_xyz/status/2129998643126255638)
+- **作者：** [@airina_xyz](https://x.com/airina_xyz)
+- **热度：** 3 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-08 01:57 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> December --ar 16:9 --sref 1532849884 3192669212 2080356100
+
+### Midjourney v8.2 两连：镜中倒影离开舞者
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/tisch_eins/status/2130014492792615081](https://x.com/tisch_eins/status/2130014492792615081)
+- **作者：** [@tisch_eins](https://x.com/tisch_eins)
+- **热度：** 2 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-08 03:00 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> Prompt: 1/2
+> recurring adult male dancer aged 38 with long black hair tied low, a silver hoop in his left ear and a thin scar through his right eyebrow, an open sleeveless black waistcoat over his bare chest, high-waisted black trousers and soft leather boots, one long burgundy silk ribbon used as a tie at his right wrist, an abandoned mirrored ballroom with a cracked checkerboard floor and tall unlit chandeliers, Distant symmetrical frontal establishing view down the ballroom, the dancer stands small at centre with both arms lowered while his reflected right arm is visibly still raised, the whole empty room and mismatched gestures must be readable, adult gothic graphic novel illustration, el
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### Midjourney niji 8 sref 混合：老虎头顶的小鸟
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/heathergreen/status/2129954586458837138](https://x.com/heathergreen/status/2129954586458837138)
+- **作者：** [@heathergreen](https://x.com/heathergreen)
+- **热度：** 0 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-07 23:02 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> a small colorful bird rests gently on top of a tiger’s head, cute whimsical illustration, close-up portrait with both faces clearly visible, soft rounded features, expressive eyes, detailed striped fur and delicate feathers, warm harmonious colors, soft natural lighting, charming playful mood, clean polished storybook art --ar 4:5 --sref 172010408 1092926684 1891046452 2311148375 --hd --niji 8
 
 ## 收录标准 / Criteria
 
