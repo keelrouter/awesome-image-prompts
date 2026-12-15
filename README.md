@@ -8,22 +8,33 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-14 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-15 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`midjourney`](#tag-midjourney) | 11 |
-| [`seedream`](#tag-seedream) | 2 |
-| [`magnific`](#tag-magnific) | 1 |
-| [`grok-imagine`](#tag-grok-imagine) | 1 |
-| [`nano-banana`](#tag-nano-banana) | 1 |
-| [`chatgpt`](#tag-chatgpt) | 1 |
-| [`qwen-image`](#tag-qwen-image) | 1 |
+| [`midjourney`](#tag-midjourney) | 15 |
+| [`nano-banana`](#tag-nano-banana) | 2 |
+| [`gpt-image`](#tag-gpt-image) | 2 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [Midjourney V9：机械兰花人形生物、1980 年代 Macintosh 复古品牌与 CRT 叠加](https://x.com/Ror_Fly/status/2132510900917530955) — @Ror_Fly · 194 likes · 16 reposts · 105 bookmarks
+- [Midjourney V9 可替换模板：美国公路电影风超写实电影剧照](https://x.com/92digitalartArt/status/2132607819253764516) — @92digitalartArt · 6 likes · 2 reposts · 3 bookmarks
+- [Midjourney V9 电影感街头摄影：东京表参道精品店街](https://x.com/VIBEQUIRKLABS/status/2132483935833674194) — @VIBEQUIRKLABS · 33 likes · 3 reposts · 12 bookmarks
+- [Midjourney V9 电影感街头摄影：东京下北泽古着店小巷](https://x.com/VIBEQUIRKLABS/status/2132487378786988331) — @VIBEQUIRKLABS · 28 likes · 2 reposts · 13 bookmarks
+- [Midjourney v9 复古赛璐璐动画风 sref 分享：--sref 854248339 与四张示例提示词](https://x.com/tisch_eins/status/2132490821769343227) — @tisch_eins · 2 likes · 1 reposts · 1 bookmarks
+- [Midjourney v9 重跑旧提示词：戴黑色牛仔帽、绿色毛衣的复古胶片感人像](https://x.com/bri_guy_ai/status/2132489457680924954) — @bri_guy_ai · 36 likes · 2 reposts · 11 bookmarks
+- [Midjourney v9 1990 年代有线电视卡通风四格：穿轮滑鞋的餐厅老板追逐逃跑的派](https://x.com/tisch_eins/status/2132551213166039407) — @tisch_eins · 1 likes · 0 reposts · 0 bookmarks
+- [Midjourney V9 文字排版设计：五组竖排手绘粗体字与各自 sref](https://x.com/heathergreen/status/2132536098496876815) — @heathergreen · 0 likes · 0 reposts · 1 bookmarks
+- [Midjourney V9：Charlize Theron 海岸日落长曝光胶片风](https://x.com/michaelrabone/status/2132460615968985373) — @michaelrabone · 25 likes · 0 reposts · 12 bookmarks
+- [Midjourney V9 sref 混搭：雪枝上的金色毛茸茸奇幻小生物](https://x.com/heathergreen/status/2132490816568307808) — @heathergreen · 0 likes · 0 reposts · 0 bookmarks
+- [Midjourney V9 浪漫主义历史画风：坠机飞艇幸存者漂浮在云海上（仿《梅杜萨之筏》）](https://x.com/ZefredAi/status/2132543384698884285) — @ZefredAi · 0 likes · 0 reposts · 0 bookmarks
+- [Midjourney V9 电影感写实人像：鸟居石阶上回头微笑的草帽女子](https://x.com/sfoxzz/status/2132402676164096352) — @sfoxzz · 1 likes · 0 reposts · 0 bookmarks
+- [Midjourney V9 sref 混搭：丝网印刷风的愤怒拟人仙人掌](https://x.com/heathergreen/status/2132596493928546729) — @heathergreen · 0 likes · 0 reposts · 0 bookmarks
+- [Midjourney V9：学校天台吹泡泡的女生（胶片质感）](https://x.com/sfoxzz/status/2132387749047288003) — @sfoxzz · 0 likes · 0 reposts · 0 bookmarks
+- [Midjourney V9：白墙小巷里用小镜子映出云朵的女生](https://x.com/sfoxzz/status/2132387484122374469) — @sfoxzz · 0 likes · 0 reposts · 0 bookmarks
 - [Midjourney V9 可替换模板：复古未来主义 × 韦斯·安德森电影剧照](https://x.com/MayorKingAI/status/2132080535690518608) — @MayorKingAI · 249 likes · 19 reposts · 185 bookmarks
 - [Midjourney V9 电影感参考图工作流：四码 sref 混搭参数（blend）](https://x.com/lloydcreates/status/2132148377571701188) — @lloydcreates · 164 likes · 10 reposts · 150 bookmarks
 - [Midjourney V9 角色设定模板：全身正面 + 面部特写双视图（sref + profile）](https://x.com/imhealmachine/status/2132064444821930048) — @imhealmachine · 108 likes · 12 reposts · 73 bookmarks
@@ -181,6 +192,8 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
+- [Nano Banana 3 / GPT Image 2.6：把参考照片变成手绘复古圣诞贺卡插画](https://x.com/Goodmanprotocol/status/2132390490477896119) — @Goodmanprotocol · 55 likes · 9 reposts · 7 bookmarks
+- [GPT Image「Tiny Brand Worlds」：把品牌变成微缩 3D 卡通世界的广告海报（作者自回）](https://x.com/aziz4ai/status/2132454982477599077) — @aziz4ai · 6 likes · 2 reposts · 10 bookmarks
 - [Nano Banana vs GPT Image 2 同提示词对照：卷发雀斑女性的编辑风棚拍人像](https://x.com/Ozayrr_irl/status/2131715013752635584) — @Ozayrr_irl · 29 likes · 2 reposts · 11 bookmarks
 - [低角度伸手向镜头的动感时尚人像（GPT 2.5 Flare / Grok / Nano Pro / Seedream 同提示词）](https://x.com/KylaVossWrites/status/2131559618010910811) — @KylaVossWrites · 19 likes · 5 reposts · 5 bookmarks
 - [戴口罩人物的手机自拍风室内人像：GPT / Nano Banana 3 / Midjourney 三组 JSON 提示词](https://x.com/Live_life_style/status/2131561021110448430) — @Live_life_style · 6 likes · 0 reposts · 5 bookmarks
@@ -228,6 +241,8 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-nano-banana"></a>`nano-banana`
 
+- [Nano Banana 3 / GPT Image 2.6：把参考照片变成手绘复古圣诞贺卡插画](https://x.com/Goodmanprotocol/status/2132390490477896119) — @Goodmanprotocol · 55 likes · 9 reposts · 7 bookmarks
+- [Nano Banana 3 超写实 3D CG：宋代仕女秋夜竹林月下读书结构化长提示词](https://x.com/sandmrk/status/2132362585475563728) — @sandmrk · 17 likes · 1 reposts · 3 bookmarks
 - [同一提示词对比五种生图模型：楼梯视角抓拍的街头人像（作者自回）](https://x.com/claire44/status/2132208376822014241) — @claire44 · 18 likes · 8 reposts · 4 bookmarks
 - [Nano Banana vs GPT Image 2 同提示词对照：卷发雀斑女性的编辑风棚拍人像](https://x.com/Ozayrr_irl/status/2131715013752635584) — @Ozayrr_irl · 29 likes · 2 reposts · 11 bookmarks
 - [低角度伸手向镜头的动感时尚人像（GPT 2.5 Flare / Grok / Nano Pro / Seedream 同提示词）](https://x.com/KylaVossWrites/status/2131559618010910811) — @KylaVossWrites · 19 likes · 5 reposts · 5 bookmarks
@@ -344,6 +359,8 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 - [Midjourney V9 电影感参考图工作流：四码 sref 混搭参数（blend）](https://x.com/lloydcreates/status/2132148377571701188) — @lloydcreates · 164 likes · 10 reposts · 150 bookmarks
 ### 未标注模型
 
+- [通用 Q 版反应梗图提示词「毁灭平底锅」：单角色 POV 与双角色两种模式（作者自回）](https://x.com/arkd3v/status/2132297476405424338) — @arkd3v · 41 likes · 8 reposts · 7 bookmarks
+- [黑白高级时尚杂志风人像，左侧预留姓名排版（作者自回）](https://x.com/pinkylandmark/status/2132333169995399303) — @pinkylandmark · 14 likes · 1 reposts · 1 bookmarks
 - [「永恒冰柱女皇」冰晶高级定制礼服奇幻时尚插画长提示词（作者自回）](https://x.com/SonicElkOG/status/2131997873088925859) — @SonicElkOG · 28 likes · 9 reposts · 4 bookmarks
 - [黑白艺术人像：半张脸特写、仅虹膜保留色彩的参考照提示词（作者自回）](https://x.com/BlondeOfWar/status/2132172627099685329) — @BlondeOfWar · 27 likes · 8 reposts · 0 bookmarks
 - [上传身份照生成「各国圣诞」节日高定写真的通用提示词（作者自回）](https://x.com/CLEETX627/status/2132155559683948703) — @CLEETX627 · 23 likes · 3 reposts · 3 bookmarks
@@ -374,6 +391,7 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-15](archive/2026-12-15.md)** — 20 条
 - **[2026-12-14](archive/2026-12-14.md)** — 20 条
 - **[2026-12-13](archive/2026-12-13.md)** — 19 条
 - **[2026-12-12](archive/2026-12-12.md)** — 19 条
@@ -393,296 +411,145 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 9 条
 - **[2026-11-27](archive/2026-11-27.md)** — 12 条
 
-### 2026-12-14 精选
+### 2026-12-15 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-14.md](archive/2026-12-14.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-15.md](archive/2026-12-15.md)。下方长提示词只展示节选。
 
-当日大量图像帖是 Nano Banana 3 与 GPT Image 2.6 / Midjourney V9 的同提示词对比、模型介绍或提示词仓库清单，未附提示词正文；@promptsref 等帖的完整提示词只在作者回复的外链中，@Le_Tavernicole 等帖作者回复只有致谢，另有偏身材描写的提示词按 NSFW 规则排除。最终按互动排序收录 20 条可复制正文的生图提示词或 sref 参数分享，以 Midjourney V9 为主，含多条作者自回的提示词。
+当日大量图像帖是 Nano Banana 3 与 GPT Image 2.6 / Midjourney V9 的同提示词对比、模型介绍或画风合集引流，未附提示词正文；@bananaprompts 作者自回只有外链，未收录；@Lepperkon 的圣诞 pinup、@ShirogamiGai 的浴室剪影、@SethCritchley 的圣诞精灵 pin-up 与 @alicehan_ai 帖按 NSFW 规则排除。最终按互动排序收录 20 条可复制正文的生图提示词或 sref 分享，以 Midjourney V9 为主，含 3 条作者自回的提示词。
 
-### Midjourney V9 可替换模板：复古未来主义 × 韦斯·安德森电影剧照
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/MayorKingAI/status/2132080535690518608](https://x.com/MayorKingAI/status/2132080535690518608)
-- **作者：** [@MayorKingAI](https://x.com/MayorKingAI)
-- **热度：** 249 likes · 19 reposts · 185 bookmarks
-- **发布时间：** 2026-12-13 19:49 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> Retrofuturism x Wes Anderson. Testing it in Midjourney V9
->
-> Prompt: 
->
-> [Subject and action] in [setting], photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw
-
-### Midjourney V9 电影感参考图工作流：四码 sref 混搭参数（blend）
-
-- **模型 tags：** `midjourney` `magnific` `seedream`
-- **来源：** [https://x.com/lloydcreates/status/2132148377571701188](https://x.com/lloydcreates/status/2132148377571701188)
-- **作者：** [@lloydcreates](https://x.com/lloydcreates)
-- **热度：** 164 likes · 10 reposts · 150 bookmarks
-- **发布时间：** 2026-12-14 00:19 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> Stop scrolling for cinematic references and make your own in 4 steps:
->
-> - using Midjourney V9, I created a film blend for the base mood (blend below)
-> - bring it into @magnific Spaces, set all your shots in a group > connect to list
-> - run them through Magnific One or Seedream 5.5 and prompt for a cinematic vibe and what the shot needs
-> - finish in Maginific upscale for more definition and texture (I like personally like Sublime  Precision) but you can use Creative too
->
-> Here's the midjourney sref blend:
->  --ar 3:4 --raw --sref 714268184::0.8 198324108::4.7 3336924247::8.7 3363324946::3.1 --v 9 --p
-
-### Midjourney V9 角色设定模板：全身正面 + 面部特写双视图（sref + profile）
+### Midjourney V9：机械兰花人形生物、1980 年代 Macintosh 复古品牌与 CRT 叠加
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/imhealmachine/status/2132064444821930048](https://x.com/imhealmachine/status/2132064444821930048)
-- **作者：** [@imhealmachine](https://x.com/imhealmachine)
-- **热度：** 108 likes · 12 reposts · 73 bookmarks
-- **发布时间：** 2026-12-13 18:45 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
+- **来源：** [https://x.com/Ror_Fly/status/2132510900917530955](https://x.com/Ror_Fly/status/2132510900917530955)
+- **作者：** [@Ror_Fly](https://x.com/Ror_Fly)
+- **热度：** 194 likes · 16 reposts · 105 bookmarks
+- **发布时间：** 2026-12-15 00:19 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
 
 **提示词正文：**
 
-> Midjourney V9 is such a fun model for exploring all kinds of characters!
+> Brain EXPLOSION with Midjourney V9.
 >
-> {Character Description}, two views, fullbody front, closeup face, simple white background --ar 3:4 --sref 3633824304 3683770044::3.5 --profile z7c2z8i --stylize 1000 --hd --v 9
+> Smashing visual styles: 
+>
+> > Mecha-orchid biomechanics
+> > Organic-mechanical walking figure
+> > 1980s Macintosh retro branding
+> > Spectral & CRT screen overlays
+> > Ghosted C++ code aesthetics
+> > Minimalist desert wind motion
+> > Analog macro telephoto texture
+> > Tilted layered vertical framing
+>
+> PROMPT:
+> dynamic cropped vertical framing, long distance macro telephoto mecha-orchid humanoid creature capture, walking, large vintage 1980s "Macintosh" Apple branding with vivid chromatic adoration, faded vintage full color spectral line apple logo in the corner, mid wind-blow, layered depth composition, high iso speedvision, robot orchid in sharp focus soft falloff, tilted framing, minimalist desert environment with soft palette, wired mechanics, organic-mechanics, minimal Faded CRT graphics overlayed on image, C++ code elements faded like ghosts over the image, cool hues visible grain, --chaos 20 --ar 1:3 --exp 20 --sref  --profile ujlvnie 4lj6eu6::5.7 zfja8g1 qpfs1tj lncun5f bpxtxbm zmuvoru 2yzo15z y28y65c bqcb6sg hagvtt1 l5ey3j5 td617em --stylize 90 --hd --v 9
 
-### Midjourney V9 四格连续成人卡通：巨型苔绿色怪物与一位女士的周日约会
+### Midjourney V9 可替换模板：美国公路电影风超写实电影剧照
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/tisch_eins/status/2132007633590571155](https://x.com/tisch_eins/status/2132007633590571155)
-- **作者：** [@tisch_eins](https://x.com/tisch_eins)
-- **热度：** 42 likes · 5 reposts · 19 bookmarks
-- **发布时间：** 2026-12-13 15:00 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> Good morning. He booked a table for two.
->
-> He should have mentioned his size. Four connected adult cartoons follow an oversized Sunday date from a very small cafe to a much better view.
->
->  Prompt: 1/4
-> An enormous gentle moss-green horned monster trying to squeeze beneath the striped awning of a tiny gothic cafe, one horn bending the fabric upwards, charcoal waistcoat stretched across his round chest and a comically small gold bow tie. At a small foreground table, an adult woman aged 42 with a softly waved dark bob and expressive green eyes watches him with an amused raised eyebrow, opaque burgundy off-shoulder midi dress with a side slit and black ankle boots. Street-level wide composition, his huge curved silhouette frames her calm red figure. Adult romantic monster cartoon, loose expressive ink, flat gouache, warm ivory and ochre morning light, fine paper grain --v 9 --ar 4:5
->
->  Prompt: 2/4
-
-…（全文见 [archive/2026-12-14.md](archive/2026-12-14.md)）
-
-### Midjourney v9 sref 混搭参数分享：--sref 3449868396::4.4 1785603841 1051615328::0.6
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/ibexdream/status/2132178084296266089](https://x.com/ibexdream/status/2132178084296266089)
-- **作者：** [@ibexdream](https://x.com/ibexdream)
-- **热度：** 43 likes · 1 reposts · 22 bookmarks
-- **发布时间：** 2026-12-14 02:17 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> Another Sref mix worth trying in @midjourney v9
-> --sref 3449868396::4.4 1785603841 1051615328::0.6 --s 140 --hd --v 9
-
-### Midjourney v9 sref 分享：柔和粉彩、细墨线与复古科幻动画风的「The Others」重塑
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/gridzzle/status/2132040391625179471](https://x.com/gridzzle/status/2132040391625179471)
-- **作者：** [@gridzzle](https://x.com/gridzzle)
-- **热度：** 46 likes · 5 reposts · 14 bookmarks
-- **发布时间：** 2026-12-13 17:10 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> Good morning, humans. 👽
->
-> The Others, reimagined.
-> Same characters, different universe.
->
-> Midjourney v9 --sref 3706692044
->
-> Muted pastel colors, delicate ink lines, expansive skies, and a retro sci-fi animation aesthetic.
-
-### 「永恒冰柱女皇」冰晶高级定制礼服奇幻时尚插画长提示词（作者自回）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/SonicElkOG/status/2131997873088925859](https://x.com/SonicElkOG/status/2131997873088925859)
-- **作者：** [@SonicElkOG](https://x.com/SonicElkOG)
-- 所属讨论串：完整提示词见作者自回 https://x.com/SonicElkOG/status/2131997877618589866
-- **热度：** 28 likes · 9 reposts · 4 bookmarks
-- **发布时间：** 2026-12-13 14:21 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> Prompt starts here:
->
-> ❄️ THE EMPRESS OF THE ETERNAL ICICLE ❄️
->
-> Cinematic Icicle Haute Couture — The Frozen Majesty of Winter
->
-> Cinematic Fantasy | Luxury Winter Haute Couture | Japanese 2D Hand-Painted Art Style | Crystalline Elegance | Regal Beauty | Ethereal Atmosphere | Full-Body Composition | UHD | Portrait 3:4
-> Create ONE extraordinarily beautiful, breathtaking, and cinematic fantasy fashion illustration featuring EXACTLY ONE clearly adult female model wearing a magnificent haute couture gown inspired by the natural beauty of hanging icicles, crystalline frost, and frozen waterfalls.
-> The model should embody the elegance of an immortal winter empress, as though winter itself has sculpted her magnificent gown from eternal ice.
-> 01 | ABSOLUTE MODEL IDENTITY PRESERVATION
-> Use the supplied character reference as the definitive visual authority for the model's identity.
-> Preserve her original facial features, hairstyle, eye color, skin tone, species, and body proportions.
-
-…（全文见 [archive/2026-12-14.md](archive/2026-12-14.md)）
-
-### Midjourney V9 电影感写实人像：夜色荷塘小船上的唐风汉服女子与纸灯笼
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/liluocheng13/status/2132094077596561563](https://x.com/liluocheng13/status/2132094077596561563)
-- **作者：** [@liluocheng13](https://x.com/liluocheng13)
-- **热度：** 38 likes · 7 reposts · 0 bookmarks
-- **发布时间：** 2026-12-13 20:43 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> Made by Midjourney V9
->
-> Prompt : A cinematic photorealistic portrait of a young East Asian woman seated in a small wooden boat on a tranquil lotus pond at night, dressed in an elegant teal-blue Tang dynasty hanfu with peach-pink inner sleeves and intricate antique-gold floral embroidery. Her glossy black hair is arranged in a refined high bun with delicate gold hairpins and dangling ornaments. In profile, she lowers her gaze with a quiet, contemplative expression as she gently adjusts a glowing peach-pink paper lantern resting in her lap; graceful, natural hands with anatomically correct fingers.
-
-…（全文见 [archive/2026-12-14.md](archive/2026-12-14.md)）
-
-### 黑白艺术人像：半张脸特写、仅虹膜保留色彩的参考照提示词（作者自回）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/BlondeOfWar/status/2132172627099685329](https://x.com/BlondeOfWar/status/2132172627099685329)
-- **作者：** [@BlondeOfWar](https://x.com/BlondeOfWar)
-- 所属讨论串：完整提示词见作者自回 https://x.com/BlondeOfWar/status/2132172855496339500
-- **热度：** 27 likes · 8 reposts · 0 bookmarks
-- **发布时间：** 2026-12-14 01:55 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> Using my uploaded photo as a reference for my actual appearance, create an ultra-realistic, black-and-white fine-art portrait.
-> Create an intimate, cinematic close-up with only half of my face visible. I'm lying on my side with my head resting gently against my hand, looking directly into the camera with a confident, captivating expression.
-> My hair is long and softly tousled, with loose waves and dimensional highlights falling naturally across part of my face. My eye makeup is smoky and dramatic, with long lashes and defined brows. My lips are softly defined and natural.
-> Use dramatic, soft directional lighting, rich shadows, beautiful skin texture, and striking contrast. The overall aesthetic should feel elegant, feminine, mysterious, and effortlessly sultry, like a high-end black-and-white editorial photograph.
-
-…（全文见 [archive/2026-12-14.md](archive/2026-12-14.md)）
-
-### 同一提示词对比五种生图模型：楼梯视角抓拍的街头人像（作者自回）
-
-- **模型 tags：** `grok-imagine` `nano-banana` `chatgpt` `seedream` `qwen-image`
-- **来源：** [https://x.com/claire44/status/2132208376822014241](https://x.com/claire44/status/2132208376822014241)
-- **作者：** [@claire44](https://x.com/claire44)
-- 所属讨论串：完整提示词见作者自回 https://x.com/claire44/status/2132210007840072169
-- **热度：** 18 likes · 8 reposts · 4 bookmarks
-- **发布时间：** 2026-12-14 04:17 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> Create an ultra-photorealistic, spontaneous street photograph of Claire, captured from a slightly elevated angle, as if casually photographed by a passerby standing on a staircase.
->
-> SUBJECT & APPEARANCE:
->
-> A beautiful young adult woman with warm, naturally tan skin, long, thick black curly hair styled in a slightly messy low ponytail, with loose curls framing her face.
->
-> Preserve Claire's facial identity and natural facial proportions from the reference image. She has expressive hazel-brown eyes, naturally full lips, delicate facial features, and realistic skin texture.
->
-> Her skin should have a warm golden-tan complexion, with visible pores, subtle cheek redness, tiny natural imperfections, and realistic highlights. No artificial smoothing or beauty filters.
->
-> POSE & EXPRESSION:
->
-> Claire pauses on a sunlit sidewalk while adjusting the strap of her backpack. She looks directly up toward the camera with a naturally surprised, gentle half-smile.
-
-…（全文见 [archive/2026-12-14.md](archive/2026-12-14.md)）
-
-### 上传身份照生成「各国圣诞」节日高定写真的通用提示词（作者自回）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/CLEETX627/status/2132155559683948703](https://x.com/CLEETX627/status/2132155559683948703)
-- **作者：** [@CLEETX627](https://x.com/CLEETX627)
-- 所属讨论串：完整提示词见作者自回 https://x.com/CLEETX627/status/2132155651786752408
-- **热度：** 23 likes · 3 reposts · 3 bookmarks
-- **发布时间：** 2026-12-14 00:47 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> UPLOAD ONE CLEAR ADULT IDENTITY PHOTO.
-> IDENTITY LOCK
-> Use the uploaded photo as the ONLY identity reference. Preserve my recognizable facial features, natural age, eye color, hairstyle, hair color, facial hair and distinctive characteristics. NO identity drift, de-aging or generic cartoon faces.
-> COUNTRY: [___]
-> Christmas in that COUNTRY — painterly impasto, photorealistic portrait, expressive watercolor, iridescent sheen, smoky swirls, heavy gold glitter fringe + tinsel, glam lighting, glitter skin, jewel tones. Beautiful woman or handsome man in festive haute couture inspired by that COUNTRY, velvet + fur + classy fun. Snowy scene in that SAME COUNTRY only.
-> Use ONLY that country’s famous landmarks, that country’s flag everywhere, that country’s animal/symbol + that country’s plant/tree with Christmas lights. No other country’s landmarks, flags, or symbols. Snow falling.
-> Outfit colors, patterns, and details must match that country’s flag and national style.
-> 🔒Watermark Lock:
-> “Chic” watermark, bottom right.
-
-### Midjourney V9 SREF 分享：--sref 1952468580
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/92digitalartArt/status/2132096771438579734](https://x.com/92digitalartArt/status/2132096771438579734)
+- **来源：** [https://x.com/92digitalartArt/status/2132607819253764516](https://x.com/92digitalartArt/status/2132607819253764516)
 - **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
-- **热度：** 13 likes · 1 reposts · 8 bookmarks
-- **发布时间：** 2026-12-13 20:54 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
+- **热度：** 6 likes · 2 reposts · 3 bookmarks
+- **发布时间：** 2026-12-15 06:45 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
 
 **提示词正文：**
 
-> Midjourney V9 SREF Share 
+> Midjourney Prompt V9 Share 
 >
-> --sref 1952468580
+> Turn Midjourney V9 into your own cinema camera. Create ultra-realistic film stills with the timeless beauty of an American road movie. 🎬
+>
+> Replace "your subject here" with your own subject.
+>
+> FREE STYLE PROMPT:
+>
+> film still. Contemporary American road movie drama. [your subject here], authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #C19A72, #788C96, #A65E48, #49443D, #E8DCC4. Soft cinematic contrast, warm earthy-brown shadows, desaturated dusty-blue midtones, restrained terracotta accents, creamy sun-bleached highlights, motivated natural desert sunlight, subtle golden optical bloom, delicate Kodak Vision3 35mm film grain, authentic Cooke S4 spherical cinema lens character, natural optical depth of field, smooth highlight roll-off, sophisticated warm cinematic film grading --ar 16:9 --v 9
+>
+> Save it, try it, and reply with your cinematic creation.
 >
 > Enjoy!          
 >
-> #AIart #AIartcommunity #MidjourneyV9
+> #midjourney  #AIartcommunity #MidjourneyV9
 
-### 通用 4K 动漫动作图提示词：角色朝镜头扔雪球（作者自回）
+### 通用 Q 版反应梗图提示词「毁灭平底锅」：单角色 POV 与双角色两种模式（作者自回）
 
 - **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/ItsMidnightKei/status/2132182556674056216](https://x.com/ItsMidnightKei/status/2132182556674056216)
-- **作者：** [@ItsMidnightKei](https://x.com/ItsMidnightKei)
-- 所属讨论串：完整提示词见作者自回 https://x.com/ItsMidnightKei/status/2132182773947355444
-- **热度：** 17 likes · 3 reposts · 1 bookmarks
-- **发布时间：** 2026-12-14 02:35 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
+- **来源：** [https://x.com/arkd3v/status/2132297476405424338](https://x.com/arkd3v/status/2132297476405424338)
+- **作者：** [@arkd3v](https://x.com/arkd3v)
+- 所属讨论串：完整提示词见作者自回 https://x.com/arkd3v/status/2132297480775619043
+- **热度：** 41 likes · 8 reposts · 7 bookmarks
+- **发布时间：** 2026-12-14 10:11 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
 
 **提示词正文：**
 
-> FORMAT: 4K UHD | 3840 × 2160 | 16:9 Landscape | Cinematic Anime Action | Text-Free Illustration
+> 🍳 #PROMPTD3V: YOU HAVE 0.5 SECONDS TO EXPLAIN YOURSELF!
 >
-> REFERENCE AUTHORITY
-> Use the uploaded character reference as the absolute authority for identity, facial features, hairstyle, eye color, skin tone, anatomy, body proportions, species traits, clothing, accessories, and distinctive markings.
-> Preserve the character's established appearance, gender, species, and body type. If multiple hairstyles or outfits are provided, select one consistent hairstyle and an appropriate winter outfit. Never merge alternate forms or designs.
-> Ignore all reference-sheet titles, labels, typography, color charts, and layout elements. Extract only the character's visual design.
+> Universal Chibi Reaction Meme | V2.1 | Zero Context
 >
-> SCENE & ACTION
-> Capture the character playfully throwing a freshly packed snowball directly at the camera, immediately after release.
+> ━━━━━━━━━━━━━━━━━━━━━━
 >
-> Mischievous grin and direct eye contact.
+> ⚙️ CUSTOMIZABLE VARIABLES
 >
-> Natural forward-leaning throwing stance.
+> ASPECT_RATIO = AUTO
+> CHARACTER_1 = @IMAGE_1
+> CHARACTER_2 = @IMAGE_2 (Optional)
+> EXPRESSION = AUTO
+> CAPTION = NONE
 >
-> Believable shoulder rotation and weight distribution.
+> ━━━━━━━━━━━━━━━━━━━━━━
+>
+> 01 | ART STYLE
+>
+> Generate exactly ONE comedic anime chibi illustration with crisp outlines, clean cel shading, oversized expressive heads, compact bodies, and exaggerated cartoon expressions.
+>
+> Enforce genuine 2–3-head-tall chibi proportions. Prioritize absurd comedy over dramatic action or realistic anatomy.
+>
+> 02 | CHARACTER & ROLE LOCK
+>
+> Preserve each character’s canonical appearance, colors, eyes, hairstyle, clothing, accessories, and species-specific anatomy.
+>
+> @IMAGE_1 = Frying-pan wielder.
+> @IMAGE_2 = Intended recipient.
+>
+> Never swap, merge, duplicate, or invent characters. Ignore secondary mascots and turnaround duplicates.
+>
+> 03 | AUTOMATIC COMPOSITION
+>
+> MODE A: SINGLE CHARACTER — POV JUMPSCARE
 
-…（全文见 [archive/2026-12-14.md](archive/2026-12-14.md)）
+…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
 
-### 黑白高级时尚杂志封面风人像，左侧预留姓名排版（作者自回）
+### Midjourney V9 电影感街头摄影：东京表参道精品店街
 
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/smimik11/status/2131969198650012068](https://x.com/smimik11/status/2131969198650012068)
-- **作者：** [@smimik11](https://x.com/smimik11)
-- 所属讨论串：完整提示词见作者自回 https://x.com/smimik11/status/2131969309337587745
-- **热度：** 28 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-13 12:27 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/VIBEQUIRKLABS/status/2132483935833674194](https://x.com/VIBEQUIRKLABS/status/2132483935833674194)
+- **作者：** [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS)
+- **热度：** 33 likes · 3 reposts · 12 bookmarks
+- **发布时间：** 2026-12-14 22:32 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
 
 **提示词正文：**
 
-> Ask:
+> Ｍidjourney V9 :
+>
+> Unscripted cinematic street photograph from pedestrian distance: Omotesando boutiques and glass facades, Tokyo, Japan. Boutique window edge along Omotesando, Omotesando boulevard, luxury glass storefronts, tree-lined avenue, polished Tokyo fashion district. A 20-year-old seductive stunning adult Japanese woman. Include her within the scene, at a natural scale, with the same perspective and ambient light. Layer the visible foreground, middle ground, and background. Focus on a corner, alley mouth, receding narrow passage, side street depth, stacked signs, and compressed pedestrian-scale space. Drone camera, 135mm telephoto compression focused on layered urban details, shot while walking, slightly imperfect and spontaneous, with a casual snapshot rhythm. Cinematic city still, harsh midday sun. Inspired by Elsa Bleda, nocturnal neon image language. nocturnal neon portraiture, moody neon silence, cinematic low-light glow, wet-reflection color, deep blue and magenta night to
+
+…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+
+### 黑白高级时尚杂志风人像，左侧预留姓名排版（作者自回）
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/pinkylandmark/status/2132333169995399303](https://x.com/pinkylandmark/status/2132333169995399303)
+- **作者：** [@pinkylandmark](https://x.com/pinkylandmark)
+- 所属讨论串：完整提示词见作者自回 https://x.com/pinkylandmark/status/2132333215721357421
+- **热度：** 14 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-14 12:33 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> Prompt:
 >
 > Create an ultra-realistic, high-end black-and-white editorial fashion portrait of a confident, sophisticated woman.
 >
@@ -697,162 +564,360 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 >
 > LIGHTING & PHOTOGRAPHY:
 
-…（全文见 [archive/2026-12-14.md](archive/2026-12-14.md)）
+…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
 
-### Midjourney 每周 sref 与 moodboard 汇总：11 个 sref 编号与 2 个 profile
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/CarolynIott/status/2132113318852939876](https://x.com/CarolynIott/status/2132113318852939876)
-- **作者：** [@CarolynIott](https://x.com/CarolynIott)
-- **热度：** 13 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-12-13 22:00 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
-
-**提示词正文：**
-
-> Weekly Roundup Midjourney Codes:
->
-> --sref 334480161
-> --sref 533403
-> --sref 4302535
-> --sref 42673000
-> --sref 42738949
-> --sref 34224828
-> --sref 4276268
-> --sref 75345607
-> --sref 276554
-> --sref 209372
-> --sref 7989424
->
-> Moodboards
->
-> --profile d9xvo5l
-> --profile r96d2qf
->
-> #AIart #sref
-
-### Midjourney v9 多层拼贴：熊猫骑超市代步车等荒诞元素（thinking 模式）
+### Midjourney V9 电影感街头摄影：东京下北泽古着店小巷
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/chetbff/status/2132114151929516161](https://x.com/chetbff/status/2132114151929516161)
-- **作者：** [@chetbff](https://x.com/chetbff)
-- **热度：** 9 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-12-13 22:03 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
+- **来源：** [https://x.com/VIBEQUIRKLABS/status/2132487378786988331](https://x.com/VIBEQUIRKLABS/status/2132487378786988331)
+- **作者：** [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS)
+- **热度：** 28 likes · 2 reposts · 13 bookmarks
+- **发布时间：** 2026-12-14 22:46 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
 
 **提示词正文：**
 
-> Prompt like your life depends on it @midjourney v9 addition:
+> Ｍidjourney V9 :
 >
-> a multi layer collage, a panda siting on a Walmart Handicap Scooter motorcycle, KFC and 7-11 logos, Orthodox Saints on their knees holding burning prayer candles, bubble babies in bubble helmets, Howdy Doody in a cowboy hat, a cyber e girl avatar in glowing red behind a crt green code background, hot dog roller grills, Native American Indian Chiefs, Mardi Gras Indians, Tacos and Waffles, American graffiti, a giant maple syrup waterfall down the center of the image on top a stack of pancakes --ar 2:3 --c 5 --exp 5 --hd --v 9.0 --p nz4y2du --thinking 1
+> Elevated cinematic cityscape photograph: Shimokitazawa vintage shop alleys, Tokyo, Japan. Elevated view over low-rise Shimokitazawa lanes around the station district, Shimokitazawa narrow lanes, vintage clothing shops, small music venues, handmade signboards and posters. A 20s seductive stunning adult Japanese or Korean woman. I-K cup bust, slim arms, narrow waist, wide hips, fuller upper thighs, slim calves, balanced proportions, pronounced hourglass silhouette; height 163-168 cm, bust-waist-hip 103-60-98 cm. Young sweet pretty Japanese face, soft rounded charm, bright friendly eyes, gentle cute beauty, approachable youthful portrait look. Deep side-parted long soft waves, defined face-framing layers, polished wave shape. Sleek close-to-head roots, restrained volume, compact hair silhouette, fine aligned strands, smooth uniform texture with a soft natural sheen, clean tapered ends, neatly framing the face. Light blonde hair, soft golden-beige tone, realistic dyed hair
 
-### 银行金库「抢劫」黑白电影感人像：男女双人与成堆百元钞票（作者自回）
+…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
 
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/stutweets4x/status/2131944695139795429](https://x.com/stutweets4x/status/2131944695139795429)
-- **作者：** [@stutweets4x](https://x.com/stutweets4x)
-- 所属讨论串：完整提示词见作者自回 https://x.com/stutweets4x/status/2131944789440385344
-- **热度：** 15 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-13 10:49 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
+### Nano Banana 3 / GPT Image 2.6：把参考照片变成手绘复古圣诞贺卡插画
 
-**提示词正文：**
-
-> Create an ultra-photorealistic, cinematic black-and-white portrait of a stylish male and female duo inside a luxurious bank vault, surrounded by an enormous mountain of bundled hundred-dollar bills.
->
-> 🔒 STRICT IDENTITY LOCK
->
-> Use the uploaded reference photographs as the sole source of both subjects' identities. Preserve their recognizable facial features, natural body proportions, age, skin tones and distinctive characteristics. No identity drift or facial reshaping.
->
-> SCENE & ENVIRONMENT
->
-> Set the scene inside a massive industrial steel bank vault with an enormous circular vault door, polished metallic surfaces, heavy steel bolts and shelves overflowing with neatly stacked currency.
->
-> Place numerous black leather duffel bags overflowing with bricks of money throughout the foreground, with scattered bundles of cash across the polished floor.
->
-> MALE SUBJECT
->
-> - Sitting confidently on a mountain of bundled hundred-dollar bills.
-> - Wearing a tailored grey three-piece suit.
-
-…（全文见 [archive/2026-12-14.md](archive/2026-12-14.md)）
-
-### 豪宅大门前黑白奢华时尚人像：带银色 X 的铁艺大门与复古砖砌豪宅（作者自回）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/stutweets4x/status/2132134010742514007](https://x.com/stutweets4x/status/2132134010742514007)
-- **作者：** [@stutweets4x](https://x.com/stutweets4x)
-- 所属讨论串：完整提示词见作者自回 https://x.com/stutweets4x/status/2132134044368339027
-- **热度：** 11 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-13 23:22 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
+- **模型 tags：** `nano-banana` `gpt-image`
+- **来源：** [https://x.com/Goodmanprotocol/status/2132390490477896119](https://x.com/Goodmanprotocol/status/2132390490477896119)
+- **作者：** [@Goodmanprotocol](https://x.com/Goodmanprotocol)
+- **热度：** 55 likes · 9 reposts · 7 bookmarks
+- **发布时间：** 2026-12-14 16:21 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
 
 **提示词正文：**
 
-> CINEMATIC LUXURY — THE X ESTATE
+> Nano Banana 3 vs GPT Image 2.6
 >
-> 🔐 STRICT IDENTITY LOCK
+> Prompt:
+> Transform the uploaded reference photo into a charming, hand-drawn vintage Christmas greeting-card illustration. Preserve both people's exact facial identities, recognizable features, hairstyles, skin tones, and overall likeness from the uploaded photo.
 >
-> Use both uploaded reference photographs as the sole identity references for the man and woman. Preserve their exact recognizable facial features, facial structure, eye shape and color, hair color, hairstyle, facial hair, natural age, skin tone, body features, and proportions. Maintain realistic skin texture and natural imperfections. No facial reshaping, beautification, or identity drift.
+> Illustrate the couple in a cute, romantic cartoon-storybook style, with warm expressions, soft rosy cheeks, and natural poses. Surround them with a decorated Christmas tree, red bows, golden stars, poinsettia flowers, festive lights, and a cozy Christmas atmosphere.
 >
-> SCENE & ENVIRONMENT
+> Add large, bold, hand-painted red lettering at the top reading "MERRY CHRISTMAS".
 >
-> Create an ultra-photorealistic, cinematic black-and-white luxury fashion portrait of an elegant couple standing outside the grand entrance of an extravagant vintage brick mansion.
+> Use a warm cream paper background, rich Christmas red, forest green, golden yellow, and dark brown. Vintage gouache and colored-pencil texture, visible brush strokes, slightly imperfect hand-drawn outlines, and nostalgic handmade greeting-card aesthetics.
 >
-> - Ornate black wrought-iron entrance gates with intricate Victorian scrollwork.
-> - An oversized polished silver metallic X mounted prominently in the center of the gate.
-> - Massive weathered brick pillars featuring illuminated antique lanterns.
+> Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded reference. No photorealism, no extra people, no watermark.
 
-…（全文见 [archive/2026-12-14.md](archive/2026-12-14.md)）
-
-### Midjourney sref 混搭：装饰着民族风花卉的燃烧垃圾桶插画
+### Midjourney v9 复古赛璐璐动画风 sref 分享：--sref 854248339 与四张示例提示词
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/heathergreen/status/2132234109024162246](https://x.com/heathergreen/status/2132234109024162246)
+- **来源：** [https://x.com/tisch_eins/status/2132490821769343227](https://x.com/tisch_eins/status/2132490821769343227)
+- **作者：** [@tisch_eins](https://x.com/tisch_eins)
+- **热度：** 2 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-14 23:00 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> SREF Share 
+>
+> Dusty teal, hot coral and sun-faded yellow. I like how the big color blocks keep the compositions readable while fine ink scratches roughen up the edges. The hard shadows give it that retro anime cel look.
+>
+> SREF: --sref 854248339
+>
+>  Prompt: 1/4
+> Tight low-angle portrait of a 38-year-old radio operator on a rooftop during a dry windstorm, shaved sidecut and thick black curls blown across one eye, a mustard canvas jacket and a scuffed coral radio handset held against her cheek, taped fingers around the receiver. A wide uninterrupted dusty teal sky behind her, a few loose wires at the lower edge, thin scratchy ink contours, flat warm color blocks and hard cel shadows, retro anime frame, no lettering --sref 854248339 --v 9 --ar 4:5
+>
+>  Prompt: 2/4
+
+…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+
+### Midjourney v9 重跑旧提示词：戴黑色牛仔帽、绿色毛衣的复古胶片感人像
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/bri_guy_ai/status/2132489457680924954](https://x.com/bri_guy_ai/status/2132489457680924954)
+- **作者：** [@bri_guy_ai](https://x.com/bri_guy_ai)
+- **热度：** 36 likes · 2 reposts · 11 bookmarks
+- **发布时间：** 2026-12-14 22:54 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> Spent the weekend looking through the archives.
+> And rerunning old prompts and ideas into Midjourney v9.
+>
+> What blows me away is how great of a job v9 does at picking up all the details in such a few words.
+>
+> You had to trick the older models into giving you want you wanted or worse you were left rerolling and hoping it would get everything.
+>
+> And now it's so easy to craft something in really plain terms and get the precision without luck and with unmatched aesthetics.
+>
+> a close up portrait of a person with light skin, dark braided hair, and striking green eyes framed by heavy dark makeup. the subject is wearing a black cowboy hat with a curved brim, a thick light green choker necklace, and a textured, fuzzy light green v neck sweater. the person is looking directly at the camera with a neutral, intense expression. the background is a solid, warm brown wooden wall. the lighting is soft and moody, casting a dark shadow of the hat behind the person's head, and the image has a grainy, vintage film texture. --ar 2:3 --v 9
+
+### Nano Banana 3 超写实 3D CG：宋代仕女秋夜竹林月下读书结构化长提示词
+
+- **模型 tags：** `nano-banana`
+- **来源：** [https://x.com/sandmrk/status/2132362585475563728](https://x.com/sandmrk/status/2132362585475563728)
+- **作者：** [@sandmrk](https://x.com/sandmrk)
+- **热度：** 17 likes · 1 reposts · 3 bookmarks
+- **发布时间：** 2026-12-14 14:30 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> 8K高清画质！！
+> Nano banana3 出图完胜GPT!
+>
+> 提示词如下
+> image Prompt:
+>
+> A hyper-realistic 3D CG portrait，宋代文雅仕女秋夜竹林月下读书，位于竹林深处石凳之上。
+>
+> 【肤色和外貌】
+> 凝脂肌肤(#F5E6D3)，浅中等明度暖白色调，月光下略显冷调，
+> 肤质细腻温润，可见自然毛孔和细微绒毛，不塑料化。
+> 脸型：清冷骨相脸，五官精致内敛
+> 眼型：含情眼，眼波流转
+> 眉型：柳叶眉，纤细优雅
+> 唇型：花瓣唇，小巧精致
+> 鼻型：小翘鼻，秀气挺拔
+>
+> 【姿势动作】
+> 侧身坐于石凳，右手持书卷，左手轻抚书页。
+> 身体微微前倾，头部轻低，沉浸在书卷世界中。
+> 姿势编号：P089（从pose-library 288组中选择）
+>
+> 【服装妆造】
+> 宋代褙子，月白色丝绸材质，窄袖设计，绣有淡竹纹样。
+> 宋代淡妆，简约雅致，符合时代美学。
+>
+> 【三层表情设计】
+> 表层：眼帘低垂，专注阅读，神情平静
+> 内层：沉浸在书卷世界中，内心宁静满足
+> 泄露：嘴角微微上扬，流露出会心一笑
+>
+> 【前中后景分层】
+> 前景：虚化的竹叶轻微遮挡镜头左侧，形成自然画框
+> 中景：仕女端坐石凳读书，距离镜头约2.5米，面部清晰
+> 后景：竹林深处月光洒落，远山轮廓隐约可见
+>
+> 【氛围十要素】
+> (1) 前景虚化：竹叶虚化形成画框
+> (2) 环境框景：竹林形成自然取景
+> (3) 空气质感：薄雾轻笼，竹叶清香
+> (4) 光线特质：月光柔和，银白冷调
+> (5) 时间暗示：子夜时分，月色正浓
+> (6) 季节感：深秋时节，竹叶微黄
+> (7) 漂浮粒子：月光中的微尘
+> (8) 空气密度：清凉湿润，秋意渐浓
+> (9) 景深层次：前景竹叶→中景仕女→后景远山
+> (10) 景深效果：前景虚化，中景锐利，后景柔和
+>
+> 【光影氛围】
+> 月光从左上方45°照射，柔和银白月光，边缘略带冷蓝。
+> 面部形成柔和光影，身体轮廓清晰。
+> 整体氛围宁静致远，书卷气息。
+>
+> 【色彩材质】
+> 主色调：冷银蓝色调，低饱和度
+> 服装：月白色丝绸，细腻光泽，可见织物纹理
+> 环境：竹林翠绿，石凳灰白
+> 肤色：凝脂(#F5E6D3)，月光下略显冷调
+> 材质：丝绸光滑，石凳粗糙，竹叶清脆
+>
+> 【风格技术】
+> 8K超高清，UE5渲染，光线追踪。
+> 超写实CG质感，宋代美学风格。
+> 画幅：竖版9:16
+> 镜头：中景平视，50mm焦段感，自然人像透视
+>
+> 【视觉层级】
+> 第一焦点：仕女面部（眼睛和表情）
+> 第二焦点：书卷和手部
+> 第三焦点：背景竹林月光
+>
+> 【约束条件】
+> 重点保证：凝脂肌肤色值#F5E6D3、前中后景分层、氛围十要素、三层表情
+> 避免：唐代华丽、暖色调、现代元素
+> 禁止：雀斑、过度磨皮、塑料感、手指粘连、脸部错位
+>
+> 【质量要求】
+> ✓ 肤色自然，有色值#F5E6D3
+> ✓ 氛围十要素完整
+> ✓ 前中后景三层分明
+> ✓ 三层表情结构完整
+> ✓ 真实质感（可见毛孔、细毛、肌理）
+> ✓ 禁止雀斑，但要有真实皮肤质感
+
+### Midjourney v9 1990 年代有线电视卡通风四格：穿轮滑鞋的餐厅老板追逐逃跑的派
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/tisch_eins/status/2132551213166039407](https://x.com/tisch_eins/status/2132551213166039407)
+- **作者：** [@tisch_eins](https://x.com/tisch_eins)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-15 03:00 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> I wanted a chase in a diner where the owner already wears roller skates. The runaway pie gets the best reaction shot.
+>
+> Prompt: 1/4
+> Rae, a 35-year-old diner owner with a burgundy pompadour, mint sleeveless bowling shirt, black trousers and violet roller skates, and one sour-faced runaway pie in a silver tin, in Rae's checkerboard roller diner, wide floor-level view as the pie rolls out through the swinging kitchen doors on its tin rim, Rae pushes off at the other end of the checkerboard floor, original 1990s cable cartoon, squat rubbery poses, heavy uneven black outlines, mint and violet fills, cherry red accent, flat skewed interiors and held reaction poses, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+>
+> Prompt: 2/4
+
+…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+
+### Midjourney V9 文字排版设计：五组竖排手绘粗体字与各自 sref
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/heathergreen/status/2132536098496876815](https://x.com/heathergreen/status/2132536098496876815)
 - **作者：** [@heathergreen](https://x.com/heathergreen)
-- **热度：** 4 likes · 2 reposts · 0 bookmarks
-- **发布时间：** 2026-12-14 06:00 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
+- **热度：** 0 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-15 02:00 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
 
 **提示词正文：**
 
-> If your year has been a dumpster fire, this one's for you. Because even absolute chaos deserves a beautifully coordinated color palette and some decorative florals. 😂🔥
+> Exploring text in Midjourney V9 ✨
+> Prompts and srefs for every image👇
+>
+> A graphic design featuring the text "DON'T BE LIKE THE REST OF THEM DARLING" stacked vertically. The letters are rendered in a bold, hand-drawn, block-letter style with a 3D perspective effect. --ar 3:4 --raw --sref 2328048228 --hd --v 9
+>
+> A graphic design featuring the text "THE THINGS THAT MAKE YOU RICH ARE FREE" stacked vertically. The letters are rendered in a bold, hand-drawn, block-letter style with a 3D perspective effect. --ar 3:4 --raw --sref 507520347 --stylize 500 --hd --v 9
+>
+> A graphic design featuring the text "THESE ARE THE GOOD OLD DAYS" stacked vertically. The letters are rendered in a bold, hand-drawn, block-letter style with a 3D perspective effect. --ar 3:4 --raw --sref 4088608648 1991793742::3.1 2292996136::6.4 --stylize 800 --hd --v 9
+
+…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+
+### Midjourney V9：Charlize Theron 海岸日落长曝光胶片风
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/michaelrabone/status/2132460615968985373](https://x.com/michaelrabone/status/2132460615968985373)
+- **作者：** [@michaelrabone](https://x.com/michaelrabone)
+- **热度：** 25 likes · 0 reposts · 12 bookmarks
+- **发布时间：** 2026-12-14 21:00 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> Charlize Theron, Kodak 35mm film, long exposure, motion, sunset, coast, creative golden hour light leaks, wind --chaos 10 --ar 4:3 --raw --sref 3896456162 --sw 50 --stylize 150 --hd --v 9
+>
+> Hot Midjourney style card in comment 🌶️
+
+### GPT Image「Tiny Brand Worlds」：把品牌变成微缩 3D 卡通世界的广告海报（作者自回）
+
+- **模型 tags：** `gpt-image`
+- **来源：** [https://x.com/aziz4ai/status/2132454982477599077](https://x.com/aziz4ai/status/2132454982477599077)
+- **作者：** [@aziz4ai](https://x.com/aziz4ai)
+- 所属讨论串：完整提示词见作者自回 https://x.com/aziz4ai/status/2132454988269916602
+- **热度：** 6 likes · 2 reposts · 10 bookmarks
+- **发布时间：** 2026-12-14 20:37 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> Imagine [BRAND] as a surreal miniature 3D cartoon world, featuring its authentic iconic product centered against a unique complementary solid-color background.
+> Expressive tiny characters creatively interact with its signature features, intricate textures, precise proportions, cinematic studio lighting.
+> Award-winning minimal advertising poster, authentic brand logo above, clever three-word slogan below without punctuation, 4:5.
+
+### Midjourney V9 sref 混搭：雪枝上的金色毛茸茸奇幻小生物
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/heathergreen/status/2132490816568307808](https://x.com/heathergreen/status/2132490816568307808)
+- **作者：** [@heathergreen](https://x.com/heathergreen)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-14 23:00 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> A little enchanted woodland magic, luminous colors, beautifully detailed textures, and a fantasy creature I would absolutely attempt to befriend against all better judgment. 😂
 > #Promptshare with a Midjourney sref blend.
-> An illustration featuring a green dumpster overflowing with burning trash. The dumpster is decorated with ornate, folk-art style floral patterns in ochre, terracotta, and olive. Above the dumpster, large, stylized orange and yellow flames rise against a solid green background. The overall aesthetic is whimsical, graphic, and bold, contrasting the chaotic imagery of a "dumpster fire" with decorative, cheerful design elements. --ar 4:5 --raw --sref 2759817399 222221726 --stylize 300 --hd
+> A close-up, high-detail digital illustration of a small, fluffy, fantasy creature with golden and amber fur, large expressive blue eyes, and soft striped paws, perched on a snow-dusted, gnarled tree branch. The background is a vibrant, magical forest scene bathed in rich crimson and gold tones, with soft snowflakes falling. In the foreground, several patches of luminescent blue moss glow in the snow, enhancing the whimsical, fairy-tale atmosphere. The lighting is soft and ethereal, highlighting the texture of the creature's fur and the delicate snowflakes. --ar 4:5 --raw --sref 1229696387 4107412264 3671484409 --stylize 300 --hd
 
-### 超写实油画风都市街头人像：靠在涂鸦砖墙上的男士（作者自回）
+### Midjourney V9 浪漫主义历史画风：坠机飞艇幸存者漂浮在云海上（仿《梅杜萨之筏》）
 
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/stutweets4x/status/2132233220699934864](https://x.com/stutweets4x/status/2132233220699934864)
-- **作者：** [@stutweets4x](https://x.com/stutweets4x)
-- 所属讨论串：完整提示词见作者自回 https://x.com/stutweets4x/status/2132233244837806517
-- **热度：** 6 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-14 05:56 CST (UTC+8)
-- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/ZefredAi/status/2132543384698884285](https://x.com/ZefredAi/status/2132543384698884285)
+- **作者：** [@ZefredAi](https://x.com/ZefredAi)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-15 02:28 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
 
 **提示词正文：**
 
-> HYPER-REALISTIC OIL PAINTING — URBAN STREET PORTRAIT
+> MJ V9 prompt:
+> Romantic history painting in the manner of The Raft of the Medusa depicting the survivors of a wrecked airship adrift on a fragment of its ornate wooden gondola floating on a sea of storm clouds high above the earth. The figures rise in a pyramid from lower left to upper right: passengers in torn Edwardian travel clothes at the base, an engineer in brass goggles gripping the ropes of a half-deflated balloon, a woman shielding a caged canary, a cabin boy clinging to the brass propeller. At the apex the captain stands on a steamer trunk, waving a white ensign toward a tiny silver airship emerging from a towering cumulus. A colossal billowing cloud surges like a wave at the left. Late sun pierces the clouds behind the rescue ship, golden rays raking across the figures from the right. Smooth glazed oil brushwork, gold, slate blue and ivory. --ar 16:9 --s 222 --c 6 --raw --hd --v 9.0 + my personal --profile [your own profile]
 >
-> Create a hyper-realistic, full-body fine-art oil painting of the man in the uploaded reference photograph, blending traditional oil painting techniques with contemporary urban street culture.
->
-> 🔒 STRICT IDENTITY LOCK
->
-> Use the uploaded photograph as the sole identity reference. Preserve his exact recognizable facial features, facial structure, natural age, warm brown eyes, short black combed-over hairstyle, facial hair, skin tone, smile, and natural body proportions. No beautification, facial reshaping, or identity drift.
->
-> POSE & EXPRESSION
->
-> Leaning casually and confidently against a weathered graffiti-covered brick wall.
-> Both hands resting naturally inside his pants pockets.
-> One leg straight, the other bent with his sneaker resting against the wall.
-> Facing the camera with a relaxed, genuine smile.
-> Effortless, confident urban attitude.
->
-> WARDROBE & ACCESSORIES
->
-> Classic white cotton crewneck T-shirt.
+> Upscaled in 4k in Midjourney
 
-…（全文见 [archive/2026-12-14.md](archive/2026-12-14.md)）
+### Midjourney V9 电影感写实人像：鸟居石阶上回头微笑的草帽女子
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/sfoxzz/status/2132402676164096352](https://x.com/sfoxzz/status/2132402676164096352)
+- **作者：** [@sfoxzz](https://x.com/sfoxzz)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-14 17:09 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> 这张我太喜欢了，甜爆了！
+>
+> 尤其是草帽缝里漏下来的那一点点阳光，刚好落在她眼睛旁边。Midjourney 这审美，服了。
+>
+> Midjourney V9 生成 · 提示词来自 @Alexvhyn
+>
+> Crisp late-day sunlight carves deep step shadows beneath vivid summer clouds across weathered shrine stone steps framed by vermilion torii gates where a young East Asian woman is pressing one palm onto her straw hat brim mid-climb, glances 110 degrees back over her shoulder at the lens with a playful, sparkling grin. Dressed in a butter-yellow floral cotton sundress, woven straw hat, and canvas crossbody bag, photographed with an 85mm telephoto lens with subtle 1/8 mist diffusion on Fuji Velvia 50 slide film. --ar 9:16 --v 9
+
+### Midjourney V9 sref 混搭：丝网印刷风的愤怒拟人仙人掌
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/heathergreen/status/2132596493928546729](https://x.com/heathergreen/status/2132596493928546729)
+- **作者：** [@heathergreen](https://x.com/heathergreen)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-15 06:00 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> A little retro texture, a warm desert palette, and a cactus that apparently thrives on spite. A #Promptshare with Midjourney sref blend.🌵
+> PROMPT:  A cartoon-style illustration of an anthropomorphic, angry green cactus standing in a desert landscape. The cactus has a fierce expression with wide eyes, a shouting mouth, and arms akimbo. It is covered in sharp, black spikes. The background features a minimalist desert scene with a bright yellow sun, rolling dunes, and a small, simple cactus silhouette, all rendered in a flat, textured, screen-print aesthetic with bold black outlines against a white background. --ar 4:5 --raw --sref 963242466 2571483607 2661082045 --stylize 300 --hd
+
+### Midjourney V9：学校天台吹泡泡的女生（胶片质感）
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/sfoxzz/status/2132387749047288003](https://x.com/sfoxzz/status/2132387749047288003)
+- **作者：** [@sfoxzz](https://x.com/sfoxzz)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-14 16:10 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> 风一吹，天台上的泡泡就往云里跑。
+>
+> Midjourney AI 生成 · 提示词来自 @Alexvhyn
+>
+> Framed with an 85mm f/1.4 telephoto lens at a sunlit school rooftop enclosed by wire mesh overlooking distant roofs, a young East Asian woman is pursing her lips to blow a stream of soap bubbles through a wand, turns her head 30 degrees right following drifting iridescent bubbles with sparkling, carefree glee. A pale-blue short-sleeve school shirt and crisp white pleated skirt gleams as backlit soap bubbles gleam in rainbow halos against vivid cobalt sky on Fuji Pro 400H film. --ar 9:16 --v 9
+
+### Midjourney V9：白墙小巷里用小镜子映出云朵的女生
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/sfoxzz/status/2132387484122374469](https://x.com/sfoxzz/status/2132387484122374469)
+- **作者：** [@sfoxzz](https://x.com/sfoxzz)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-14 16:09 CST (UTC+8)
+- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+
+**提示词正文：**
+
+> 白墙、蓝衬衫，还有一面刚好装得下天空的小镜子。
+>
+> Midjourney AI 生成 · 提示词来自 @Alexvhyn
+>
+> In a sky-blue linen rolled-sleeve shirt and white cotton A-line skirt, a young East Asian woman is angling a small oval mirror to capture drifting white clouds inside the frame at a sunlit whitewashed coastal town alley with crisp shadow lines, bows her head 25 degrees gazing into a sky-filled handheld mirror with enchanted, curious delight. Direct afternoon sun illuminates the mirrored clouds with electric azure clarity, captured on Kodak Portra 160 film through a 50mm prime emphasizing mirror-sky reflection. --ar 9:16 --v 9
 
 ## 收录标准 / Criteria
 
