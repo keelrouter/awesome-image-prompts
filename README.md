@@ -8,22 +8,33 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-19 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-20 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`midjourney`](#tag-midjourney) | 12 |
-| [`nano-banana`](#tag-nano-banana) | 2 |
-| [`flux`](#tag-flux) | 1 |
-| [`gemini`](#tag-gemini) | 1 |
-| [`gpt-image`](#tag-gpt-image) | 1 |
-| [`kling`](#tag-kling) | 1 |
-| [`seedream`](#tag-seedream) | 1 |
+| [`midjourney`](#tag-midjourney) | 10 |
+| [`nano-banana`](#tag-nano-banana) | 10 |
+| [`gpt-image`](#tag-gpt-image) | 4 |
+| [`gemini`](#tag-gemini) | 2 |
+| [`grok-imagine`](#tag-grok-imagine) | 2 |
+| [`chatgpt`](#tag-chatgpt) | 1 |
+| [`grok`](#tag-grok) | 1 |
+| [`muse`](#tag-muse) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [Midjourney V9 四格分镜：篮球场上画出失控朱红线条的招牌画师 Jules（--sref 6441366683）](https://x.com/tisch_eins/status/2134181956459893051) — @tisch_eins · 6 likes · 0 reposts · 2 bookmarks
+- [Midjourney Niji 8：维多利亚哥特圣诞咖啡馆里的拟人 emo 燕尾服猫](https://x.com/JasonHeatony7/status/2134351046449176868) — @JasonHeatony7 · 6 likes · 2 reposts · 1 bookmarks
+- [Midjourney V9 四格分镜：电影放映员 Juno 与怕雨的巨大半透明电影怪兽](https://x.com/tisch_eins/status/2134363153513197958) — @tisch_eins · 8 likes · 0 reposts · 4 bookmarks
+- [Midjourney V9：敦煌飞天与唐代美学的东方仙子舞者，工笔与超写实融合](https://x.com/liluocheng13/status/2134286963129938362) — @liluocheng13 · 10 likes · 1 reposts · 2 bookmarks
+- [Midjourney V9：皮克斯风格 3D 动画奇幻冒险电影剧照模板（可替换主体）](https://x.com/92digitalartArt/status/2134324239540920521) — @92digitalartArt · 12 likes · 1 reposts · 5 bookmarks
+- [Midjourney V9 四格分镜：盐湖盆地中照料巨大紫花的植物学家 Ada（Chromaterra moodboard）](https://x.com/tisch_eins/status/2134302753853706361) — @tisch_eins · 10 likes · 1 reposts · 7 bookmarks
+- [Midjourney V9：红色能量光环的史诗真人战士电影剧照风格模板（可替换主体）](https://x.com/92digitalartArt/status/2134293999863083502) — @92digitalartArt · 10 likes · 2 reposts · 8 bookmarks
+- [Midjourney V9 × 1980s Panavision：海洋外星文明科幻冒险电影剧照风格模板（可替换主体）](https://x.com/92digitalartArt/status/2134361147130122627) — @92digitalartArt · 19 likes · 2 reposts · 9 bookmarks
+- [Midjourney V9 / Nano Banana 3：红发雀斑女孩与谷仓猫头鹰的电影感艺术肖像（作者自回）](https://x.com/michaelrabone/status/2134227275881025721) — @michaelrabone · 47 likes · 2 reposts · 10 bookmarks
+- [Midjourney V9 × Panavision 70mm：北方神话奇幻史诗电影剧照风格模板（可替换主体）](https://x.com/92digitalartArt/status/2134247062594031750) — @92digitalartArt · 66 likes · 3 reposts · 53 bookmarks
 - [Midjourney V9：1970 年代超写实马戏团电影剧照风格模板提示词](https://x.com/92digitalartArt/status/2133870307819548871) — @92digitalartArt · 70 likes · 0 reposts · 52 bookmarks
 - [Midjourney V9 × Panavision 35mm：1990 年代优雅复古电影剧照风格模板提示词](https://x.com/92digitalartArt/status/2133979479957455152) — @92digitalartArt · 50 likes · 0 reposts · 47 bookmarks
 - [Midjourney V9 × Utopian Cinema：明亮乌托邦未来电影美学剧照模板提示词](https://x.com/92digitalartArt/status/2133832304728457381) — @92digitalartArt · 29 likes · 0 reposts · 19 bookmarks
@@ -229,6 +240,10 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
+- [GPT Image 2.6 / Nano Banana 3：雾中冬晨码头上的精灵游侠女性全身像（含去 AI 伪影负面约束）](https://x.com/Alaryn_Heart/status/2134249171104284824) — @Alaryn_Heart · 11 likes · 2 reposts · 0 bookmarks
+- [ChatGPT Image 2 / Grok Imagine / Nano Banana 3：粉色沙滩巾上戴草编牛仔帽女性的度假自拍风肖像](https://x.com/punkhuri1/status/2134315395410731161) — @punkhuri1 · 10 likes · 0 reposts · 11 bookmarks
+- [ChatGPT Image 2 / Grok Imagine / Nano Banana 3：热带海滩象牙白泳衣女性的低角度夏日时尚肖像](https://x.com/punkhuri1/status/2134233846346588452) — @punkhuri1 · 12 likes · 0 reposts · 17 bookmarks
+- [GPT Image 2.5：短黑发复古椭圆眼镜女性的当代时尚插画 / 图像小说风肖像（含负面提示词）](https://x.com/hey_am_cherry/status/2134146527895716025) — @hey_am_cherry · 62 likes · 9 reposts · 6 bookmarks
 - [四模型同题对比（GPT Image 2.6 / Seedream 5.5 / Kling Image 4.0 / FLUX 3.1）：裂镜与双镜反射拳击手提示词](https://x.com/HBCoop_/status/2133940607232172194) — @HBCoop_ · 11 likes · 0 reposts · 2 bookmarks
 - [Muse Image 2 / GPT Image 2.6 / Nano Banana 3 同题换脸一致性对比提示词](https://x.com/TomLikesRobots/status/2133516805977055387) — @TomLikesRobots · 29 likes · 3 reposts · 15 bookmarks
 - [GPT Image 2.5：暖白底旅行主题双重曝光剪影海报提示词](https://x.com/Arina_hoqe/status/2133401389841977354) — @Arina_hoqe · 27 likes · 3 reposts · 15 bookmarks
@@ -290,6 +305,16 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-nano-banana"></a>`nano-banana`
 
+- [GPT Image 2.6 / Nano Banana 3：雾中冬晨码头上的精灵游侠女性全身像（含去 AI 伪影负面约束）](https://x.com/Alaryn_Heart/status/2134249171104284824) — @Alaryn_Heart · 11 likes · 2 reposts · 0 bookmarks
+- [Nano Banana 2：红玫瑰花园中吹飞吻的红裙年轻女性浪漫肖像](https://x.com/dreamydigiarts/status/2134242343649997262) — @dreamydigiarts · 13 likes · 0 reposts · 3 bookmarks
+- [Nano Banana 2：日落时倚窗眺望海面的黑色抹胸裙女性侧面时尚肖像](https://x.com/dreamydigiarts/status/2134317840140468464) — @dreamydigiarts · 11 likes · 0 reposts · 5 bookmarks
+- [Nano Banana 2：浓雾中的蓝眼棕发盘发女性电影感时尚肖像](https://x.com/dreamydigiarts/status/2134280088799629627) — @dreamydigiarts · 12 likes · 0 reposts · 7 bookmarks
+- [新哥特奇幻氛围：血红月亮下黑蕾丝哥特女主角与扭曲石砌大教堂（多模型对比）](https://x.com/RockGrokAI/status/2134097634269032735) — @RockGrokAI · 19 likes · 3 reposts · 1 bookmarks
+- [ChatGPT Image 2 / Grok Imagine / Nano Banana 3：粉色沙滩巾上戴草编牛仔帽女性的度假自拍风肖像](https://x.com/punkhuri1/status/2134315395410731161) — @punkhuri1 · 10 likes · 0 reposts · 11 bookmarks
+- [Nano Banana 3：保留参考人脸的黑白高对比棚拍男士肖像](https://x.com/iamsoulAI/status/2134155201204597180) — @iamsoulAI · 25 likes · 1 reposts · 8 bookmarks
+- [ChatGPT Image 2 / Grok Imagine / Nano Banana 3：热带海滩象牙白泳衣女性的低角度夏日时尚肖像](https://x.com/punkhuri1/status/2134233846346588452) — @punkhuri1 · 12 likes · 0 reposts · 17 bookmarks
+- [Nano Banana 3：青铜螺旋栏杆旁炭黑皮夹克男士的欧式男装编辑风环境肖像](https://x.com/pictsbyai/status/2134201569642168781) — @pictsbyai · 27 likes · 5 reposts · 4 bookmarks
+- [Midjourney V9 / Nano Banana 3：红发雀斑女孩与谷仓猫头鹰的电影感艺术肖像（作者自回）](https://x.com/michaelrabone/status/2134227275881025721) — @michaelrabone · 47 likes · 2 reposts · 10 bookmarks
 - [Gemini / Nano Banana 3：AMBER STUDIO 暖琥珀色棚拍美妆时尚人像提示词](https://x.com/Ozayrr_irl/status/2133865041342710183) — @Ozayrr_irl · 30 likes · 0 reposts · 12 bookmarks
 - [Nano Banana 3：THE RED ISSUE 红色高定时装杂志封面人像提示词](https://x.com/Ozayrr_irl/status/2133804691872256052) — @Ozayrr_irl · 9 likes · 0 reposts · 3 bookmarks
 - [Muse Image 2 / GPT Image 2.6 / Nano Banana 3 同题换脸一致性对比提示词](https://x.com/TomLikesRobots/status/2133516805977055387) — @TomLikesRobots · 29 likes · 3 reposts · 15 bookmarks
@@ -359,6 +384,8 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [ChatGPT Image 2 / Grok Imagine / Nano Banana 3：粉色沙滩巾上戴草编牛仔帽女性的度假自拍风肖像](https://x.com/punkhuri1/status/2134315395410731161) — @punkhuri1 · 10 likes · 0 reposts · 11 bookmarks
+- [ChatGPT Image 2 / Grok Imagine / Nano Banana 3：热带海滩象牙白泳衣女性的低角度夏日时尚肖像](https://x.com/punkhuri1/status/2134233846346588452) — @punkhuri1 · 12 likes · 0 reposts · 17 bookmarks
 - [Grok Imagine：客厅地毯上相拥而眠的幼犬与抱熊小猫写实生图提示词](https://x.com/DavidLi36143625/status/2133540303927918608) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Nano Banana / Grok Imagine / MAI-Image 生物机械缪斯「管风琴舞者」：珍珠白骨骼大教堂中的舞者](https://x.com/RockGrokAI/status/2133297447573090502) — @RockGrokAI · 9 likes · 1 reposts · 1 bookmarks
 - [多模型同提示词对比：黄色旗袍女子站在四合院廊前的专业棚拍人像](https://x.com/tealdog2/status/2132879190844465492) — @tealdog2 · 42 likes · 0 reposts · 14 bookmarks
@@ -386,6 +413,7 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-muse"></a>`muse`
 
+- [新哥特奇幻氛围：血红月亮下黑蕾丝哥特女主角与扭曲石砌大教堂（多模型对比）](https://x.com/RockGrokAI/status/2134097634269032735) — @RockGrokAI · 19 likes · 3 reposts · 1 bookmarks
 - [Muse Image 2 / GPT Image 2.6 / Nano Banana 3 同题换脸一致性对比提示词](https://x.com/TomLikesRobots/status/2133516805977055387) — @TomLikesRobots · 29 likes · 3 reposts · 15 bookmarks
 - [九色窗户 3×3：跨窗互动的成年动漫游戏女角色](https://x.com/DeepBlueX0/status/2128429788402688508) — @DeepBlueX0 · 23 likes · 2 reposts · 12 bookmarks
 
@@ -399,6 +427,7 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-chatgpt"></a>`chatgpt`
 
+- [新哥特奇幻氛围：血红月亮下黑蕾丝哥特女主角与扭曲石砌大教堂（多模型对比）](https://x.com/RockGrokAI/status/2134097634269032735) — @RockGrokAI · 19 likes · 3 reposts · 1 bookmarks
 - [ChatGPT 修图提示词合集：人像增强、电影感、单反画质、LinkedIn 头像、老照片修复等 10 条（作者连续自回）](https://x.com/Crypto_hedyEth/status/2133011733761630315) — @Crypto_hedyEth · 49 likes · 10 reposts · 35 bookmarks
 - [ChatGPT 白色油漆飞溅时尚大片：双手举画笔交叉于头顶的编辑风人像（作者自回）](https://x.com/Dollface_GoBlue/status/2133162726901874950) — @Dollface_GoBlue · 65 likes · 0 reposts · 1 bookmarks
 - [同一提示词对比 Grok / Gemini / Midjourney 9 / ChatGPT / Qwen：工笔与矿物颜料风的宫廷庭院古装女子（作者自回）](https://x.com/liluocheng13/status/2132803278803194351) — @liluocheng13 · 58 likes · 8 reposts · 6 bookmarks
@@ -411,6 +440,8 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-gemini"></a>`gemini`
 
+- [Nano Banana 3：保留参考人脸的黑白高对比棚拍男士肖像](https://x.com/iamsoulAI/status/2134155201204597180) — @iamsoulAI · 25 likes · 1 reposts · 8 bookmarks
+- [Nano Banana 3：青铜螺旋栏杆旁炭黑皮夹克男士的欧式男装编辑风环境肖像](https://x.com/pictsbyai/status/2134201569642168781) — @pictsbyai · 27 likes · 5 reposts · 4 bookmarks
 - [Gemini / Nano Banana 3：AMBER STUDIO 暖琥珀色棚拍美妆时尚人像提示词](https://x.com/Ozayrr_irl/status/2133865041342710183) — @Ozayrr_irl · 30 likes · 0 reposts · 12 bookmarks
 - [Gemini / Grok / GPT Image 2.0：Salomon 越野跑鞋 9:16 竖屏电影感商业广告分镜生图提示词](https://x.com/DuaFatimaAi/status/2133557694883893585) — @DuaFatimaAi · 4 likes · 1 reposts · 4 bookmarks
 - [Nano Banana 3 编辑风人像：深棕中短卷发、居中半身的年轻男子](https://x.com/pictsbyai/status/2133114406170968221) — @pictsbyai · 43 likes · 7 reposts · 14 bookmarks
@@ -422,6 +453,7 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok"></a>`grok`
 
+- [新哥特奇幻氛围：血红月亮下黑蕾丝哥特女主角与扭曲石砌大教堂（多模型对比）](https://x.com/RockGrokAI/status/2134097634269032735) — @RockGrokAI · 19 likes · 3 reposts · 1 bookmarks
 - [Gemini / Grok / GPT Image 2.0：Salomon 越野跑鞋 9:16 竖屏电影感商业广告分镜生图提示词](https://x.com/DuaFatimaAi/status/2133557694883893585) — @DuaFatimaAi · 4 likes · 1 reposts · 4 bookmarks
 - [Gemini / Grok / GPT Image 2.0 黑白铅笔线稿人像：复刻参考图的盘发女性特写（作者自回）](https://x.com/Arina_hoqe/status/2133049691013058724) — @Arina_hoqe · 29 likes · 5 reposts · 25 bookmarks
 - [同一提示词对比 Grok / Gemini / Midjourney 9 / ChatGPT / Qwen：工笔与矿物颜料风的宫廷庭院古装女子（作者自回）](https://x.com/liluocheng13/status/2132803278803194351) — @liluocheng13 · 58 likes · 8 reposts · 6 bookmarks
@@ -445,13 +477,16 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 ### <a id="tag-ideogram"></a>`ideogram`
 
 - [用 Ideogram 4.6 等模型绘制巴西民间传说生物 Curupira（双脚朝后）的葡萄牙语提示词](https://x.com/luksamuk/status/2131862782177857555) — @luksamuk · 7 likes · 2 reposts · 2 bookmarks
+
 ### <a id="tag-qwen-image"></a>`qwen-image`
 
 - [同一提示词对比五种生图模型：楼梯视角抓拍的街头人像（作者自回）](https://x.com/claire44/status/2132208376822014241) — @claire44 · 18 likes · 8 reposts · 4 bookmarks
 - [用 Ideogram 4.6 等模型绘制巴西民间传说生物 Curupira（双脚朝后）的葡萄牙语提示词](https://x.com/luksamuk/status/2131862782177857555) — @luksamuk · 7 likes · 2 reposts · 2 bookmarks
+
 ### <a id="tag-magnific"></a>`magnific`
 
 - [Midjourney V9 电影感参考图工作流：四码 sref 混搭参数（blend）](https://x.com/lloydcreates/status/2132148377571701188) — @lloydcreates · 164 likes · 10 reposts · 150 bookmarks
+
 ### 未标注模型
 
 - [服装提示词「THE WINTER EMBROIDERY」：贵族针织、皇家剪裁与装饰刺绣的奇幻高定角色设定图（作者自回）](https://x.com/Le_Tavernicole/status/2133163744528310378) — @Le_Tavernicole · 30 likes · 4 reposts · 9 bookmarks
@@ -492,6 +527,7 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-20](archive/2026-12-20.md)** — 20 条
 - **[2026-12-19](archive/2026-12-19.md)** — 15 条
 - **[2026-12-18](archive/2026-12-18.md)** — 15 条
 - **[2026-12-17](archive/2026-12-17.md)** — 18 条
@@ -516,365 +552,431 @@ A daily collection of trending image prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 9 条
 - **[2026-11-27](archive/2026-11-27.md)** — 12 条
 
-### 2026-12-19 精选
+### 2026-12-20 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-19.md](archive/2026-12-19.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-20.md](archive/2026-12-20.md)。下方长提示词只展示节选。
 
-本日共收录 15 条完整生图提示词与风格码，以 Midjourney V9 复古胶片电影剧照模板、Nano Banana 3 时尚美妆人像以及四模型同题裂镜反射对比提示词为主。
+本日共收录 20 条完整可复制的图像提示词，例如：Midjourney V9 × Panavision 70mm：北方神话奇幻史诗电影剧照风格模板（可替换主体）、GPT Image 2.5：短黑发复古椭圆眼镜女性的当代时尚插画 / 图像小说风肖像（含负面提示词）、Midjourney V9 / Nano Banana 3：红发雀斑女孩与谷仓猫头鹰的电影感艺术肖像（作者自回）。
 
-### Midjourney V9：1970 年代超写实马戏团电影剧照风格模板提示词
+### Midjourney V9 × Panavision 70mm：北方神话奇幻史诗电影剧照风格模板（可替换主体）
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/92digitalartArt/status/2133870307819548871](https://x.com/92digitalartArt/status/2133870307819548871)
+- **来源：** [https://x.com/92digitalartArt/status/2134247062594031750](https://x.com/92digitalartArt/status/2134247062594031750)
 - **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
-- **热度：** 70 likes · 0 reposts · 52 bookmarks
-- **发布时间：** 2026-12-18 18:21 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+- **热度：** 66 likes · 3 reposts · 53 bookmarks
+- **发布时间：** 2026-12-19 19:18 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
 
 **提示词正文：**
 
 > Midjourney Prompt V9 Share 
 >
-> Midjourney V9 is INSANE for ultra realistic film stills.
+> Fantasy should feel like a place you could actually visit.
 >
-> Steal this 1970s circus film style. Replace "your subject here" with anything and generate yours:
-> film still. 1970s circus drama. your subject here in a real location with believable natural light, candid professional composition, ultra realistic photographic detail. The palette is #120E12, #2E1A24, #6E2434, #C9973F, #E8D9B8. Deep plum-black shadows, burgundy midtones, warm gold and cream highlights with gentle halation, dust in spotlight beams, fine film grain, cinema lens, authentic skin and material texture, photorealistic detail --ar 16:9 --v 9
+> Midjourney V9 × Panavision 70mm.
+>
+> Authentic human characters.
+> Extraordinary humanoid creatures.
+> Monumental architecture.
+> Breathtaking frozen kingdoms.
+>
+> Four cinematic frames from a fantasy blockbuster that never existed.
+>
+> FREE STYLE PROMPT:
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### GPT Image 2.5：短黑发复古椭圆眼镜女性的当代时尚插画 / 图像小说风肖像（含负面提示词）
+
+- **模型 tags：** `gpt-image`
+- **来源：** [https://x.com/hey_am_cherry/status/2134146527895716025](https://x.com/hey_am_cherry/status/2134146527895716025)
+- **作者：** [@hey_am_cherry](https://x.com/hey_am_cherry)
+- **热度：** 62 likes · 9 reposts · 6 bookmarks
+- **发布时间：** 2026-12-19 12:39 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Apparently, one face wasn't enough for Saturday 👀
+>
+> GPT Image 2.5 
+>
+> Prompt : 
+>
+> A stylish young woman with short messy black hair and vintage oval glasses, wearing an oversized mustard-yellow sweatshirt and charcoal cargo pants. She holds a takeaway coffee cup in one hand, standing casually with a playful confident smile.
+>
+> Contemporary fashion illustration mixed with graphic novel artwork, expressive dark ink outlines, visible gouache brush strokes, rough paper texture, imperfect handmade finish. Muted turquoise background with distressed paint marks. Warm soft lighting, bold contrasting colors, vertical three-quarter portrait, modern editorial art style.
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Midjourney V9 / Nano Banana 3：红发雀斑女孩与谷仓猫头鹰的电影感艺术肖像（作者自回）
+
+- **模型 tags：** `midjourney` `nano-banana`
+- **来源：** [https://x.com/michaelrabone/status/2134227275881025721](https://x.com/michaelrabone/status/2134227275881025721)
+- **作者：** [@michaelrabone](https://x.com/michaelrabone)
+- 所属讨论串：完整提示词见作者自回 https://x.com/michaelrabone/status/2134227406638448759
+- **热度：** 47 likes · 2 reposts · 10 bookmarks
+- **发布时间：** 2026-12-19 18:00 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Cinematic portrait of a girl with voluminous, wild bright red hair blowing softly to the left, and prominent freckles across her nose and cheeks. She has a serene, gentle expression and light-colored eyes, and is wearing a textured, cream-colored sleeveless knit top. Resting closely against her chest is a beautiful barn owl with a classic white heart-shaped face and dark, soulful eyes. The background is a moody, textured teal wall that creates a striking color contrast with her vibrant hair. Photorealistic, fine art portrait photography, soft and dramatic studio lighting, sharp focus on the faces, magical realism vibe --raw --stylize 50 --hd --thinking --v 9
+
+### Nano Banana 3：青铜螺旋栏杆旁炭黑皮夹克男士的欧式男装编辑风环境肖像
+
+- **模型 tags：** `nano-banana` `gemini`
+- **来源：** [https://x.com/pictsbyai/status/2134201569642168781](https://x.com/pictsbyai/status/2134201569642168781)
+- **作者：** [@pictsbyai](https://x.com/pictsbyai)
+- **热度：** 27 likes · 5 reposts · 4 bookmarks
+- **发布时间：** 2026-12-19 16:18 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Created with Gemini Nano Banana 3 on @GeminiApp
+>
+> Prompt 👇
+>
+> Positioned along the lower-center-left third in a three-quarter environmental portrait, a young man wears a relaxed charcoal-black (#1C1B19) leather zip jacket, white dress shirt, deep burgundy (#591A22) tie, slate-gray (#585C60) pleated trousers, and narrow black sunglasses. His short curly dark mullet-taper reaches eyebrow level in front and the nape in back, with a matte natural finish, moderate crown volume, and loose flyaways. Maintaining a closed neutral mouth and relaxed eyebrows, he looks right in near-profile with a serious, confident demeanor, leaning lightly back-left onto his left hip with his torso angled 30 degrees righ
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### ChatGPT Image 2 / Grok Imagine / Nano Banana 3：热带海滩象牙白泳衣女性的低角度夏日时尚肖像
+
+- **模型 tags：** `gpt-image` `grok-imagine` `nano-banana`
+- **来源：** [https://x.com/punkhuri1/status/2134233846346588452](https://x.com/punkhuri1/status/2134233846346588452)
+- **作者：** [@punkhuri1](https://x.com/punkhuri1)
+- **热度：** 12 likes · 0 reposts · 17 bookmarks
+- **发布时间：** 2026-12-19 18:26 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> ChatGPT Image 2 vs Grok Imagine vs Gemini Nano Banana 3
+>
+> 🤍
+>
+> 1️⃣ ChatGPT Image 2
+> 2️⃣ Grok Imagine
+> 3️⃣ Nano Banana 3
+>
+> Prompt ⤵️
+>
+> Create an extraordinarily photorealistic cinematic summer fashion portrait of a beautiful adult woman in her mid-twenties, posing beneath a brilliant azure-blue sky on a sun-drenched tropical beach. The atmosphere evokes carefree femininity, effortless confidence, sun-kissed glamour, and the timeless sophistication of luxury Mediterranean swimwear editorials. The image must resemble an authentic professional photograph, never CGI or digital artwork.
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Nano Banana 3：保留参考人脸的黑白高对比棚拍男士肖像
+
+- **模型 tags：** `nano-banana` `gemini`
+- **来源：** [https://x.com/iamsoulAI/status/2134155201204597180](https://x.com/iamsoulAI/status/2134155201204597180)
+- **作者：** [@iamsoulAI](https://x.com/iamsoulAI)
+- **热度：** 25 likes · 1 reposts · 8 bookmarks
+- **发布时间：** 2026-12-19 13:13 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Created with Gemini Nano Banana 3 on 
+> @GeminiApp
+> Prompt 👇 
+>
+> Use the face from the uploaded reference image and preserve the same facial features - do not alter the face. Well-groomed man seated on a wooden chair, his arms crossed casually over the back. He wears a simple black crew-neck t-shirt and square, black-framed eyeglasses. His hair is styled naturally with individual hair strands. Gazes directly at the viewer with a composed, neutral expression. His build is athletic and well-defined, and he appears to be in good physical condition. The background is a stark black, which emphasizes the subject's face and upper body. The lighting is soft and focused, creating a high-contrast black and
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Midjourney V9 × 1980s Panavision：海洋外星文明科幻冒险电影剧照风格模板（可替换主体）
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/92digitalartArt/status/2134361147130122627](https://x.com/92digitalartArt/status/2134361147130122627)
+- **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
+- **热度：** 19 likes · 2 reposts · 9 bookmarks
+- **发布时间：** 2026-12-20 02:52 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Midjourney Prompt V9 Share 
+>
+> Imagine discovering an entire civilization beyond Earth's oceans.
+>
+> Midjourney V9 × 1980s Panavision Cinema.
+>
+> Authentic human characters.
+> Extraordinary humanoid aliens.
+> Monumental oceanic vessels.
+> Breathtaking extraterrestrial landscapes.
+>
+> Four frames from a science fiction blockbuster that never existed.
+>
+> FREE STYLE PROMPT:
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Midjourney V9：红色能量光环的史诗真人战士电影剧照风格模板（可替换主体）
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/92digitalartArt/status/2134293999863083502](https://x.com/92digitalartArt/status/2134293999863083502)
+- **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
+- **热度：** 10 likes · 2 reposts · 8 bookmarks
+- **发布时间：** 2026-12-19 22:25 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Midjourney Prompt V9 Share 
+>
+> Midjourney V9 is INSANE for epic live-action warriors.
+>
+> Steal this style. Replace "your subject here" with your own character and generate yours:
+>
+> epic live-action cinematic movie still. "your subject here" in a dark detailed rocky or sci-fi arena environment, flaming red energy aura, sparks and floating debris, dramatic red rim light, ultra realistic photographic detail. The palette is #0D0D10, #8A0F14, #E51B23, #6E6E72, #FF7A4D. Extreme contrast, deep black shadows, crimson energy glow, realistic skin and armored fabric texture, floating rocks and embers, cinematic lens, hyper detailed live-action rendering --ar 16:9 --v 9
 >
 > Save this. 
 >
-> Try it. Reply with your result 👇
+> Try it.
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### ChatGPT Image 2 / Grok Imagine / Nano Banana 3：粉色沙滩巾上戴草编牛仔帽女性的度假自拍风肖像
+
+- **模型 tags：** `gpt-image` `grok-imagine` `nano-banana`
+- **来源：** [https://x.com/punkhuri1/status/2134315395410731161](https://x.com/punkhuri1/status/2134315395410731161)
+- **作者：** [@punkhuri1](https://x.com/punkhuri1)
+- **热度：** 10 likes · 0 reposts · 11 bookmarks
+- **发布时间：** 2026-12-19 23:50 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> ChatGPT Image 2 vs Grok Imagine vs Gemini Nano Banana 3
 >
+> 👒👒👒
+>
+> 1️⃣ ChatGPT Image 2
+> 2️⃣ Grok Imagine
+> 3️⃣ Nano Banana 3
+>
+> Prompt ⤵️
+>
+> Create an extraordinarily photorealistic cinematic summer fashion portrait of a beautiful adult woman in her mid-twenties, reclining comfortably on a vibrant pink beach towel during a luxurious tropical vacation. The atmosphere evokes carefree femininity, playful Western-inspired glamour, effortless confidence, and the understated sophistication of contemporary resortwear editorials. The image must resemble an authentic candid smartphone photograph, never CGI or digital artwork.
 
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
 
-### Midjourney V9 × Panavision 35mm：1990 年代优雅复古电影剧照风格模板提示词
+### 新哥特奇幻氛围：血红月亮下黑蕾丝哥特女主角与扭曲石砌大教堂（多模型对比）
+
+- **模型 tags：** `grok` `muse` `nano-banana` `chatgpt`
+- **来源：** [https://x.com/RockGrokAI/status/2134097634269032735](https://x.com/RockGrokAI/status/2134097634269032735)
+- **作者：** [@RockGrokAI](https://x.com/RockGrokAI)
+- **热度：** 19 likes · 3 reposts · 1 bookmarks
+- **发布时间：** 2026-12-19 09:25 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Battle of the image models: Neogothic Fantasy Vibe 
+>
+> Grok, Muse, Nano Banana, ChatGPT, MAI-Image
+>
+> Prompt 👇
+> A pale gothic heroine in elaborate black lace and iron jewelry stands before a towering cathedral of twisted stone and glowing stained glass under a blood-red moon. Dramatic neo-gothic fantasy composition with intricate dark architecture, moody rim lighting, and a palette of deep crimson, midnight black, and cold silver. Museum-quality neo-gothic fantasy artwork of dark elegance and gothic grandeur.
+
+### Midjourney V9 四格分镜：盐湖盆地中照料巨大紫花的植物学家 Ada（Chromaterra moodboard）
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/92digitalartArt/status/2133979479957455152](https://x.com/92digitalartArt/status/2133979479957455152)
-- **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
-- **热度：** 50 likes · 0 reposts · 47 bookmarks
-- **发布时间：** 2026-12-19 01:35 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+- **来源：** [https://x.com/tisch_eins/status/2134302753853706361](https://x.com/tisch_eins/status/2134302753853706361)
+- **作者：** [@tisch_eins](https://x.com/tisch_eins)
+- **热度：** 10 likes · 1 reposts · 7 bookmarks
+- **发布时间：** 2026-12-19 23:00 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Midjourney Prompt V9 Share 
+> I'm sharing my Midjourney moodboard Chromaterra today, along with the four prompts behind this series.
 >
-> What if Midjourney V9 could bring back the elegance of 1990s cinema?
+> Violet blooms, salt-white ground and an orange glow across deep blue skies. Use --profile 1c9a1z8 with the prompts below. I hope you can put it to good use.
 >
-> Midjourney V9 × Panavision 35mm.
->
-> Vintage luxury. Mediterranean beauty. Sophisticated characters. Authentic analog cinematography.
->
-> Four frames from a European heist movie that never existed.
->
-> FREE STYLE PROMPT:
->
-> film still. Sophisticated 1990s European heist thriller. [your subject here], magnificent believable worldbuilding, timeless European elegance, exquisite period production design, authentic human anatomy, realistic skin and material textures, beautifully crafted environments, subtle physical imperfections, sophisticated cinematic composition, ultra realistic photographic detail. Color
+>  Prompt: 1/4
+> Ada, a 45-year-old field botanist with a tall silver braid, an ochre sleeveless jacket and dark green trousers, tending a huge violet flower in a white salt basin at dawn, long view across the blinding salt basin, Ada walks toward one tightly folded violet flower taller than the distant cliffs, ochre jacket visible against the white ground, original 1980s fantasy cartoon cel, bold dark contours, warm lavender shadows on s
 
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
 
-### Midjourney V9 × Utopian Cinema：明亮乌托邦未来电影美学剧照模板提示词
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/92digitalartArt/status/2133832304728457381](https://x.com/92digitalartArt/status/2133832304728457381)
-- **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
-- **热度：** 29 likes · 0 reposts · 19 bookmarks
-- **发布时间：** 2026-12-18 15:50 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Midjourney Prompt V9 Share 
->
-> Not every vision of the future needs darkness, destruction or chaos.
->
-> Midjourney V9 × Utopian Cinema.
->
-> Beautiful architecture. Sophisticated technology. Flourishing nature. Absolute photographic realism.
->
-> Four cinematic frames from a future worth living in.
->
-> FREE STYLE PROMPT:
->
-> film still. Grounded utopian science fiction epic. [your subject here], magnificent believable worldbuilding, sophisticated futuristic production design, elegant architectural forms, plausible advanced technology, authentic physical proportions, realistic skin and material textures, beautifully integrated natural environments, subtle physical imperfections, ultra realistic photographic det
-
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
-
-### Gemini / Nano Banana 3：AMBER STUDIO 暖琥珀色棚拍美妆时尚人像提示词
-
-- **模型 tags：** `gemini` `nano-banana`
-- **来源：** [https://x.com/Ozayrr_irl/status/2133865041342710183](https://x.com/Ozayrr_irl/status/2133865041342710183)
-- **作者：** [@Ozayrr_irl](https://x.com/Ozayrr_irl)
-- **热度：** 30 likes · 0 reposts · 12 bookmarks
-- **发布时间：** 2026-12-18 18:00 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> AMBER STUDIO 🍯 Beauty Editorial
->
-> Google Gemini Nano banana 3.
->
-> Prompt:
-> Young woman portrait in warm amber studio light, honey-toned glowing skin, freckles, green eyes, soft shadows, beige seamless background, calm confident expression, hyperrealistic skin detail, 85mm lens, magazine quality --ar 4:5
->
-> Save this so you don't lose it 🔖
-> Follow for daily AI portrait prompts.
-
-### Midjourney V9：黄金时代手绘赛璐璐电影感机甲动画风格模板提示词
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/92digitalartArt/status/2133915393920016607](https://x.com/92digitalartArt/status/2133915393920016607)
-- **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
-- **热度：** 30 likes · 0 reposts · 16 bookmarks
-- **发布时间：** 2026-12-18 21:20 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Midjourney Prompt V9 Share 
->
-> Midjourney V9 — Bringing the golden age of cinematic mecha anime back to life.
->
-> Beautiful hand-painted environments, powerful machines, unforgettable characters and authentic 90s anime cinematography.
->
-> Replace "your subject here" with your own subject.
->
-> FREE STYLE PROMPT ↓
->
-> anime film still. mature military mecha science fiction. [your subject here], detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #172A38, #527C89, #B5C4B8, #D87936, #F5E9CE. Bold cinematic contrast, deep marine-blue shadows, weathered industrial teal midtones, muted metallic sage reflections, vivid rust-orange accents, luminous warm ivory highlights, sophisticated t
-
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
-
-### Midjourney `--sref 3465975336`：质感 Q 版角色插画风格码与示例提示词
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/michaelrabone/status/2133850040049520970](https://x.com/michaelrabone/status/2133850040049520970)
-- **作者：** [@michaelrabone](https://x.com/michaelrabone)
-- **热度：** 25 likes · 0 reposts · 13 bookmarks
-- **发布时间：** 2026-12-18 17:01 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Midjourney --sref 3465975336
-> Chibi Characters Textured Artwork
->
-> Fat Doctor Doom --sref 3465975336
-> --ar 1:1 --sw 100 --stylize 300 --v 8.1
->
-> Fat Iron Man --sref 3465975336
-> --ar 1:1 --sw 100 --stylize 300 --v 8.1 https://t.co/99qzJhdNbo https://t.co/Eeh7mhsLq9
-
-### Midjourney V9：1970 年代日本电影诗意美学剧照风格模板提示词
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/92digitalartArt/status/2133959670331003088](https://x.com/92digitalartArt/status/2133959670331003088)
-- **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
-- **热度：** 23 likes · 0 reposts · 9 bookmarks
-- **发布时间：** 2026-12-19 00:16 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Midjourney Prompt V9 Share 
->
-> Some worlds are so beautiful you wish the movie would never end.
->
-> Midjourney V9 × 1970s Japanese Cinema.
->
-> Vermilion forests. Timeless architecture. Authentic characters. Beautiful analog cinematography.
->
-> Four frames from an imaginary historical masterpiece.
->
-> FREE STYLE PROMPT:
->
-> film still. Japanese Edo-period historical samurai drama. [your subject here], magnificent historically believable worldbuilding, exquisite Japanese production design, authentic human anatomy, handcrafted period costumes, realistic skin and material textures, beautifully layered natural environments, subtle physical imperfections, elegant cinematic composition, ultra realistic photographic
-
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
-
-### Midjourney V9：怪诞奇幻插画故事风格模板提示词
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/92digitalartArt/status/2134000750002917707](https://x.com/92digitalartArt/status/2134000750002917707)
-- **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
-- **热度：** 27 likes · 0 reposts · 8 bookmarks
-- **发布时间：** 2026-12-19 03:00 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Midjourney Prompt V9 Share 
->
-> Midjourney V9 is INSANE for grotesque illustrated stories.
->
-> Steal this style. 
->
-> Replace "your subject here" with your own story scene and generate yours:
->
-> grotesque storybook illustration. [your subject here] in a rich detailed environment, deformed caricature characters with lavender skin, bulging bloodshot eyes and enormous grins full of giant teeth, worn checkered and patchwork clothes, oversized shoes, cinematic storytelling composition, highly detailed hand-drawn illustration. The palette is #7A68A6, #4A3F5C, #C9A86B, #8C6A4A, #E8DCC0. Dense crosshatching in colored pencil and ink, deformed elongated caricature anatomy, lavender skin, worn checkered and patc
-
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
-
-### Midjourney V9：叠加多组 Moodboard 与语义词块的 IMAX 心理悬疑视觉基础提示词
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/seeksteve/status/2134001838458618254](https://x.com/seeksteve/status/2134001838458618254)
-- **作者：** [@seeksteve](https://x.com/seeksteve)
-- **热度：** 16 likes · 0 reposts · 7 bookmarks
-- **发布时间：** 2026-12-19 03:04 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> most people haven’t discovered that  you can stack a bunch of midjourney moodboards on top of each other in the same prompt 
->
-> and less than 1% of people who have tried the moodboards trick have also added a block of nonsensical words to the prompt (with those moodboards selected). 
->
-> but the reality is that if you want original images, you have to use inputs that nobody has ever used. you’re looking to enter previously unexplored areas inside the latent space, and stacking these two methods together is a guaranteed way to do that.
->
-> so try this today: 
->
-> 1) choose a bunch of random moodboards (or made new ones!)
-> 2) paste random text from the internet or whatever is in your brain. 
-
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
-
-### Nano Banana 3：THE RED ISSUE 红色高定时装杂志封面人像提示词
+### Nano Banana 2：浓雾中的蓝眼棕发盘发女性电影感时尚肖像
 
 - **模型 tags：** `nano-banana`
-- **来源：** [https://x.com/Ozayrr_irl/status/2133804691872256052](https://x.com/Ozayrr_irl/status/2133804691872256052)
-- **作者：** [@Ozayrr_irl](https://x.com/Ozayrr_irl)
-- **热度：** 9 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-12-18 14:00 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+- **来源：** [https://x.com/dreamydigiarts/status/2134280088799629627](https://x.com/dreamydigiarts/status/2134280088799629627)
+- **作者：** [@dreamydigiarts](https://x.com/dreamydigiarts)
+- **热度：** 12 likes · 0 reposts · 7 bookmarks
+- **发布时间：** 2026-12-19 21:30 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> THE RED ISSUE ❤️ Fashion Magazine Cover
+> Made with Nano Banana 2 @weryai 
 >
-> Bold. Red. Unforgettable.
+> Prompt 👇
 >
-> Nano banana 3 
+> Cinematic foggy portrait of young woman blue eyes windswept brown updo black turtleneck shoulder bag.  Subject: Young woman striking blue eyes soft makeup calm expression direct gaze.  Hair: Windswept brown imperfect updo wispy strands.  Clothing: Black turtleneck sweater shimmering texture tan leather shoulder bag strap upper back.  Environment: Outdoor thick fog blurred distant landscape muted earthy tones.  Lighting: Diffused cool-toned above gentle side shadows depth.  Camera: Shallow depth-of-field soft focus behind head.  Style Details: Photorealistic fashion ethereal misty moody editorial.
 >
-> Prompt:
-> Elegant young woman in striking red outfit against deep red studio background, dramatic studio lighting, glossy skin, bold confident pose looking at camera, luxury editorial style, hyperrealistic, sharp details, magazine cover composition --ar 4:5
->
-> Save this so you don't lose it 🔖
-> Follow for daily AI portrait prompts.
+> Try it : https://t.co/BuFfvx9fU8
 
-### 四模型同题对比（GPT Image 2.6 / Seedream 5.5 / Kling Image 4.0 / FLUX 3.1）：裂镜与双镜反射拳击手提示词
-
-- **模型 tags：** `gpt-image` `seedream` `kling` `flux`
-- **来源：** [https://x.com/HBCoop_/status/2133940607232172194](https://x.com/HBCoop_/status/2133940607232172194)
-- **作者：** [@HBCoop_](https://x.com/HBCoop_)
-- **热度：** 11 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-18 23:01 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Same prompt, four image models, one try each: GPT Image 2.6, Seedream 5.5, Kling Image 4.0 and FLUX 3.1 Image.
->
-> First: a boxer seen through a cracked mirror, with a second mirror behind him repeating the room. I looked at whether the reflections agree with each other. https://t.co/pVjRGMdf2p
-
-### Midjourney V9：大银幕史诗科幻世界观剧照风格模板提示词
+### Midjourney V9：皮克斯风格 3D 动画奇幻冒险电影剧照模板（可替换主体）
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/92digitalartArt/status/2134076253078433917](https://x.com/92digitalartArt/status/2134076253078433917)
+- **来源：** [https://x.com/92digitalartArt/status/2134324239540920521](https://x.com/92digitalartArt/status/2134324239540920521)
 - **作者：** [@92digitalartArt](https://x.com/92digitalartArt)
-- **热度：** 5 likes · 0 reposts · 4 bookmarks
-- **发布时间：** 2026-12-19 08:00 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+- **热度：** 12 likes · 1 reposts · 5 bookmarks
+- **发布时间：** 2026-12-20 00:25 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
 
 **提示词正文：**
 
 > Midjourney Prompt V9 Share 
 >
-> This is the kind of science fiction world I want to see on the big screen.
+> Midjourney V9 — Turn your imagination into a breathtaking animated movie. 🎬
 >
-> Midjourney V9 × Cinematic Worldbuilding.
+> Magnificent worlds, expressive characters, beautiful textures and cinematic lighting.
 >
-> Authentic humans. Extraordinary humanoid aliens. Sophisticated spacecraft. Breathtaking civilizations.
+> One prompt. Endless adventures.
 >
-> Four frames from an imaginary sci-fi blockbuster.
+> Replace "your subject here" with anything you imagine.
 >
-> One cinematic style. Endless possibilities.
->
-> FREE STYLE PROMPT:
->
+> FREE STYLE PROMPT ↓
 
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
 
-### Midjourney：冥河亡灵攀爬金字塔暗黑漫画风格提示词
+### Nano Banana 2：日落时倚窗眺望海面的黑色抹胸裙女性侧面时尚肖像
+
+- **模型 tags：** `nano-banana`
+- **来源：** [https://x.com/dreamydigiarts/status/2134317840140468464](https://x.com/dreamydigiarts/status/2134317840140468464)
+- **作者：** [@dreamydigiarts](https://x.com/dreamydigiarts)
+- **热度：** 11 likes · 0 reposts · 5 bookmarks
+- **发布时间：** 2026-12-20 00:00 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Made with Nano Banana 2 @weryai 
+>
+> Prompt 👇
+>
+> A woman with wavy brown hair stands in profile by a window overlooking the ocean at sunset.  Subject: A woman with voluminous, shoulder-length wavy brown hair and fair skin. She has defined eyebrows, long eyelashes, and full lips. Her posture is relaxed as she leans against a white ledge.  Clothing: She wears a sleek black strapless dress with a sweetheart neckline that reveals her shoulders and collarbones. A silver chain-link bag hangs from her shoulder.  Action: She gazes out the window to the right with a calm, contemplative expression. Her left hand rests on the ledge while her right arm is extended slightly away from her body.  Environment: T
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Nano Banana 2：红玫瑰花园中吹飞吻的红裙年轻女性浪漫肖像
+
+- **模型 tags：** `nano-banana`
+- **来源：** [https://x.com/dreamydigiarts/status/2134242343649997262](https://x.com/dreamydigiarts/status/2134242343649997262)
+- **作者：** [@dreamydigiarts](https://x.com/dreamydigiarts)
+- **热度：** 13 likes · 0 reposts · 3 bookmarks
+- **发布时间：** 2026-12-19 19:00 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Made with Nano Banana 2 @weryai 
+>
+> Prompt 👇
+>
+> A young woman with long dark wavy hair stands in a vibrant rose garden framed by large red roses and green leaves.  Subject: A young woman with long dark wavy hair, fair skin, and a soft expression blowing a kiss toward the camera.  Clothing: She wears a sleeveless deep red dress that matches the surrounding flowers.  Action: Her hand is raised near her mouth as if blowing a kiss, and she has a playful pout on her lips while looking directly at the viewer.  Environment: The scene is set in a lush rose garden with bright green leaves and blooming red roses framing the subject against a clear blue sky.  Lighting: Bright natural sunlight illuminates t
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### GPT Image 2.6 / Nano Banana 3：雾中冬晨码头上的精灵游侠女性全身像（含去 AI 伪影负面约束）
+
+- **模型 tags：** `gpt-image` `nano-banana`
+- **来源：** [https://x.com/Alaryn_Heart/status/2134249171104284824](https://x.com/Alaryn_Heart/status/2134249171104284824)
+- **作者：** [@Alaryn_Heart](https://x.com/Alaryn_Heart)
+- **热度：** 11 likes · 2 reposts · 0 bookmarks
+- **发布时间：** 2026-12-19 19:27 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Good morning, Loves! 🌄🌞
+> A little prompt share today if anyone wants to try it out.
+> I hope everyone has a fun day today. It's the last Saturday before Christmas so be sure to get your gift shopping done!  ❄️🎄
+>
+> Here's my morning elf ranger. Same prompt, different models. 
+>
+> PROMPT:
+> Semirealism; stylized features, and rich saturated color.
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Midjourney V9：敦煌飞天与唐代美学的东方仙子舞者，工笔与超写实融合
 
 - **模型 tags：** `midjourney`
-- **来源：** [https://x.com/tisch_eins/status/2133911868959801733](https://x.com/tisch_eins/status/2133911868959801733)
+- **来源：** [https://x.com/liluocheng13/status/2134286963129938362](https://x.com/liluocheng13/status/2134286963129938362)
+- **作者：** [@liluocheng13](https://x.com/liluocheng13)
+- **热度：** 10 likes · 1 reposts · 2 bookmarks
+- **发布时间：** 2026-12-19 21:57 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> A breathtakingly beautiful young East Asian celestial dancer inspired by Dunhuang flying Apsaras and Tang Dynasty aesthetics, graceful dance pose, delicate expressive fingers, gently lowered eyes, crimson floral forehead ornament, elaborate golden floral headdress with cascading pearls and turquoise jewellery. Luxurious ivory silk Hanfu, enormous flowing sleeves, intricate pale blue cloud embroidery, antique gold details, pleated skirt, long silk ribbons swirling elegantly around her body. Deep mineral teal background with softly blurred Dunhuang Buddhist murals. Warm directional sunlight, luminous silk textures, cinematic depth of field, hyperrealistic photography blended with traditional C
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Midjourney V9 四格分镜：电影放映员 Juno 与怕雨的巨大半透明电影怪兽
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/tisch_eins/status/2134363153513197958](https://x.com/tisch_eins/status/2134363153513197958)
+- **作者：** [@tisch_eins](https://x.com/tisch_eins)
+- **热度：** 8 likes · 0 reposts · 4 bookmarks
+- **发布时间：** 2026-12-20 03:00 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> I wanted the monster to stay after the credits.
+>
+> Juno lets it out of the cinema, then discovers that a creature taller than the marquee is frightened of the rain. Four frames for a slightly strange Saturday night.
+>
+>  Prompt: 1/4
+> Juno, a 41-year-old cinema projectionist with warm brown skin, a blunt cobalt-blue bob, square amber glasses, a cropped aubergine jacket over an opaque orange jumpsuit and black work boots, and a towering translucent mint-green film monster with a broad square snout, two small curled horns and a ragged orange cape, in a rain-soaked art deco cinema district at night, wide establishing view from puddle level across the street, Juno stands full-length on the cinema steps
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Midjourney Niji 8：维多利亚哥特圣诞咖啡馆里的拟人 emo 燕尾服猫
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/JasonHeatony7/status/2134351046449176868](https://x.com/JasonHeatony7/status/2134351046449176868)
+- **作者：** [@JasonHeatony7](https://x.com/JasonHeatony7)
+- **热度：** 6 likes · 2 reposts · 1 bookmarks
+- **发布时间：** 2026-12-20 02:11 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Midjourney niji 8 
+>
+> hilariously moody anthropomorphic emo tuxedo cat, piercing luminous cyan eyes, shaggy black hair streaked with electric magenta and violet, silver ear piercings, spiked leather collar, ruby heart pendant, distressed red-and-black striped sweater, chin resting on one paw, adorably unimpressed, ornate Victorian gothic café table, silver bowl of colorful hard candies, oatmeal muffin, steaming coffee in a gothic mug with black cat and crescent moon, evergreen Christmas tree with black roses, crimson ornaments and warm golden fairy lights, wreath with burgundy velvet bow, holly, red berries, antique candle lanterns, luminous purple stained-glass windows, black crimson emerald
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Midjourney V9 四格分镜：篮球场上画出失控朱红线条的招牌画师 Jules（--sref 6441366683）
+
+- **模型 tags：** `midjourney`
+- **来源：** [https://x.com/tisch_eins/status/2134181956459893051](https://x.com/tisch_eins/status/2134181956459893051)
 - **作者：** [@tisch_eins](https://x.com/tisch_eins)
 - **热度：** 6 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-18 21:06 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+- **发布时间：** 2026-12-19 15:00 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> I love this comic style.
+> Good morning. I gave a sign painter an empty court and three colors. The first painted line runs when Jules sets the brush down.
 >
-> I’m working on a new Midjourney moodboard that goes in this direction, and I’m having so much fun with it.
+> I made a SREF with the Style Creator for this: --sref 6441366683 
 >
-> What are your favorite comic styles?
->
-> ✨ Prompt:
->
-> A towering mass of adult lost souls and drowned revenants clawing their way out of the River Styx, climbing over one another in a desperate struggle to reach the world above. Their bodies form a twisted, unstable pyramid rising from black water, soaked funeral clothes and torn coats dragging between tangled limbs. Gaunt faces with hollow eyes, clenched teeth and wildly different expressions of fear, rage and exhausted hope. Some spirits remain almost human; others dissolve into pale smoke below the waist or emer
+>  Prompt: 1/4
+> Jules, a 43-year-old sign painter with dark skin, shaved sides and a cream sleeveless coverall with a jade belt, carrying a broad red-handled brush on a bleached concrete basketball court, wide view through the open chain-link gate, Jules crouches at midcourt drawing a broad vermilion stripe on pale concrete, empty bleachers in jade shadow, original 1990s graphic cartoon, rough black keylines, large off-white fields, heliotrope and jade with vermilion paint, flat shadow shapes, wiry ex
 
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
-
-### Midjourney V9：东方哥特浪漫主义日式女武士超写实电影感肖像提示词
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/liluocheng13/status/2133777732274463191](https://x.com/liluocheng13/status/2133777732274463191)
-- **作者：** [@liluocheng13](https://x.com/liluocheng13)
-- **热度：** 4 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-18 12:13 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> A hyperrealistic cinematic portrait of an exceptionally beautiful 23-year-old Japanese female samurai, dark Japanese romanticism, sophisticated Oriental Gothic aesthetics, Midjourney V9-inspired visual refinement.
->
-> Tightly framed waist-up portrait, looking back over her shoulder, chin slightly raised, one slender bare arm elegantly arched above her head, naturally gripping an inverted Japanese katana positioned vertically along the left third of the composition, blade pointing downward.
->
-
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
-
-### Midjourney V9：新黑色电影感图像小说风格插画长提示词
-
-- **模型 tags：** `midjourney`
-- **来源：** [https://x.com/ksa8Turky/status/2134063048801296652](https://x.com/ksa8Turky/status/2134063048801296652)
-- **作者：** [@ksa8Turky](https://x.com/ksa8Turky)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-19 07:07 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Midjourney V9 
-> Prompt ⤵️ 
->
-> Create an extraordinary cinematic neo-noir illustration combining sophisticated graphic novel artwork, selective color, dramatic monochromatic contrast, and atmospheric urban storytelling.
->
-> IDENTITY PRESERVATION:
->
-> If a reference image is provided, strictly preserve the subject's original facial features, gender, age, facial structure, hairstyle, beard, glasses, clothing, and personal accessories.
->
-> Maintain instant recognizability while translating the subject into a sophisticated noir illustration.
->
-> MAIN COMPOSITION:
->
-> A solitary character walking confidently toward the camera through a rain-soaked historic city street, holding a striking sunflower-yellow umbrella.
-
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
 
 ## 收录标准 / Criteria
 
